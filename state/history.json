@@ -1,5 +1,117 @@
 [
   {
+    "date": "2026-11-28",
+    "level": "a1",
+    "skill": "short",
+    "topic": "My Daily Routine",
+    "title": "My Daily Routine: 3 English Words in 60 Seconds (A1) #shorts",
+    "durationSec": 23,
+    "sizeMb": 1.7,
+    "videoId": "9K9tEsAUXuU",
+    "url": "https://www.youtube.com/watch?v=9K9tEsAUXuU",
+    "publishAt": "2026-11-28T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      }
+    ],
+    "buildSeconds": 32,
+    "dir": "output/2026-11-28-a1-short-my-daily-routine"
+  },
+  {
+    "date": "2026-11-28",
+    "level": "b1",
+    "skill": "short",
+    "topic": "Artificial Intelligence at Work",
+    "title": "Artificial Intelligence at Work: 3 English Words in 60 Seconds (B1) #shorts",
+    "durationSec": 29,
+    "sizeMb": 2.2,
+    "videoId": "6IeHgXMNGq8",
+    "url": "https://www.youtube.com/watch?v=6IeHgXMNGq8",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      }
+    ],
+    "buildSeconds": 22,
+    "dir": "output/2026-11-28-b1-short-artificial-intelligence-at-work"
+  },
+  {
+    "date": "2026-11-28",
+    "level": "b2",
+    "skill": "speaking",
+    "topic": "Talking About Stress and Relaxing",
+    "title": "Talking About Stress and Relaxing — English Speaking Practice & Shadowing (B2)",
+    "durationSec": 289,
+    "sizeMb": 52.1,
+    "videoId": "yIDDdamLhbk",
+    "url": "https://www.youtube.com/watch?v=yIDDdamLhbk",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 610,
+    "dir": "output/2026-11-28-b2-speaking-talking-about-stress-and-relaxing"
+  },
+  {
+    "date": "2026-11-28",
+    "level": "a2",
+    "skill": "reading",
+    "topic": "Making Appointments",
+    "title": "Making Appointments — Learn English Through Story Level 2 (A2)",
+    "durationSec": 195,
+    "sizeMb": 10.8,
+    "videoId": "7L4NNr0oSeo",
+    "url": "https://www.youtube.com/watch?v=7L4NNr0oSeo",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 283,
+    "dir": "output/2026-11-28-a2-reading-making-appointments"
+  },
+  {
+    "date": "2026-11-28",
+    "level": "a1",
+    "skill": "vocabulary",
+    "topic": "Technology at Home",
+    "title": "Technology at Home: 10 English Words with Pictures (A1 Beginner)",
+    "durationSec": 250,
+    "sizeMb": 13.9,
+    "videoId": "WpWK8ZzggRM",
+    "url": "https://www.youtube.com/watch?v=WpWK8ZzggRM",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 632,
+    "dir": "output/2026-11-28-a1-vocabulary-technology-at-home"
+  },
+  {
     "date": "2026-11-27",
     "level": "a2",
     "skill": "short",
