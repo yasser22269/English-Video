@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-11-29",
+    "level": "b2",
+    "skill": "short",
+    "topic": "Booking and Changing Appointments",
+    "title": "Booking and Changing Appointments: 3 English Words in 60 Seconds (B2) #shorts",
+    "durationSec": 26,
+    "sizeMb": 1.7,
+    "videoId": "OBalxy1-X80",
+    "url": "https://www.youtube.com/watch?v=OBalxy1-X80",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      }
+    ],
+    "buildSeconds": 23,
+    "dir": "output/2026-11-29-b2-short-booking-and-changing-appointments"
+  },
+  {
+    "date": "2026-11-29",
+    "level": "a2",
+    "skill": "short",
+    "topic": "Describing Your Best Friend",
+    "title": "Describing Your Best Friend: 3 English Words in 60 Seconds (A2) #shorts",
+    "durationSec": 23,
+    "sizeMb": 1.6,
+    "videoId": "ZENwFwv1W3w",
+    "url": "https://www.youtube.com/watch?v=ZENwFwv1W3w",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      }
+    ],
+    "buildSeconds": 648,
+    "dir": "output/2026-11-29-a2-short-describing-your-best-friend"
+  },
+  {
+    "date": "2026-11-29",
+    "level": "c1",
+    "skill": "reading",
+    "topic": "Networking at a Conference",
+    "title": "Networking at a Conference — Learn English Through Story Level 5 (C1)",
+    "durationSec": 447,
+    "sizeMb": 30.6,
+    "videoId": "26fN0VWkdW8",
+    "url": "https://www.youtube.com/watch?v=26fN0VWkdW8",
+    "publishAt": "2026-11-29T19:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:c1",
+        "id": "PLPYmpq9AOiZM"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 1171,
+    "dir": "output/2026-11-29-c1-reading-networking-at-a-conference"
+  },
+  {
+    "date": "2026-11-29",
+    "level": "a2",
+    "skill": "listening",
+    "topic": "Staying at a Hotel",
+    "title": "Staying at a Hotel — English Conversation Practice (A2 Elementary)",
+    "durationSec": 228,
+    "sizeMb": 37.3,
+    "videoId": "EkGX5pH8I-s",
+    "url": "https://www.youtube.com/watch?v=EkGX5pH8I-s",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 1090,
+    "dir": "output/2026-11-29-a2-listening-staying-at-a-hotel"
+  },
+  {
     "date": "2026-11-28",
     "level": "a1",
     "skill": "short",
