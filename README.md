@@ -157,7 +157,9 @@ gh secret set YOUTUBE_CLIENT_SECRET --body "..."
 gh secret set YOUTUBE_REFRESH_TOKEN --body "..."
 ```
 
-Optional repository *variables*: `AUDIO_PRESET`, `IMAGE_PROVIDER`, `YOUTUBE_PRIVACY`, `GEMINI_MODEL`, `GROQ_MODEL`.
+Optional repository *variables*: `AUDIO_PRESET`, `IMAGE_PROVIDER`, `YOUTUBE_PRIVACY`, `GEMINI_MODEL`, `GROQ_MODEL`, `OPENROUTER_MODEL` (default `openrouter/free`), `GEMINI_FALLBACK_MODELS` (default `gemini-2.5-flash,gemini-flash-lite-latest`). Optional secret: `POLLINATIONS_TOKEN` (anonymous requests from GitHub runners get HTTP 402).
+
+Each provider is a chain of models: a model at "high demand" (503) hands over to its sibling after one retry, Groq waits its advertised `try again in Ns`, and a 401–404 retires a model for the rest of the run.
 
 ---
 
@@ -176,10 +178,17 @@ Useful flags:
 - `--no-upload` — build without publishing. **Does not consume a topic** from the rotation, so rehearsals are free.
 - `--fresh` — rewrite the lesson script instead of reusing a cached `lesson.json`.
 - `--only a1` — restrict today's batch to one level.
+- `--format quiz` — with `--level x --skill short`, build the "guess the word" Short.
+- `--force` — rebuild items already published today (normally skipped).
+- `--no-retry` — skip the second pass over failed builds.
 
 Each build lands in `output/<date>-<level>-<skill>-<topic>/` with the lesson JSON, per-line audio, frames, caption files, thumbnail and the finished MP4.
 
-Failures are isolated per level: if B2 cannot be written, the other four still publish and the summary says what went wrong.
+Failures are isolated per level: if B2 cannot be written, the other four still publish and the summary says what went wrong. Failed builds are retried once after a minute (their script and audio are cached), a partial day raises a `::warning` annotation, and the workflow fires four times a day — later triggers skip everything already published today, so they only finish what failed.
+
+## Companion site
+
+`node scripts/build-site.js` (or `--offline`) writes `_site/`: a page per published video with the embed, word list, chapters and — for lessons saved in `state/lessons/` since Dec 2026 — the full transcript, translation and quiz; level pages, an A–Z glossary, `sitemap.xml` with video entries, `robots.txt` and `llms.txt`. Every page carries VideoObject, LearningResource, DefinedTermSet and BreadcrumbList JSON-LD. `.github/workflows/site.yml` deploys it to GitHub Pages after each daily run; long-lesson descriptions link to their page. Configure in `config/channel.json → site`.
 
 ---
 
