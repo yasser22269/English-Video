@@ -57,7 +57,12 @@ class WorkerPool {
   #spawnOne() {
     return new Promise((resolve, reject) => {
       if (process.env.DEBUG_TTS) console.log('[tts] spawn', PYTHON, WORKER);
-      const proc = spawn(PYTHON, [WORKER], { stdio: ['pipe', 'pipe', 'pipe'] });
+      // OpenBLAS (pulled in transitively) can fail to allocate per-core buffers
+      // on a busy Windows box and hang start-up; the worker needs no BLAS.
+      const proc = spawn(PYTHON, [WORKER], {
+        stdio: ['pipe', 'pipe', 'pipe'],
+        env: { ...process.env, OPENBLAS_NUM_THREADS: process.env.OPENBLAS_NUM_THREADS || '1' },
+      });
       const worker = { proc, busy: false, buffer: '', pending: null };
 
       proc.stdout.on('data', (chunk) => {
@@ -149,6 +154,13 @@ async function silentClip(file, ms = 350) {
   return { words: [] };
 }
 
+const ALT_VOICE = {
+  'en-US-AndrewNeural': 'en-US-BrianNeural', 'en-US-BrianNeural': 'en-US-AndrewNeural',
+  'en-US-GuyNeural': 'en-US-ChristopherNeural', 'en-US-ChristopherNeural': 'en-US-GuyNeural',
+  'en-GB-RyanNeural': 'en-GB-ThomasNeural', 'en-GB-ThomasNeural': 'en-GB-RyanNeural',
+  'en-US-EricNeural': 'en-US-RogerNeural', 'en-US-RogerNeural': 'en-US-EricNeural',
+};
+
 /**
  * Synthesize every narration line of a lesson.
  * @param {Array<{id:string,text:string,voice:string,baseRate:string,pauseAfterMs?:number}>} lines
@@ -192,7 +204,16 @@ export async function synthesizeLines(lines, { outDir }) {
           // 96 kbps has been seen to succeed at 48. Losing one line's quality
           // beats losing the lesson.
           console.warn(`[tts] ${line.id} failed (${err.message}) — retrying at 48 kbps`);
-          res = await pool.request({ ...req, format: 'audio-24khz-48kbitrate-mono-mp3' });
+          try {
+            res = await pool.request({ ...req, format: 'audio-24khz-48kbitrate-mono-mp3' });
+          } catch (err2) {
+            // Last resort after a pause: a similar male voice. One line in a
+            // different voice is far better than the lesson not shipping.
+            const alt = ALT_VOICE[line.voice] || 'en-US-BrianNeural';
+            console.warn(`[tts] ${line.id} failed again (${err2.message}) — last try with ${alt}`);
+            await new Promise(r => setTimeout(r, 8000));
+            res = await pool.request({ ...req, voice: alt });
+          }
         }
       }
 

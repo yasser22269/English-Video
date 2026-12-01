@@ -50,7 +50,9 @@ export const env = {
 
   audioPreset: process.env.AUDIO_PRESET || channel.audio?.preset || 'broadcast',
   dryRun: process.env.DRY_RUN === '1',
-  ttsWorkers: Number(process.env.TTS_WORKERS || 3),
+  // Two, not three: more parallel sockets from one runner IP drew more empty
+  // (throttled) answers from the TTS service.
+  ttsWorkers: Number(process.env.TTS_WORKERS || 2),
 };
 
 /**
