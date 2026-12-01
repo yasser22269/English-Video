@@ -254,6 +254,14 @@ function midAsk(plan, { stills, choices = [] } = {}) {
   plan.say(`Quick question for you. ${spokenQuestion(q)}`, {
     note: 'Quick question', cue: 'Answer in the comments', pauseAfterMs: 1800,
   });
+  // November: 47 likes on 3,638 views (1.3%) and no lesson ever asked. The
+  // ask sits here, at the midpoint, because ~80% of viewers never reach the
+  // outro; one sentence, framed as helping other learners, not as a favour.
+  if (plan.lesson.skill !== 'short' && channel?.experiments?.likeAsk !== false) {
+    plan.say('And if this lesson is helping you, tap like. It helps other learners find it.', {
+      cue: 'Helpful? Tap like', pauseAfterMs: 1500,
+    });
+  }
   // Footage lessons go back to a clear frame for whatever comes next.
   if (!stills) plan.scene('overlay', {}, { transparent: true });
   void choices;
