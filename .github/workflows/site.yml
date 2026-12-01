@@ -55,3 +55,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      # Ping Bing/Yandex/Seznam/Naver/Yep about the pages that just went live.
+      # Never fails the deploy: the site is up either way.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            scripts
+            config
+            package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: IndexNow
+        continue-on-error: true
+        run: node scripts/indexnow.js ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}

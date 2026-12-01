@@ -140,6 +140,8 @@ function page({ title, description, canonical, body, ld = [], ogImage }) {
 ${ogImage ? `<meta property="og:image" content="${esc(ogImage)}"><meta name="twitter:card" content="summary_large_image">` : ''}
 <meta name="theme-color" content="#0b1220">
 ${SITE.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(SITE.googleSiteVerification)}">` : ''}
+${SITE.bingSiteVerification ? `<meta name="msvalidate.01" content="${esc(SITE.bingSiteVerification)}">` : ''}
+<link rel="alternate" type="application/atom+xml" title="New English lessons" href="${siteUrl('/feed.xml')}">
 <style>${CSS}</style>
 ${ld.map(jsonLd).join('\n')}
 </head><body>
@@ -379,6 +381,24 @@ ${visible.slice(0, 40).map(e => `- [${cleanTitle(e.liveTitle || e.title)}](${sit
 `);
   fs.writeFileSync(path.join(OUT, '404.html'), page({ title: 'Page not found', description: 'Page not found', canonical: siteUrl('/404.html'), body: `<h1>Page not found</h1><p><a href="${siteUrl('/')}">Go to all lessons</a></p>` }));
   fs.writeFileSync(path.join(OUT, '.nojekyll'), '');
+
+  // IndexNow: Bing, Yandex, Seznam, Naver and Yep fetch this file to confirm the
+  // key scripts/indexnow.js submits with. Bing's index is what ChatGPT Search
+  // and Copilot answer from, so this is the fastest route into answer engines.
+  if (SITE.indexNowKey) fs.writeFileSync(path.join(OUT, `${SITE.indexNowKey}.txt`), SITE.indexNowKey);
+
+  // Atom feed of the newest lessons, for feed readers and aggregators.
+  const iso = (d) => { const t = new Date(d || Date.now()); return isNaN(t) ? new Date().toISOString() : t.toISOString(); };
+  fs.writeFileSync(path.join(OUT, 'feed.xml'), `<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<title>${esc(SITE_NAME)}</title>
+<link href="${esc(siteUrl('/'))}"/>
+<link rel="self" href="${esc(siteUrl('/feed.xml'))}"/>
+<id>${esc(siteUrl('/'))}</id>
+<updated>${iso(visible[0]?.date)}</updated>
+${visible.slice(0, 50).map(e => `<entry><title>${esc(cleanTitle(e.liveTitle || e.title))}</title><link href="${esc(siteUrl(e.page))}"/><id>${esc(siteUrl(e.page))}</id><updated>${iso(e.date)}</updated><summary>${esc(`CEFR ${e.level.toUpperCase()} ${SKILL_NAMES[e.skill] || ''} lesson with video, word list, transcript and quiz.`)}</summary></entry>`).join('\n')}
+</feed>
+`);
 
   console.log(`site: ${visible.length} lesson pages (${visible.filter(e => e.lesson).length} with full lesson text), ${words.length} glossary words, ${sitemap.length} sitemap URLs -> _site/`);
 }
