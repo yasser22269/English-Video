@@ -14,7 +14,11 @@
       "Fruits and Vegetables",
       "Asking for Directions",
       "Food and Drinks",
-      "Money and Prices"
+      "Money and Prices",
+      "In the Classroom",
+      "Greetings and Introductions",
+      "Countries and Nationalities",
+      "Technology at Home"
     ],
     "a1:reading": [
       "My Family",
@@ -29,7 +33,11 @@
       "My Friends",
       "Breakfast, Lunch and Dinner",
       "Transport and Travel",
-      "My House and Rooms"
+      "My House and Rooms",
+      "Describing People",
+      "Hobbies and Free Time",
+      "My Daily Routine",
+      "My Bedroom and Furniture"
     ],
     "a2:listening": [
       "Future Plans and Intentions",
@@ -43,7 +51,13 @@
       "The Best and the Worst",
       "Money, Saving and Spending",
       "Travelling by Plane",
-      "Talking About Your Studies"
+      "Talking About Your Studies",
+      "Making Invitations",
+      "Volunteering and Helping Others",
+      "Talking on the Phone at Work",
+      "Health Problems and Advice",
+      "Describing a Photograph",
+      "Staying at a Hotel"
     ],
     "b1:speaking": [
       "Job Interviews and Strengths",
@@ -54,7 +68,9 @@
       "Describing a Turning Point",
       "Giving and Receiving Feedback",
       "Music and Memory",
-      "Sustainable Fashion"
+      "Sustainable Fashion",
+      "Friendship as an Adult",
+      "Time Management Techniques"
     ],
     "b2:vocabulary": [
       "The Attention Economy",
@@ -65,7 +81,11 @@
       "Making Plans With Friends",
       "Talking About Learning English",
       "Talking About Holidays and Trips",
-      "Prepositions People Get Wrong"
+      "Prepositions People Get Wrong",
+      "Job Interviews: The Most Common Questions",
+      "Talking About Stress and Relaxing",
+      "Talking About the Weather Naturally",
+      "Booking and Changing Appointments"
     ],
     "c1:reading": [
       "Consciousness and the Hard Problem",
@@ -74,7 +94,11 @@
       "Explaining Something Complicated Simply",
       "Writing an Email That Gets a Reply",
       "Giving Feedback Without Causing Offence",
-      "Sounding Polite When You Disagree"
+      "Sounding Polite When You Disagree",
+      "Word Stress That Changes the Meaning",
+      "Telling a Story People Want to Hear",
+      "Making a Recommendation With Confidence",
+      "Networking at a Conference"
     ],
     "a1:listening": [
       "Colours and Clothes",
@@ -90,7 +114,10 @@
       "School Subjects",
       "At a Restaurant",
       "Days, Months and Dates",
-      "Birthdays and Celebrations"
+      "Birthdays and Celebrations",
+      "The Weather",
+      "Housework and Chores",
+      "My Bedroom and Furniture"
     ],
     "a2:speaking": [
       "Comparing Cities",
@@ -106,7 +133,13 @@
       "Staying at a Hotel",
       "Talking on the Phone at Work",
       "Talking About Your Job",
-      "Small Talk with Strangers"
+      "Small Talk with Strangers",
+      "Shopping Online and Returns",
+      "Talking About Childhood",
+      "Learning a New Skill",
+      "Describing Personality",
+      "Job Interviews Basics",
+      "Going to the Bank"
     ],
     "b2:reading": [
       "Universal Basic Income",
@@ -116,7 +149,10 @@
       "Talking About Your Weekend Naturally",
       "At the Doctor: Describing Symptoms",
       "Describing Someone's Personality",
-      "Shopping and Returning Something"
+      "Shopping and Returning Something",
+      "Job Interview: Strengths and Weaknesses",
+      "Talking About the Weather Naturally",
+      "Describing Your Working Day"
     ],
     "c1:listening": [
       "The Economics of Scarcity and Choice",
@@ -128,7 +164,11 @@
       "Twelve Better Words Than Very",
       "Understanding Fast Native Conversation",
       "Academic Phrases for IELTS Writing",
-      "Making a Recommendation With Confidence"
+      "Making a Recommendation With Confidence",
+      "Explaining a Delay or a Mistake at Work",
+      "Formal English vs Everyday English",
+      "Word Stress That Changes the Meaning",
+      "Talking About Films and Books Intelligently"
     ],
     "a1:speaking": [
       "Food and Drinks",
@@ -142,7 +182,14 @@
       "Jobs and Occupations",
       "Feelings and Emotions",
       "At the Airport",
-      "Breakfast, Lunch and Dinner"
+      "Breakfast, Lunch and Dinner",
+      "The Weather",
+      "Housework and Chores",
+      "Asking for Directions",
+      "Saying Goodbye Politely",
+      "Describing People",
+      "Hobbies and Free Time",
+      "Things in My Bag"
     ],
     "a2:vocabulary": [
       "The Best and the Worst",
@@ -157,7 +204,17 @@
       "Talking About Music Taste",
       "Technology and Gadgets",
       "Money, Saving and Spending",
-      "Health Problems and Advice"
+      "Health Problems and Advice",
+      "A Problem at Work",
+      "Making Invitations",
+      "Fast Food vs Home Cooking",
+      "Neighbours and Community",
+      "Going to the Bank",
+      "Describing Your Hometown",
+      "Social Media in Daily Life",
+      "Holiday Memories",
+      "Small Talk with Strangers",
+      "Making Appointments"
     ],
     "b1:reading": [
       "Travelling on a Budget",
@@ -169,7 +226,11 @@
       "Online Shopping and Scams",
       "Artificial Intelligence at Work",
       "Learning Languages Faster",
-      "Describing a Turning Point"
+      "Describing a Turning Point",
+      "Remote Work and Productivity",
+      "Healthy Eating Habits",
+      "Job Interviews and Strengths",
+      "Dealing with Difficult People"
     ],
     "b2:listening": [
       "Gentrification and Neighbourhoods",
@@ -181,7 +242,8 @@
       "Talking About Holidays and Trips",
       "Habits in the Past: Used To",
       "Describing Your Working Day",
-      "Describing a Photo in Detail"
+      "Describing a Photo in Detail",
+      "Phrasal Verbs With Get"
     ],
     "c1:speaking": [
       "Translation and the Limits of Language",
@@ -189,7 +251,10 @@
       "Giving Feedback Without Causing Offence",
       "Apologising Like a Professional",
       "Linking Words That Make You Sound Fluent",
-      "Making a Recommendation With Confidence"
+      "Making a Recommendation With Confidence",
+      "Talking About Money and Investing",
+      "Talking About Films and Books Intelligently",
+      "Discussing the News Without Sounding Rude"
     ],
     "a2:reading": [
       "Ordering Food and Complaining Politely",
@@ -204,7 +269,18 @@
       "Travelling by Plane",
       "Learning a New Skill",
       "Describing a Photograph",
-      "Describing Your Hometown"
+      "Describing Your Hometown",
+      "Weekend Markets and Bargaining",
+      "Talking About Films and Series",
+      "Getting Lost in a New City",
+      "Describing Personality",
+      "A Problem at Work",
+      "Renting an Apartment",
+      "Public Transport Problems",
+      "Talking About Dreams and Wishes",
+      "Talking About Music Taste",
+      "Social Media in Daily Life",
+      "Making Appointments"
     ],
     "b1:listening": [
       "Culture Shock Abroad",
@@ -215,7 +291,11 @@
       "Health Insurance and Doctors",
       "Making Small Talk at Work",
       "Books That Changed My Mind",
-      "Choosing a Career Path"
+      "Choosing a Career Path",
+      "Personal Goals for This Year",
+      "Managing Personal Finances",
+      "Technology That Changed Life",
+      "Online Shopping and Scams"
     ],
     "b2:speaking": [
       "The Psychology of Habits",
@@ -224,7 +304,10 @@
       "Describing Your Working Day",
       "Job Interview: Strengths and Weaknesses",
       "Talking About the Weather Naturally",
-      "Talking About Your Studies"
+      "Talking About Your Studies",
+      "Making Suggestions and Offers",
+      "Asking for Help at Work",
+      "Talking About Stress and Relaxing"
     ],
     "c1:vocabulary": [
       "Algorithmic Bias and Accountability",
@@ -236,7 +319,10 @@
       "Understanding Fast Native Conversation",
       "Talking About the Future With Confidence",
       "Talking About Risk and Probability",
-      "Expressing Frustration Politely"
+      "Expressing Frustration Politely",
+      "Discussing the News Without Sounding Rude",
+      "Academic Phrases for IELTS Writing",
+      "Making a Recommendation With Confidence"
     ],
     "b1:vocabulary": [
       "Learning Languages Faster",
@@ -247,7 +333,9 @@
       "Comparing Education Systems",
       "Public Speaking Nerves",
       "Fake News and Media Literacy",
-      "Friendship as an Adult"
+      "Friendship as an Adult",
+      "Travelling on a Budget",
+      "Describing a Turning Point"
     ],
     "a1:short": [
       "Countries and Nationalities",
@@ -267,7 +355,26 @@
       "At the Park",
       "In the City",
       "Food and Drinks",
-      "At the Supermarket"
+      "At the Supermarket",
+      "School Subjects",
+      "At the Doctor",
+      "Greetings and Introductions",
+      "Technology at Home",
+      "Days, Months and Dates",
+      "Colours and Clothes",
+      "Describing People",
+      "Shopping for Clothes",
+      "Seasons of the Year",
+      "Feelings and Emotions",
+      "Numbers, Age and Phone Numbers",
+      "At the Hotel",
+      "Money and Prices",
+      "My Weekend",
+      "Animals and Pets",
+      "Jobs and Occupations",
+      "Fruits and Vegetables",
+      "Housework and Chores",
+      "My Daily Routine"
     ],
     "a2:short": [
       "Giving Simple Instructions",
@@ -285,7 +392,36 @@
       "Future Plans and Intentions",
       "Staying at a Hotel",
       "The Best and the Worst",
-      "Environment and Recycling"
+      "Environment and Recycling",
+      "Talking About the Weather",
+      "Renting an Apartment",
+      "Describing Personality",
+      "Making Appointments",
+      "Talking About Your Job",
+      "Small Talk with Strangers",
+      "Public Transport Problems",
+      "Describing Your Hometown",
+      "Getting Lost in a New City",
+      "Travelling by Plane",
+      "A Problem at Work",
+      "Going to the Bank",
+      "Job Interviews Basics",
+      "Fast Food vs Home Cooking",
+      "Pets and Responsibility",
+      "Money, Saving and Spending",
+      "Ordering Food and Complaining Politely",
+      "Volunteering and Helping Others",
+      "Talking About Childhood",
+      "Comparing Cities",
+      "Social Media in Daily Life",
+      "Emergencies and Calling for Help",
+      "Talking About Dreams and Wishes",
+      "Ending a Conversation Politely",
+      "Sports and Fitness Routines",
+      "Health Problems and Advice",
+      "Making Invitations",
+      "Describing Your Best Friend",
+      "Describing Your Room and Home"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -296,15 +432,43 @@
       "Exercise and Motivation",
       "Describing a Turning Point",
       "Dealing with Difficult People",
-      "Handling Stress and Burnout"
+      "Handling Stress and Burnout",
+      "Privacy and Personal Data",
+      "Remote Work and Productivity",
+      "Online Learning vs Classroom",
+      "Music and Memory",
+      "Travelling on a Budget",
+      "Food Waste at Home",
+      "Renting vs Buying a Home",
+      "Kindness and Small Acts",
+      "Work-Life Balance",
+      "Technology That Changed Life",
+      "Living in a Big City",
+      "Social Media and Mental Health",
+      "Getting a Driving Licence",
+      "Artificial Intelligence at Work"
     ],
     "b2:short": [
       "Talking About Learning English",
       "Talking About Your Job and What You Do",
       "At the Airport and on the Plane",
       "Phrasal Verbs With Get",
-      "Describing a Place You Love"
+      "Describing a Place You Love",
+      "Talking About Sport and Staying Fit",
+      "Explaining Why You Are Late",
+      "Travel Problems and How to Fix Them",
+      "Talking About Holidays and Trips",
+      "Ordering in a Restaurant Like a Local",
+      "English Idioms About Time",
+      "Talking About Your Weekend Naturally",
+      "Small Talk With Colleagues",
+      "Talking About Food and Cooking",
+      "Job Interviews: The Most Common Questions",
+      "Job Applications and Your CV",
+      "Prepositions People Get Wrong",
+      "Phone Calls in English",
+      "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-10-17T12:29:23.809Z"
+  "updatedAt": "2026-11-30T21:39:17.406Z"
 }
