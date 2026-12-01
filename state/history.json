@@ -1,5 +1,128 @@
 [
   {
+    "date": "2026-12-01",
+    "level": "b1",
+    "skill": "reading",
+    "topic": "Friendship as an Adult",
+    "title": "Friendship as an Adult — Learn English Through Story Level 3 (B1)",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 303,
+    "sizeMb": 17.7,
+    "videoId": "7T1jKRih-aA",
+    "url": "https://www.youtube.com/watch?v=7T1jKRih-aA",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 181,
+    "dir": "output/2026-12-01-b1-reading-friendship-as-an-adult"
+  },
+  {
+    "date": "2026-12-01",
+    "level": "a2",
+    "skill": "vocabulary",
+    "topic": "Staying at a Hotel",
+    "title": "at the Hotel: 10 English Words with Pictures (A2 Elementary)",
+    "searchTopic": "at the Hotel",
+    "pairedShortId": "GBl2m3XU6WY",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 265,
+    "sizeMb": 14.3,
+    "videoId": "Yt7s3kV55Wk",
+    "url": "https://www.youtube.com/watch?v=Yt7s3kV55Wk",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 193,
+    "dir": "output/2026-12-01-a2-vocabulary-staying-at-a-hotel"
+  },
+  {
+    "date": "2026-12-01",
+    "level": "a1",
+    "skill": "speaking",
+    "topic": "At the Park",
+    "title": "at the Park — English Speaking Practice & Shadowing (A1)",
+    "searchTopic": "at the Park",
+    "pairedShortId": "RKz25n0WZ3U",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 184,
+    "sizeMb": 13.2,
+    "videoId": "vqDRTo4UMEA",
+    "url": "https://www.youtube.com/watch?v=vqDRTo4UMEA",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 541,
+    "dir": "output/2026-12-01-a1-speaking-at-the-park"
+  },
+  {
+    "date": "2026-12-01",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "Things in My Bag",
+    "title": "Do You Know These 3 English Words? School Bag Items (A1) #shorts",
+    "searchTopic": "School Bag Items",
+    "pairedVideoId": "mO3hTSDdAOU",
+    "openingVariant": "new",
+    "titlePatternIndex": 4,
+    "durationSec": 30,
+    "sizeMb": 2.1,
+    "videoId": "lWWpQQXMpNs",
+    "url": "https://www.youtube.com/watch?v=lWWpQQXMpNs",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 144,
+    "dir": "output/2026-12-01-a1-short-things-in-my-bag"
+  },
+  {
+    "date": "2026-12-01",
+    "level": "b1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "Online Shopping and Scams",
+    "title": "Online Shopping: Stay Safe! | Online Shopping and Scams in English (B1) #shorts",
+    "pairedVideoId": "y12sMVzvh2s",
+    "openingVariant": "new",
+    "titlePatternIndex": 3,
+    "durationSec": 26,
+    "sizeMb": 1.7,
+    "videoId": "EcvCaxoVOQA",
+    "url": "https://www.youtube.com/watch?v=EcvCaxoVOQA",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 29,
+    "dir": "output/2026-12-01-b1-short-online-shopping-and-scams"
+  },
+  {
     "date": "2026-11-30",
     "level": "a2",
     "skill": "short",
