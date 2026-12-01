@@ -15,6 +15,7 @@ const COST = {
   playlistsInsert: 50,
   playlistsList: 1,
   commentThreadsInsert: 50,
+  captionsInsert: 400,
 };
 const DAILY_QUOTA = Number(process.env.YOUTUBE_DAILY_QUOTA || 10000);
 // Quota resets at midnight Pacific Time. A fixed UTC-8 offset was an hour off
@@ -157,6 +158,40 @@ export async function postComment(videoId, text) {
     return null;
   }
 }
+
+/**
+ * Upload a hand-made caption track. YouTube indexes caption text for search,
+ * an Arabic track lets Arabic-interface viewers find and follow the lesson, and
+ * the uploaded English track replaces ASR guesses with the exact script. At
+ * 400 units a track this is the most expensive call per byte, so callers spend
+ * it only from what is left once the day's uploads are done. Needs force-ssl,
+ * like comments: the first permission error turns it off for the run.
+ */
+let captionsDisabled = false;
+const LANGUAGE_NAMES = { en: 'English', ar: 'العربية' };
+export async function uploadCaption(videoId, file, language) {
+  if (!videoId || env.dryRun || captionsDisabled || !fs.existsSync(file) || fs.statSync(file).size < 20) return null;
+  if (!quotaAvailable(COST.captionsInsert)) return null;
+  try {
+    const youtube = google.youtube({ version: 'v3', auth: oauthClient() });
+    spend(COST.captionsInsert, `captions ${language}`);
+    const res = await youtube.captions.insert({
+      part: ['snippet'],
+      requestBody: { snippet: { videoId, language, name: LANGUAGE_NAMES[language] || language, isDraft: false } },
+      media: { mimeType: 'application/octet-stream', body: fs.createReadStream(file) },
+    });
+    return res.data;
+  } catch (err) {
+    console.warn(`[youtube] ${language} captions skipped — ${err.message}`);
+    if (/insufficient|permission|forbidden|scope/i.test(err.message) || err.code === 403) {
+      captionsDisabled = true;
+      console.warn('[youtube] caption uploads turned off for this run — re-run `npm run auth:youtube` to grant youtube.force-ssl');
+    }
+    return null;
+  }
+}
+
+export const CAPTION_COST = COST.captionsInsert;
 
 /* ── playlists ─────────────────────────────────────────────────────────────
  * A viewer who finishes a lesson either leaves or watches the next one, and a

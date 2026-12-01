@@ -14,7 +14,7 @@ import { SceneRenderer, renderThumbnail } from './lib/render.js';
 import { buildAss, buildSrt } from './lib/ass.js';
 import { composeStills, composeFootage, generateGradientBackground } from './lib/compose.js';
 import { saveLessonForSite } from './lib/site.js';
-import { uploadVideo, verifyCredentials, quotaStatus, playlistsFor, resolvePlaylists, addToPlaylists, postComment } from './lib/youtube.js';
+import { uploadVideo, verifyCredentials, quotaStatus, playlistsFor, resolvePlaylists, addToPlaylists, postComment, uploadCaption, CAPTION_COST } from './lib/youtube.js';
 
 const argv = process.argv.slice(2);
 const has = (flag) => argv.includes(`--${flag}`);
@@ -391,6 +391,21 @@ async function main() {
   if (failures.length && process.env.GITHUB_ACTIONS) {
     // A green run that shipped one video of five went unnoticed for weeks.
     console.log(`::warning title=${failures.length} of ${batch.length} videos not published::${failures.map(f => `${f.level}/${f.skill}: ${f.error.split('\n')[0].slice(0, 120)}`).join(' | ')}`);
+  }
+
+  // Caption tracks from what the day's quota has left. Only once the whole
+  // batch shipped (a later run may still need 1,650 units per missing video)
+  // and only for long lessons: a Short's captions are its on-screen words.
+  const tracks = channel.youtube.captionTracks || [];
+  if (upload && !failures.length && tracks.length) {
+    const reserve = 200;
+    for (const lang of tracks) {
+      for (const r of results.filter(x => x.videoId && x.skill !== 'short')) {
+        if (quotaStatus().remaining < CAPTION_COST + reserve) break;
+        const ok = await uploadCaption(r.videoId, path.join(paths.root, r.dir, `captions.${lang}.srt`), lang);
+        if (ok) console.log(`  captions ${lang} -> ${r.videoId}`);
+      }
+    }
   }
 
   console.log('\n──────── summary ────────');

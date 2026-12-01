@@ -190,6 +190,12 @@ Failures are isolated per level: if B2 cannot be written, the other four still p
 
 `node scripts/build-site.js` (or `--offline`) writes `_site/`: a page per published video with the embed, word list, chapters and — for lessons saved in `state/lessons/` since Dec 2026 — the full transcript, translation and quiz; level pages, an A–Z glossary, `sitemap.xml` with video entries, `robots.txt` and `llms.txt`. Every page carries VideoObject, LearningResource, DefinedTermSet and BreadcrumbList JSON-LD. `.github/workflows/site.yml` deploys it to GitHub Pages after each daily run; long-lesson descriptions link to their page. Configure in `config/channel.json → site`.
 
+Discovery: the build also writes `feed.xml` (Atom) and the IndexNow key file; after each deploy `scripts/indexnow.js` submits the pages changed in the last 3 days (`--all` on a manual dispatch) to Bing, Yandex, Seznam, Naver and Yep in one POST — Bing's index is what ChatGPT Search and Copilot answer from. Google does not take IndexNow: submit `sitemap.xml` in Search Console and put its token in `site.googleSiteVerification` (`site.bingSiteVerification` for Bing Webmaster Tools). Note that `robots.txt` under `/English-Video/` is not at the host root, so crawlers only learn the sitemap from those consoles.
+
+## Caption tracks
+
+`youtube.captionTracks` (default `["ar", "en"]`) uploads the SRT files every lesson already builds, at 400 units a track, only after the whole batch has shipped and only while 600 units remain — usually the Arabic track for two lessons a day. Needs the `youtube.force-ssl` scope; without it the first 403 turns uploads off for the run.
+
 ---
 
 ## Content rotation
