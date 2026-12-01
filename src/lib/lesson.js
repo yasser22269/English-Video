@@ -1,3 +1,4 @@
+import { siteEnabled, siteUrl, lessonPagePath } from './site.js';
 import { generateJson } from './llm.js';
 import { levelConfig, skillConfig, translation, channel } from './config.js';
 import { openingVariant, normalizeCommentQuestion, openingChapterLabel, dayNumber } from './build.js';
@@ -505,6 +506,14 @@ function buildTags(lesson, skill, ch, { wordCount, levelName }) {
   return tags;
 }
 
+/** The companion-site page for this lesson, or null when the site is off. */
+function lessonPageUrl(lesson, date) {
+  if (!siteEnabled() || !lesson.topic || !lesson.level) return null;
+  const d = lesson.date || (date instanceof Date ? date.toISOString() : date);
+  if (!d) return null;
+  return siteUrl(lessonPagePath({ level: lesson.level, skill: lesson.skill, topic: lesson.topic, date: d }));
+}
+
 export function buildMetadata(lesson, { channel: ch = channel, playlists = [], chapters = [], date = null, shortIndex = 0 } = {}) {
   const skill = skillConfig(lesson.skill);
   const lvl = levelConfig(lesson.level);
@@ -553,6 +562,8 @@ export function buildMetadata(lesson, { channel: ch = channel, playlists = [], c
     const short = shortsUrl(lesson.pairedShort);
     if (short) lines.push(`▶ 60-second version: ${short}`);
     if (levelPlaylist?.id) lines.push(`▶ Next lesson (${LEVEL}): ${playlistLink(levelPlaylist.id)}`);
+    const page = lessonPageUrl(lesson, date);
+    if (page) lines.push(`📄 Transcript, word list & quiz: ${page}`);
 
     const q = clean(question).replace(/\s*👇\s*$/u, '');
     lines.push('', `❓ Today's question: ${q}${/comment/i.test(q) ? '' : ' — answer in the comments.'}`);

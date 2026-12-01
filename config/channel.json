@@ -293,5 +293,11 @@
   "experiments": {
     "newOpening": "alternate",
     "midAsk": true
+  },
+  "site": {
+    "enabled": true,
+    "baseUrl": "https://yasser22269.github.io/English-Video",
+    "name": "Daily English Lessons — Free English Lessons A1 to C1",
+    "googleSiteVerification": ""
   }
 }

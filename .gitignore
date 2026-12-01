@@ -12,3 +12,4 @@ research*.json
 newcohort.json
 search*.json
 __pycache__/
+_site/

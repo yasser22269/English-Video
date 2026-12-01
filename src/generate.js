@@ -13,6 +13,7 @@ import { generateImages, fetchFootage, gradeFootage, extractFrame } from './lib/
 import { SceneRenderer, renderThumbnail } from './lib/render.js';
 import { buildAss, buildSrt } from './lib/ass.js';
 import { composeStills, composeFootage, generateGradientBackground } from './lib/compose.js';
+import { saveLessonForSite } from './lib/site.js';
 import { uploadVideo, verifyCredentials, quotaStatus, playlistsFor, resolvePlaylists, addToPlaylists, postComment } from './lib/youtube.js';
 
 const argv = process.argv.slice(2);
@@ -307,6 +308,8 @@ async function buildOne({ level, skill, date, upload, slot = null, shortIndex = 
   };
   // Rehearsals should leave no trace in the published run log.
   if (upload) appendHistory(entry);
+  // The lesson text feeds the companion site (transcript, words, quiz).
+  if (upload && entry.videoId) saveLessonForSite(entry.videoId, lesson, { date: stamp });
   fs.writeFileSync(path.join(workDir, 'metadata.json'), JSON.stringify({ ...entry, ...meta }, null, 2));
   log('done', `${entry.buildSeconds}s`);
   return entry;
