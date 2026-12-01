@@ -92,7 +92,8 @@ const cohortPrev = await cohort(mature(publishedIn(addDays(prevStart, -7), addDa
 
 const bySkill = {};
 for (const r of cohortThis.rows) {
-  const k = r.skill;
+  // Shorts are split by format so the quiz-vs-classic test reads directly.
+  const k = r.skill === 'short' && r.shortFormat ? `short-${r.shortFormat}` : r.skill;
   bySkill[k] ??= { videos: 0, views: 0, weighted: 0 };
   bySkill[k].videos++;
   bySkill[k].views += r.v7;

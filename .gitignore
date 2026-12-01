@@ -11,3 +11,4 @@ scripts/yt-client-secret.json
 research*.json
 newcohort.json
 search*.json
+__pycache__/

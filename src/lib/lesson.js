@@ -156,7 +156,9 @@ A Short is watched on a phone by someone scrolling. The first sentence decides w
 Return this exact shape:
 {
   "title": "punchy title under 50 characters, no level name, no hashtags",
-  "hook": "ONE spoken sentence of 6 to 10 words that challenges the viewer, e.g. 'Three words every beginner needs at the airport.' Never a question about subscribing.",
+  "hook": "${opts.shortFormat === 'quiz'
+    ? "ONE spoken sentence of 6 to 10 words daring the viewer to guess, e.g. 'Can you guess these three airport words?' Never mention subscribing."
+    : "ONE spoken sentence of 6 to 10 words that challenges the viewer, e.g. 'Three words every beginner needs at the airport.' Never a question about subscribing."}",
   "words": [
     {
       "word": "the target word or short phrase",
@@ -247,6 +249,36 @@ const VALIDATORS = {
   },
 };
 
+/**
+ * Fill the parts a model sometimes forgets but that never need its creativity.
+ * On 30 Nov a complete B1 vocabulary lesson was thrown away for "missing
+ * outro", and the retry then hit Groq's rate limit and lost the lesson. A
+ * stock sign-off costs the viewer nothing; a missing video costs the day.
+ */
+const DEFAULT_OUTRO = {
+  vocabulary: 'Say each word out loud one more time. Come back tomorrow for a new lesson.',
+  reading: 'Read the story again tomorrow and you will understand even more. See you in the next lesson.',
+  listening: 'Now play it again without the subtitles and see how much you catch. See you tomorrow.',
+  speaking: 'Record yourself saying these phrases and compare. Come back tomorrow for more practice.',
+};
+export function repairLesson(skill, lesson) {
+  if (!lesson || typeof lesson !== 'object') return lesson;
+  if (DEFAULT_OUTRO[skill] && (typeof lesson.outro !== 'string' || !lesson.outro.trim())) {
+    lesson.outro = DEFAULT_OUTRO[skill];
+  }
+  // Strip pictographs from every spoken string: they are unpronounceable and
+  // produced the 0-byte TTS failures.
+  const scrub = (v) => typeof v === 'string'
+    ? v.replace(/[\p{Extended_Pictographic}️‍]/gu, '').replace(/\s{2,}/g, ' ').trim()
+    : Array.isArray(v) ? v.map(scrub)
+      : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, scrub(x)])) : v;
+  for (const key of Object.keys(lesson)) {
+    if (key === 'title' || key === 'pairedVideo') continue;
+    lesson[key] = scrub(lesson[key]);
+  }
+  return lesson;
+}
+
 /** Small deterministic PRNG so a re-run of the same lesson shuffles identically. */
 function seededRandom(seed) {
   let h = 2166136261;
@@ -299,7 +331,7 @@ function shuffleAnswers(lesson) {
  * searchTopic, pairedVideo {videoId,url,topic,title,level} (Shorts),
  * pairedShort {videoId,url} (long lessons), shortIndex, date, opening.
  */
-const CARRIED = ['searchTopic', 'pairedVideo', 'pairedShort', 'shortIndex'];
+const CARRIED = ['searchTopic', 'pairedVideo', 'pairedShort', 'shortIndex', 'shortFormat'];
 
 export async function writeLesson({ level, skill, topic, focus, footage, ...extra }) {
   const lvl = levelConfig(level);
@@ -315,10 +347,10 @@ export async function writeLesson({ level, skill, topic, focus, footage, ...extr
     ? null
     : (extra.opening === 'new' || extra.opening === 'old' ? extra.opening : openingVariant(date || new Date(), channel));
 
-  const lesson = await generateJson(build(level, topic, focus, { opening, pairedVideo: extra.pairedVideo }), {
+  const lesson = await generateJson(build(level, topic, focus, { opening, pairedVideo: extra.pairedVideo, shortFormat: extra.shortFormat }), {
     temperature: 0.9,
     maxTokens: 12000,
-    validate: (l) => VALIDATORS[skill](l, lvl),
+    validate: (l) => VALIDATORS[skill](repairLesson(skill, l), lvl),
   });
 
   lesson.level = level;

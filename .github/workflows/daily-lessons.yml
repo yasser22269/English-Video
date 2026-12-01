@@ -8,6 +8,13 @@ on:
     # top-of-the-hour jobs, and the old '0 9' schedule actually started between
     # 12:18 and 15:36 UTC across September.
     - cron: '17 8 * * *'
+    # Backup triggers. In November runs started 8-13 hours after 08:17 and some
+    # days lost videos to transient failures. generate.js skips everything
+    # already published today, so a later trigger only finishes what failed —
+    # or does the whole day if the first trigger never started.
+    - cron: '47 11 * * *'
+    - cron: '17 15 * * *'
+    - cron: '37 19 * * *'
   workflow_dispatch:
     inputs:
       level:
@@ -142,6 +149,9 @@ jobs:
           YOUTUBE_PRIVACY: ${{ vars.YOUTUBE_PRIVACY || 'public' }}
           AUDIO_PRESET: ${{ vars.AUDIO_PRESET || 'broadcast' }}
           IMAGE_PROVIDER: ${{ vars.IMAGE_PROVIDER || 'pollinations' }}
+          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          GEMINI_FALLBACK_MODELS: ${{ vars.GEMINI_FALLBACK_MODELS }}
         run: |
           ARGS=""
           if [ -n "${{ github.event.inputs.level }}" ]; then

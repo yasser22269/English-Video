@@ -122,6 +122,34 @@ class WorkerPool {
 }
 
 /**
+ * What the TTS service can actually pronounce.
+ *
+ * On 29-30 Nov 2026 four lessons died with "suspiciously small audio (0
+ * bytes)": the model had written a line that was only an emoji or a run of
+ * dashes, the service answers that with no audio at all, and one silent line
+ * failed the whole lesson. Pictographs are stripped (they are never meant to be
+ * read), the ellipsis character is spelled out (it came back as a garbage word
+ * boundary), and a line with nothing pronounceable left becomes a short
+ * silence instead of an error.
+ */
+export function speakableText(text) {
+  return String(text ?? '')
+    .replace(/[\p{Extended_Pictographic}\u{1F1E6}-\u{1F1FF}️‍⃣]/gu, '')
+    .replace(/…/g, '...')
+    .replace(/\s*[–—]\s*/g, ', ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+export const isSpeakable = (text) => /[\p{L}\p{N}]/u.test(speakableText(text));
+
+async function silentClip(file, ms = 350) {
+  await run('ffmpeg', ['-y', '-f', 'lavfi', '-i', 'anullsrc=r=24000:cl=mono',
+    '-t', (ms / 1000).toFixed(3), '-c:a', 'libmp3lame', '-b:a', '96k', file]);
+  return { words: [] };
+}
+
+/**
  * Synthesize every narration line of a lesson.
  * @param {Array<{id:string,text:string,voice:string,baseRate:string,pauseAfterMs?:number}>} lines
  * @returns the same lines with { file, durationMs, pauseAfterMs, words:[{text,startMs,endMs}] }
@@ -149,15 +177,24 @@ export async function synthesizeLines(lines, { outDir }) {
         } catch { /* rewrite it below */ }
       }
 
-      const res = cached || await pool.request({
-        id: line.id,
-        text: line.text,
-        voice: line.voice,
-        rate,
-        pitch,
-        volume: '+0%',
-        output: file,
-      });
+      const spoken = speakableText(line.text);
+      let res = cached;
+      if (!res && !isSpeakable(spoken)) {
+        console.warn(`[tts] ${line.id}: nothing pronounceable in ${JSON.stringify(line.text).slice(0, 40)} — using a short silence`);
+        res = await silentClip(file);
+      }
+      if (!res) {
+        const req = { id: line.id, text: spoken, voice: line.voice, rate, pitch, volume: '+0%', output: file };
+        try {
+          res = await pool.request(req);
+        } catch (err) {
+          // One more try at the library's default bitrate: an empty answer at
+          // 96 kbps has been seen to succeed at 48. Losing one line's quality
+          // beats losing the lesson.
+          console.warn(`[tts] ${line.id} failed (${err.message}) — retrying at 48 kbps`);
+          res = await pool.request({ ...req, format: 'audio-24khz-48kbitrate-mono-mp3' });
+        }
+      }
 
       const durationMs = Math.round((await ffprobeDuration(file)) * 1000);
       const words = (res.words || []).map(w => ({

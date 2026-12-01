@@ -148,6 +148,12 @@ const LAYOUTS = {
     ${art(d, 'small')}
     <div class="example">${mark(d.example, d.word)}</div>`,
 
+  // Quiz Short: the definition is the question; the dots hint at word length.
+  'short-guess': (d) => `
+    <div class="count">${esc(d.counter)} · guess the word</div>
+    <div class="hook">${esc(d.meaning)}</div>
+    <div class="term">${Array.from({ length: Math.min(Number(d.letters) || 5, 14) }, () => '_').join(' ')}</div>`,
+
   // Growth plan C2: name the paired lesson and point down at YouTube's
   // related-video pill, which sits just above the channel name.
   'short-end': (d) => `
@@ -158,6 +164,7 @@ const LAYOUTS = {
       : `<div class="end-h">▶ Full lessons on the channel</div>
     <div class="end-sub">${esc(d.level)} · a new one every day</div>`}
     <div class="chips">${(d.chips || []).map(c => `<span class="chip">${esc(c)}</span>`).join('')}</div>
+    <div class="end-sub">Knew all three? Tap like.</div>
     ${d.pairedTopic ? '<div class="end-arrow">↓</div>' : ''}`,
 };
 

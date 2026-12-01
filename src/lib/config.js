@@ -36,7 +36,7 @@ export const env = {
   groqKey: process.env.GROQ_API_KEY || '',
   groqModel: process.env.GROQ_MODEL || 'openai/gpt-oss-120b',
   openrouterKey: process.env.OPENROUTER_API_KEY || '',
-  openrouterModel: process.env.OPENROUTER_MODEL || 'z-ai/glm-5.2:free',
+  openrouterModel: process.env.OPENROUTER_MODEL || 'openrouter/free',
 
   pexelsKey: process.env.PEXELS_API_KEY || process.env.VITE_PEXELS_API_KEY || '',
   pixabayKey: process.env.PIXABAY_API_KEY || process.env.VITE_PIXABAY_API_KEY || '',

@@ -44,6 +44,15 @@ function appendHistory(entry) {
   fs.writeFileSync(HISTORY, JSON.stringify(list.slice(0, 500), null, 2));
 }
 
+/** Which of today's batch items already have a published video in history. */
+function uploadedOn(stamp) {
+  let list = [];
+  try { list = JSON.parse(fs.readFileSync(HISTORY, 'utf8')); } catch { /* none yet */ }
+  const today = list.filter(e => e.date === stamp && e.videoId);
+  return (item) => today.some(e => e.level === item.level && e.skill === item.skill
+    && (item.skill !== 'short' || e.shortIndex === undefined || e.shortIndex === (item.shortIndex ?? 0)));
+}
+
 /** The fragment the eye should land on first, coloured in the thumbnail. */
 function thumbnailHighlight(lesson) {
   const headline = String(lesson.title || '').trim();
@@ -77,7 +86,7 @@ function thumbnailSub(lesson, skill) {
   }
 }
 
-async function buildOne({ level, skill, date, upload, slot = null, shortIndex = 0 }) {
+async function buildOne({ level, skill, date, upload, slot = null, shortIndex = 0, shortFormat = 'classic' }) {
   const started = Date.now();
   const lvl = levelConfig(level);
   const skl = skillConfig(skill);
@@ -100,7 +109,7 @@ async function buildOne({ level, skill, date, upload, slot = null, shortIndex = 
   const pairedShort = !isShort ? pairedShortFor(level, topic.topic, date) : null;
   const context = {
     searchTopic: topic.searchTopic, date: stamp,
-    ...(isShort ? { shortIndex, pairedVideo: topic.pairedVideo } :
+    ...(isShort ? { shortIndex, shortFormat, pairedVideo: topic.pairedVideo } :
       { pairedShort: pairedShort ? { videoId: pairedShort.videoId, url: pairedShort.url || 'https://youtube.com/shorts/' + pairedShort.videoId } : undefined }),
   };
   const lessonFile = path.join(workDir, 'lesson.json');
@@ -284,7 +293,7 @@ async function buildOne({ level, skill, date, upload, slot = null, shortIndex = 
   if (upload) topic.commit();
 
   const entry = {
-    date: stamp, level, skill, topic: topic.topic, title: meta.title,
+    date: stamp, level, skill, ...(isShort ? { shortIndex, shortFormat } : {}), topic: topic.topic, title: meta.title,
     searchTopic: lesson.searchTopic,
     pairedVideoId: lesson.pairedVideo?.videoId, pairedShortId: lesson.pairedShort?.videoId,
     openingVariant: lesson.opening || (typeof build.openingVariant === 'function' ? build.openingVariant(date, channel) : 'old'),
@@ -309,12 +318,23 @@ async function main() {
 
   let batch;
   if (arg('level')) {
-    batch = [{ level: arg('level'), skill: arg('skill') || 'vocabulary', date }];
+    batch = [{ level: arg('level'), skill: arg('skill') || 'vocabulary', date, ...(arg('format') ? { shortFormat: arg('format') } : {}) }];
   } else {
     batch = [...todaysShorts(date), ...todaysBatch(date)];
     // Shorts on top of the long lessons — see todaysShorts for why there are two.
 
     if (arg('only')) batch = batch.filter(b => b.level === arg('only'));
+
+    // The workflow fires several times a day (GitHub starts scheduled runs
+    // anywhere from minutes to 13 hours late, and sometimes not at all). The
+    // first run to start does the day; later ones only finish what failed.
+    if (!has('plan') && !has('force')) {
+      const done = uploadedOn(date.toISOString().slice(0, 10));
+      const before = batch.length;
+      batch = batch.filter(b => !done(b));
+      if (before !== batch.length) console.log(`${before - batch.length} of ${before} videos for today are already published — skipping them`);
+      if (!batch.length) { console.log('Nothing left to build today.'); return; }
+    }
   }
 
   if (has('plan')) {
@@ -345,6 +365,29 @@ async function main() {
       if (process.env.DEBUG) console.error(err.stack);
       failures.push({ ...item, error: err.message });
     }
+  }
+
+  // Second chance. Every November failure was weather — a model at "high
+  // demand", a tokens-per-minute window, one unpronounceable line — and the
+  // run moved on and shipped 1 to 3 videos instead of 5. Whatever a failed
+  // build already produced (lesson.json, synthesized lines) is cached in its
+  // work dir, so a retry a minute later costs little and usually lands.
+  if (failures.length && !has('no-retry')) {
+    const waitSec = Number(process.env.RETRY_WAIT_SEC || 60);
+    console.log(`\n${failures.length} build(s) failed — retrying once in ${waitSec}s`);
+    await new Promise(r => setTimeout(r, waitSec * 1000));
+    for (const item of failures.splice(0)) {
+      try {
+        results.push(await buildOne({ ...item, upload }));
+      } catch (err) {
+        console.error(`\n!! ${item.level}/${item.skill} failed again: ${err.message}`);
+        failures.push({ ...item, error: err.message });
+      }
+    }
+  }
+  if (failures.length && process.env.GITHUB_ACTIONS) {
+    // A green run that shipped one video of five went unnoticed for weeks.
+    console.log(`::warning title=${failures.length} of ${batch.length} videos not published::${failures.map(f => `${f.level}/${f.skill}: ${f.error.split('\n')[0].slice(0, 120)}`).join(' | ')}`);
   }
 
   console.log('\n──────── summary ────────');

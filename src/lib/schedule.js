@@ -60,7 +60,11 @@ export function todaysShorts(date = new Date()) {
   for (let i = 0; i < perDay; i++) {
     const level = cfg.levels[(dayIndex(date) * perDay + i) % cfg.levels.length];
     // Each Short gets its own hour so two do not land in the same minute.
-    out.push({ level, skill: 'short', date, shortIndex: i, slot: cfg.slots?.[i] || null });
+    // Experiment E2: formats alternate across days AND slots, so each arm gets
+    // the same mix of levels and publish times.
+    const formats = cfg.formats?.length ? cfg.formats : ['classic'];
+    const shortFormat = formats[(dayIndex(date) + i) % formats.length];
+    out.push({ level, skill: 'short', date, shortIndex: i, shortFormat, slot: cfg.slots?.[i] || null });
   }
   return out;
 }

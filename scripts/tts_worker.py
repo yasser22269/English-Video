@@ -60,7 +60,7 @@ def clean(text: str) -> str:
     return text
 
 
-async def _synth_chunk(session, cfg, chunk: bytes):
+async def _synth_chunk(session, cfg, chunk: bytes, fmt: str = OUTPUT_FORMAT):
     """One websocket round trip. Returns (audio_bytes, word_boundaries)."""
     url = (f"{WSS_URL}&Sec-MS-GEC={DRM.generate_sec_ms_gec()}"
            f"&Sec-MS-GEC-Version={SEC_MS_GEC_VERSION}&ConnectionId={connect_id()}")
@@ -76,7 +76,7 @@ async def _synth_chunk(session, cfg, chunk: bytes):
             "Path:speech.config\r\n\r\n"
             '{"context":{"synthesis":{"audio":{"metadataoptions":{'
             '"sentenceBoundaryEnabled":"false","wordBoundaryEnabled":"true"},'
-            f'"outputFormat":"{OUTPUT_FORMAT}"'
+            f'"outputFormat":"{fmt}"'
             "}}}}\r\n"
         )
         await ws.send_str(ssml_headers_plus_data(connect_id(), date_to_string(), mkssml(cfg, chunk)))
@@ -118,6 +118,8 @@ async def synth(req: dict) -> dict:
         req.get('pitch', '+0Hz'),
         'WordBoundary',
     )
+    fmt = req.get('format') or OUTPUT_FORMAT
+    bitrate = int(re.search(r'-(\d+)kbitrate', fmt).group(1)) * 1000
     chunks = split_text_by_byte_length(escape(remove_incompatible_characters(text)), 4096)
 
     audio = bytearray()
@@ -126,8 +128,8 @@ async def synth(req: dict) -> dict:
         for chunk in chunks:
             # Offsets restart at zero per chunk; shift by the audio already
             # written. Constant-bitrate MP3 makes bytes -> ticks exact.
-            offset = len(audio) * 8 * TICKS_PER_SECOND // BITRATE_BPS
-            part_audio, part_words = await _synth_chunk(session, cfg, chunk)
+            offset = len(audio) * 8 * TICKS_PER_SECOND // bitrate
+            part_audio, part_words = await _synth_chunk(session, cfg, chunk, fmt)
             for w in part_words:
                 w['o'] += offset
             audio += part_audio

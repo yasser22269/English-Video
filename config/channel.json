@@ -272,6 +272,10 @@
       "slots": [
         "14:00",
         "19:00"
+      ],
+      "formats": [
+        "classic",
+        "quiz"
       ]
     },
     "note": "Three long lessons daily (A1, A2, and alternating B1/B2) plus two Shorts, weighted to A1/A2. C1 remains available for manual builds. Budget: 8,000 inserts + 150 thumbnails + 300 playlist adds + 250 comments = 8,700 units; optional Shorts playlist adds 100.",

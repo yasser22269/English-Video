@@ -127,9 +127,14 @@ export async function uploadVideo({ videoPath, thumbPath, title, description, ta
   return { videoId, url: `https://www.youtube.com/watch?v=${videoId}` };
 }
 
-/** Posting a question is best effort: old OAuth tokens may lack force-ssl. */
+/**
+ * Posting a question is best effort: old OAuth tokens may lack force-ssl.
+ * Without that scope every call is a guaranteed 403 that still costs 50 units,
+ * so the first permission error turns commenting off for the rest of the run.
+ */
+let commentsDisabled = false;
 export async function postComment(videoId, text) {
-  if (!videoId || !text || env.dryRun) return null;
+  if (!videoId || !text || env.dryRun || commentsDisabled) return null;
   if (!quotaAvailable(COST.commentThreadsInsert)) {
     console.warn('[youtube] question comment skipped — quota exhausted');
     return null;
@@ -145,6 +150,10 @@ export async function postComment(videoId, text) {
     return res.data;
   } catch (err) {
     console.warn('[youtube] question comment skipped — ' + err.message);
+    if (/insufficient|permission|forbidden|scope|disabled comments/i.test(err.message) || err.code === 403) {
+      commentsDisabled = true;
+      console.warn('[youtube] comments turned off for this run — re-run `npm run auth:youtube` to grant youtube.force-ssl');
+    }
     return null;
   }
 }

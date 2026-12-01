@@ -720,17 +720,27 @@ function buildShort(plan) {
   const { lesson, lvl } = plan;
   const words = lesson.words;
 
-  plan.scene('short-hook', { hook: lesson.hook, chips: words.map(w => w.word) });
+  const quiz = lesson.shortFormat === 'quiz';
+  // Quiz Shorts hide the answers: showing the three chips under the hook
+  // would give the game away.
+  plan.scene('short-hook', { hook: lesson.hook, chips: quiz ? words.map((_, i) => `${i + 1} ?`) : words.map(w => w.word) });
   plan.say(lesson.hook, { pauseAfterMs: 260 });
 
   words.forEach((w, i) => {
+    if (quiz) {
+      // Experiment E2 ("guess the word"): the meaning comes first, then a beat
+      // of silence to answer in, then the reveal. Active recall is better
+      // teaching, and the open loop is what keeps a thumb from swiping.
+      plan.scene('short-guess', { counter: `${i + 1}/${words.length}`, meaning: w.meaning, letters: String(w.word).length });
+      plan.say(w.meaning, { pauseAfterMs: 1500, cue: 'Say the word before I do!' });
+    }
     const imgId = plan.image(`short-${i + 1}`, w.image_prompt || `${w.word}, ${lesson.topic}`, `${w.word} ${lesson.topic}`);
     plan.scene('short-word', {
       counter: `${i + 1}/${words.length}`,
       word: w.word, ipa: w.ipa, meaning_ar: w.meaning_ar, imageId: imgId,
     });
     plan.say(`${w.word}.`, { rate: shiftRate(lvl.rate, -6), pauseAfterMs: 380 });
-    plan.say(w.meaning, { ar: w.meaning_ar, pauseAfterMs: 240 });
+    if (!quiz) plan.say(w.meaning, { ar: w.meaning_ar, pauseAfterMs: 240 });
 
     plan.scene('short-example', { counter: `${i + 1}/${words.length}`, word: w.word, example: w.example, imageId: imgId });
     // C8: after the last word, a 1.5 s on-screen-only question in the silence
@@ -739,7 +749,7 @@ function buildShort(plan) {
     plan.say(w.example, {
       ar: w.example_ar || null,
       pauseAfterMs: last ? 1920 : 320,
-      ...(last ? { cue: 'Which one was new? 1, 2 or 3' } : {}),
+      ...(last ? { cue: quiz ? 'How many did you get? Comment 0-3' : 'Which one was new? 1, 2 or 3' } : {}),
     });
   });
 

@@ -142,7 +142,12 @@ function liftForVertical(header) {
     const top = a >= 7 && a <= 9;
     const lift = bottom ? 500 : top ? 150 : 0;
     const left = a === 1 ? 64 : 60;
-    return `Style: ${name},${mid},${align},${left},150,${Number(mv) + lift},${enc}${cr}`;
+    // The practice cue shows in the silence after a line, when the caption
+    // has already faded (tail <= 220 ms, cue starts at +260 ms). Lifted with the
+    // rest it landed on the example sentence in the Short's card, so on a
+    // vertical frame it takes the caption band instead.
+    const mvOut = name === 'CUE' ? 168 + lift + 20 : Number(mv) + lift;
+    return `Style: ${name},${mid},${align},${left},150,${mvOut},${enc}${cr}`;
   });
 }
 
