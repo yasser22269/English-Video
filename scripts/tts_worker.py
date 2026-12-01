@@ -38,7 +38,10 @@ from edge_tts.drm import DRM
 OUTPUT_FORMAT = os.environ.get('EDGE_TTS_FORMAT', 'audio-24khz-96kbitrate-mono-mp3')
 BITRATE_BPS = int(re.search(r'-(\d+)kbitrate', OUTPUT_FORMAT).group(1)) * 1000
 TICKS_PER_SECOND = 10_000_000
-MAX_ATTEMPTS = 3
+# Empty (0-byte) answers are throttling, far more frequent from datacenter IPs
+# (1 Dec CI run: 7 of 63 lines in one lesson). They clear within seconds, so
+# retry more often and back off longer than for a handshake error.
+MAX_ATTEMPTS = 5
 
 # Zero-width and bidi control marks: the service rejects some and silently
 # mis-times word boundaries around the rest.
@@ -164,7 +167,7 @@ async def handle(req: dict) -> dict:
         except Exception as exc:                   # noqa: BLE001 - reported back to Node
             last = exc
             if attempt < MAX_ATTEMPTS:
-                await asyncio.sleep(1.5 * attempt)
+                await asyncio.sleep(2.5 * attempt)
     return {'id': req.get('id'), 'ok': False, 'error': f'{type(last).__name__}: {last}'}
 
 
