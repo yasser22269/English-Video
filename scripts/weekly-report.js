@@ -18,7 +18,7 @@
 import fs from 'fs';
 import path from 'path';
 import { google } from 'googleapis';
-import { env, paths } from '../src/lib/config.js';
+import { env, paths, channel } from '../src/lib/config.js';
 
 const argv = process.argv.slice(2);
 const endArg = argv.includes('--end') ? argv[argv.indexOf('--end') + 1] : null;
@@ -92,7 +92,8 @@ const cohortPrev = await cohort(mature(publishedIn(addDays(prevStart, -7), addDa
 
 const bySkill = {};
 for (const r of cohortThis.rows) {
-  const k = r.skill;
+  // Shorts are split by format so the quiz-vs-classic test reads directly.
+  const k = r.skill === 'short' && r.shortFormat ? `short-${r.shortFormat}` : r.skill;
   bySkill[k] ??= { videos: 0, views: 0, weighted: 0 };
   bySkill[k].videos++;
   bySkill[k].views += r.v7;
@@ -112,12 +113,21 @@ const md = [];
 md.push(`# Weekly report — ${start} to ${end}`, '');
 md.push(`Channel: **${ch.subscriberCount} subscribers · ${ch.viewCount} lifetime views · ${ch.videoCount} videos**`, '');
 
+// Delivery: in November the daily run stayed green while shipping 1-3 of 5
+// videos, and nothing surfaced it for weeks.
+{
+  const expected = 7 * ((channel.batch?.shorts?.enabled ? channel.batch.shorts.perDay || 1 : 0) + 3);
+  const shipped = history.filter(h => h.videoId && h.date >= start && h.date <= end).length;
+  const per1k = (w, k) => (w?.views ? (1000 * (w[k] || 0) / w.views).toFixed(1) : '—');
+  md.push(`Uploads this week: **${shipped} of ${expected} planned**${shipped < expected * 0.9 ? ' ⚠️ — check the daily run summaries' : ''} · likes per 1,000 views: **${per1k(thisWeek, 'likes')}** (last week ${per1k(lastWeek, 'likes')})`, '');
+}
+
 md.push('## This week vs last week', '');
 md.push('| | This week | Last week | Change |', '|---|---|---|---|');
 for (const [label, key, unit] of [
   ['Views', 'views', ''], ['Watch minutes', 'estimatedMinutesWatched', ''],
   ['Avg view duration (s)', 'averageViewDuration', 's'], ['Avg view percentage', 'averageViewPercentage', '%'],
-  ['Subscribers gained', 'subscribersGained', ''], ['Comments', 'comments', ''],
+  ['Subscribers gained', 'subscribersGained', ''], ['Likes', 'likes', ''], ['Comments', 'comments', ''],
 ]) {
   md.push(`| ${label} | ${fmt(thisWeek[key])} | ${fmt(lastWeek[key])} | ${delta(thisWeek[key], lastWeek[key], unit)} |`);
 }

@@ -2,9 +2,10 @@
 import fs from 'fs';
 import path from 'path';
 import { channel, levelConfig, skillConfig, paths, env, fontConfig } from './lib/config.js';
-import { todaysBatch, todaysShorts, pickTopic, slugify, dayIndex, publishAtFor, publishAtSlot, describeSlot } from './lib/schedule.js';
+import { todaysBatch, todaysShorts, pickTopic, slugify, dayIndex, publishAtFor, publishAtSlot, describeSlot, pairedShortFor } from './lib/schedule.js';
 import { writeLesson, buildMetadata, localizeMetadata } from './lib/lesson.js';
-import { buildPlan, resolveTimings, buildChapters } from './lib/build.js';
+import * as build from './lib/build.js';
+const { buildPlan, resolveTimings, buildChapters } = build;
 import { checkRetention } from './lib/guards.js';
 import { synthesizeLines, assembleVoiceTrack } from './lib/tts.js';
 import { masterVoice, mixWithMusic, ffprobeDuration } from './lib/ffmpeg.js';
@@ -12,7 +13,8 @@ import { generateImages, fetchFootage, gradeFootage, extractFrame } from './lib/
 import { SceneRenderer, renderThumbnail } from './lib/render.js';
 import { buildAss, buildSrt } from './lib/ass.js';
 import { composeStills, composeFootage, generateGradientBackground } from './lib/compose.js';
-import { uploadVideo, verifyCredentials, quotaStatus, playlistsFor, resolvePlaylists, addToPlaylists } from './lib/youtube.js';
+import { saveLessonForSite } from './lib/site.js';
+import { uploadVideo, verifyCredentials, quotaStatus, playlistsFor, resolvePlaylists, addToPlaylists, postComment } from './lib/youtube.js';
 
 const argv = process.argv.slice(2);
 const has = (flag) => argv.includes(`--${flag}`);
@@ -41,6 +43,15 @@ function appendHistory(entry) {
   try { list = JSON.parse(fs.readFileSync(HISTORY, 'utf8')); } catch { /* first run */ }
   list.unshift(entry);
   fs.writeFileSync(HISTORY, JSON.stringify(list.slice(0, 500), null, 2));
+}
+
+/** Which of today's batch items already have a published video in history. */
+function uploadedOn(stamp) {
+  let list = [];
+  try { list = JSON.parse(fs.readFileSync(HISTORY, 'utf8')); } catch { /* none yet */ }
+  const today = list.filter(e => e.date === stamp && e.videoId);
+  return (item) => today.some(e => e.level === item.level && e.skill === item.skill
+    && (item.skill !== 'short' || e.shortIndex === undefined || e.shortIndex === (item.shortIndex ?? 0)));
 }
 
 /** The fragment the eye should land on first, coloured in the thumbnail. */
@@ -76,7 +87,7 @@ function thumbnailSub(lesson, skill) {
   }
 }
 
-async function buildOne({ level, skill, date, upload, slot = null }) {
+async function buildOne({ level, skill, date, upload, slot = null, shortIndex = 0, shortFormat = 'classic' }) {
   const started = Date.now();
   const lvl = levelConfig(level);
   const skl = skillConfig(skill);
@@ -96,16 +107,24 @@ async function buildOne({ level, skill, date, upload, slot = null }) {
 
   // 1 ─ script. A previously written lesson is reused unless --fresh is passed,
   // so re-running a failed build does not burn LLM quota rewriting it.
+  const pairedShort = !isShort ? pairedShortFor(level, topic.topic, date) : null;
+  const context = {
+    searchTopic: topic.searchTopic, date: stamp,
+    ...(isShort ? { shortIndex, shortFormat, pairedVideo: topic.pairedVideo } :
+      { pairedShort: pairedShort ? { videoId: pairedShort.videoId, url: pairedShort.url || 'https://youtube.com/shorts/' + pairedShort.videoId } : undefined }),
+  };
   const lessonFile = path.join(workDir, 'lesson.json');
   let lesson;
   if (fs.existsSync(lessonFile) && !has('fresh')) {
     lesson = JSON.parse(fs.readFileSync(lessonFile, 'utf8'));
     log('script', `"${lesson.title}" (cached — pass --fresh to rewrite)`);
   } else {
-    lesson = await writeLesson({ level, skill, topic: topic.topic, focus: topic.focus, footage: topic.footage });
-    fs.writeFileSync(lessonFile, JSON.stringify(lesson, null, 2));
+    lesson = await writeLesson({ level, skill, topic: topic.topic, focus: topic.focus, footage: topic.footage, ...context });
     log('script', `"${lesson.title}"`);
   }
+
+  Object.assign(lesson, context);
+  fs.writeFileSync(lessonFile, JSON.stringify(lesson, null, 2));
 
   // 2 ─ scene/narration plan
   const plan = buildPlan(lesson);
@@ -259,9 +278,12 @@ async function buildOne({ level, skill, date, upload, slot = null }) {
     });
     log('youtube', result.url);
     log('publish', publishAt
-      ? `scheduled for ${describeSlot(level, date)}`
+      ? `scheduled for ${describeSlot(level, date, isShort ? slot : null)}`
       : 'now — the slot had already passed when the build finished');
 
+    if (channel.youtube.postQuestionComment && lesson.commentQuestion) {
+      await postComment(result.videoId, lesson.commentQuestion);
+    }
     const added = await addToPlaylists(result.videoId, playlists);
     if (added.length) log('added to', `${added.length} playlist(s)`);
   } else {
@@ -272,7 +294,11 @@ async function buildOne({ level, skill, date, upload, slot = null }) {
   if (upload) topic.commit();
 
   const entry = {
-    date: stamp, level, skill, topic: topic.topic, title: meta.title,
+    date: stamp, level, skill, ...(isShort ? { shortIndex, shortFormat } : {}), topic: topic.topic, title: meta.title,
+    searchTopic: lesson.searchTopic,
+    pairedVideoId: lesson.pairedVideo?.videoId, pairedShortId: lesson.pairedShort?.videoId,
+    openingVariant: lesson.opening || (typeof build.openingVariant === 'function' ? build.openingVariant(date, channel) : 'old'),
+    titlePatternIndex: meta.titlePatternIndex,
     durationSec: Math.round(finalSec), sizeMb: Number(sizeMb),
     videoId: result?.videoId || null, url: result?.url || null,
     publishAt: publishAt ? publishAt.toISOString() : null,
@@ -282,6 +308,8 @@ async function buildOne({ level, skill, date, upload, slot = null }) {
   };
   // Rehearsals should leave no trace in the published run log.
   if (upload) appendHistory(entry);
+  // The lesson text feeds the companion site (transcript, words, quiz).
+  if (upload && entry.videoId) saveLessonForSite(entry.videoId, lesson, { date: stamp });
   fs.writeFileSync(path.join(workDir, 'metadata.json'), JSON.stringify({ ...entry, ...meta }, null, 2));
   log('done', `${entry.buildSeconds}s`);
   return entry;
@@ -293,19 +321,30 @@ async function main() {
 
   let batch;
   if (arg('level')) {
-    batch = [{ level: arg('level'), skill: arg('skill') || 'vocabulary', date }];
+    batch = [{ level: arg('level'), skill: arg('skill') || 'vocabulary', date, ...(arg('format') ? { shortFormat: arg('format') } : {}) }];
   } else {
-    batch = todaysBatch(date);
+    batch = [...todaysShorts(date), ...todaysBatch(date)];
     // Shorts on top of the long lessons — see todaysShorts for why there are two.
-    batch.push(...todaysShorts(date));
+
     if (arg('only')) batch = batch.filter(b => b.level === arg('only'));
+
+    // The workflow fires several times a day (GitHub starts scheduled runs
+    // anywhere from minutes to 13 hours late, and sometimes not at all). The
+    // first run to start does the day; later ones only finish what failed.
+    if (!has('plan') && !has('force')) {
+      const done = uploadedOn(date.toISOString().slice(0, 10));
+      const before = batch.length;
+      batch = batch.filter(b => !done(b));
+      if (before !== batch.length) console.log(`${before - batch.length} of ${before} videos for today are already published — skipping them`);
+      if (!batch.length) { console.log('Nothing left to build today.'); return; }
+    }
   }
 
   if (has('plan')) {
     console.log(`\nSchedule for ${date.toISOString().slice(0, 10)} (day ${dayIndex(date)}):\n`);
     for (const b of batch) {
       const t = pickTopic(b.level, b.skill, date);
-      console.log(`  ${b.level.toUpperCase().padEnd(3)} ${skillConfig(b.skill).label.padEnd(18)} ${describeSlot(b.level, date).padEnd(34)} ${t.topic}`);
+      console.log(`  ${b.level.toUpperCase().padEnd(3)} ${skillConfig(b.skill).label.padEnd(18)} ${describeSlot(b.level, date, b.slot).padEnd(34)} ${t.topic}${t.pairedVideo ? ` → paired lesson ${t.pairedVideo.videoId}` : ''}`);
     }
     console.log(`\nYouTube quota: ${JSON.stringify(quotaStatus())}\n`);
     return;
@@ -329,6 +368,29 @@ async function main() {
       if (process.env.DEBUG) console.error(err.stack);
       failures.push({ ...item, error: err.message });
     }
+  }
+
+  // Second chance. Every November failure was weather — a model at "high
+  // demand", a tokens-per-minute window, one unpronounceable line — and the
+  // run moved on and shipped 1 to 3 videos instead of 5. Whatever a failed
+  // build already produced (lesson.json, synthesized lines) is cached in its
+  // work dir, so a retry a minute later costs little and usually lands.
+  if (failures.length && !has('no-retry')) {
+    const waitSec = Number(process.env.RETRY_WAIT_SEC || 60);
+    console.log(`\n${failures.length} build(s) failed — retrying once in ${waitSec}s`);
+    await new Promise(r => setTimeout(r, waitSec * 1000));
+    for (const item of failures.splice(0)) {
+      try {
+        results.push(await buildOne({ ...item, upload }));
+      } catch (err) {
+        console.error(`\n!! ${item.level}/${item.skill} failed again: ${err.message}`);
+        failures.push({ ...item, error: err.message });
+      }
+    }
+  }
+  if (failures.length && process.env.GITHUB_ACTIONS) {
+    // A green run that shipped one video of five went unnoticed for weeks.
+    console.log(`::warning title=${failures.length} of ${batch.length} videos not published::${failures.map(f => `${f.level}/${f.skill}: ${f.error.split('\n')[0].slice(0, 120)}`).join(' | ')}`);
   }
 
   console.log('\n──────── summary ────────');

@@ -8,10 +8,17 @@ on:
     # top-of-the-hour jobs, and the old '0 9' schedule actually started between
     # 12:18 and 15:36 UTC across September.
     - cron: '17 8 * * *'
+    # Backup triggers. In November runs started 8-13 hours after 08:17 and some
+    # days lost videos to transient failures. generate.js skips everything
+    # already published today, so a later trigger only finishes what failed —
+    # or does the whole day if the first trigger never started.
+    - cron: '47 11 * * *'
+    - cron: '17 15 * * *'
+    - cron: '37 19 * * *'
   workflow_dispatch:
     inputs:
       level:
-        description: 'Single level to build (blank = all five)'
+        description: 'Single level to build (blank = daily batch)'
         required: false
         default: ''
         type: choice
@@ -91,7 +98,10 @@ jobs:
           npm ci
           pip install --upgrade -r requirements.txt
 
-      # Generating five lessons costs roughly an hour of runner time. Finding out
+      - name: 🧪 Verify metadata and experiment contracts
+        run: npm test
+
+      # Generating five videos costs substantial runner time. Finding out
       # afterwards that the refresh token died is an hour wasted, so check first.
       - name: 🔐 Verify YouTube credentials
         if: ${{ github.event.inputs.upload != 'false' }}
@@ -139,6 +149,9 @@ jobs:
           YOUTUBE_PRIVACY: ${{ vars.YOUTUBE_PRIVACY || 'public' }}
           AUDIO_PRESET: ${{ vars.AUDIO_PRESET || 'broadcast' }}
           IMAGE_PROVIDER: ${{ vars.IMAGE_PROVIDER || 'pollinations' }}
+          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          GEMINI_FALLBACK_MODELS: ${{ vars.GEMINI_FALLBACK_MODELS }}
         run: |
           ARGS=""
           if [ -n "${{ github.event.inputs.level }}" ]; then
@@ -151,9 +164,8 @@ jobs:
           echo "node src/generate.js $ARGS"
           node src/generate.js $ARGS
 
-      # Whatever quota the uploads left (about 1,350 units with 4 lessons and a
-      # Short) goes to bringing older videos onto the current title patterns and
-      # adding localised titles. Best effort: it never fails the run.
+      # Maintenance runs only after all five uploads. Best effort: it never
+      # fails the publishing run.
       - name: 🔁 Refresh the back catalogue
         if: ${{ success() && github.event.inputs.upload != 'false' }}
         continue-on-error: true
@@ -169,7 +181,8 @@ jobs:
         run: |
           # Playlists first: nine calls at most, then a no-op once they match.
           node scripts/refresh-playlists.js --apply || true
-          node scripts/retitle-published.js --apply --limit 20
+          # E6 assignments are opt-in; never mass-retitle the control catalogue.
+          node scripts/retitle-published.js --sample 30 --seed e6-2026-10-17 --limit 30
 
       # MP4s are 10-80 MB each and already on YouTube; keeping them on every run
       # would blow the artifact quota within a week. Only on failure, briefly.
@@ -195,7 +208,7 @@ jobs:
           # run log; playlists caches the playlist ids so the run stops
           # re-discovering them by title every day. Nothing from output/ is
           # ever committed.
-          git add state/used-topics.json state/history.json state/quota.json state/playlists.json 2>/dev/null || true
+          git add state/used-topics.json state/history.json state/quota.json state/playlists.json state/lessons 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "nothing to commit"
             exit 0

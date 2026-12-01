@@ -34,17 +34,24 @@ const STYLE_SUFFIX =
 async function pollinations(prompt, dest, { width = 1280, height = 720 } = {}) {
   const url = `https://image.pollinations.ai/prompt/${encodeURIComponent(`${prompt}, ${STYLE_SUFFIX}`)}`
     + `?width=${width}&height=${height}&nologo=true&model=flux&seed=${seedFrom(prompt)}`;
-  return download(url, dest, { timeoutMs: 120_000 });
+  // Since Nov 2026 anonymous requests from datacenter IPs (GitHub runners)
+  // answer 402. A free registered token lifts that; without one the circuit
+  // breaker below gives up after the first 402 instead of the third.
+  const headers = process.env.POLLINATIONS_TOKEN ? { Authorization: `Bearer ${process.env.POLLINATIONS_TOKEN}` } : {};
+  return download(url, dest, { timeoutMs: 120_000, headers });
 }
 
 async function huggingface(prompt, dest) {
-  const res = await fetch('https://api-inference.huggingface.co/models/black-forest-labs/FLUX.1-schnell', {
+  // api-inference.huggingface.co was retired (DNS no longer resolves: every
+  // attempt was "fetch failed"); serverless inference moved behind the router.
+  const res = await fetch('https://router.huggingface.co/hf-inference/models/black-forest-labs/FLUX.1-schnell', {
     method: 'POST',
     headers: { Authorization: `Bearer ${env.huggingfaceKey}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({ inputs: `${prompt}, ${STYLE_SUFFIX}` }),
   });
   if (!res.ok) throw new Error(`HuggingFace ${res.status}: ${(await res.text()).slice(0, 200)}`);
   const buf = Buffer.from(await res.arrayBuffer());
+  if (buf.length < 1024) throw new Error(`HuggingFace response too small (${buf.length} bytes)`);
   fs.mkdirSync(path.dirname(dest), { recursive: true });
   fs.writeFileSync(dest, buf);
   return dest;
@@ -74,9 +81,11 @@ async function pexelsPhoto(query, dest, variant = '') {
 const TRIP_AFTER = 3;
 const failures = new Map();
 const tripped = (name) => (failures.get(name) || 0) >= TRIP_AFTER;
-function record(name, ok) {
+function record(name, ok, message = '') {
   if (ok) { failures.set(name, 0); return; }
-  const n = (failures.get(name) || 0) + 1;
+  // Payment required / unauthorised / gone will not recover mid-run.
+  const permanent = /\b(401|402|403|404|410)\b|fetch failed|ENOTFOUND/.test(message);
+  const n = permanent ? TRIP_AFTER : (failures.get(name) || 0) + 1;
   failures.set(name, n);
   if (n === TRIP_AFTER) console.warn(`[media] ${name} failed ${n} times in a row — skipping it for the rest of this run`);
 }
@@ -103,7 +112,7 @@ export async function generateImage(prompt, dest, { fallbackQuery } = {}) {
         record(name, true);
         return out;
       } catch (err) {
-        record(name, false);
+        record(name, false, err.message);
         console.warn(`[media] ${name} image attempt failed — ${err.message}`);
         await sleep(1500);
       }
