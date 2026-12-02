@@ -1,5 +1,126 @@
 [
   {
+    "date": "2026-12-02",
+    "level": "b2",
+    "skill": "speaking",
+    "topic": "Talking About Goals and Ambitions",
+    "title": "Talking About Goals and Ambitions — English Speaking Practice & Shadowing (B2)",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 378,
+    "sizeMb": 49.8,
+    "videoId": "DXcKf3AdcS0",
+    "url": "https://www.youtube.com/watch?v=DXcKf3AdcS0",
+    "publishAt": "2026-12-02T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 358,
+    "dir": "output/2026-12-02-b2-speaking-talking-about-goals-and-ambitions"
+  },
+  {
+    "date": "2026-12-02",
+    "level": "a2",
+    "skill": "reading",
+    "topic": "Shopping Online and Returns",
+    "title": "Online Shopping Returns — Learn English Through Story Level 2 (A2)",
+    "searchTopic": "Online Shopping Returns",
+    "pairedShortId": "HCEVZ9-NcO4",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 191,
+    "sizeMb": 10.3,
+    "videoId": "E4vkjNfnXQk",
+    "url": "https://www.youtube.com/watch?v=E4vkjNfnXQk",
+    "publishAt": "2026-12-02T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 142,
+    "dir": "output/2026-12-02-a2-reading-shopping-online-and-returns"
+  },
+  {
+    "date": "2026-12-02",
+    "level": "a1",
+    "skill": "vocabulary",
+    "topic": "Saying Goodbye Politely",
+    "title": "Saying Goodbye in English: 10 English Words with Pictures (A1 Beginner)",
+    "searchTopic": "Saying Goodbye in English",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 246,
+    "sizeMb": 13.8,
+    "videoId": "HfhisexLsz4",
+    "url": "https://www.youtube.com/watch?v=HfhisexLsz4",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 639,
+    "dir": "output/2026-12-02-a1-vocabulary-saying-goodbye-politely"
+  },
+  {
+    "date": "2026-12-02",
+    "level": "b2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Talking About Stress and Relaxing",
+    "title": "Talking About Stress and Relaxing in English — Spelling & Pronunciation (B2) #shorts",
+    "pairedVideoId": "yIDDdamLhbk",
+    "openingVariant": "old",
+    "titlePatternIndex": 0,
+    "durationSec": 33,
+    "sizeMb": 2.1,
+    "videoId": "Dv6e0PRAv8I",
+    "url": "https://www.youtube.com/watch?v=Dv6e0PRAv8I",
+    "publishAt": "2026-12-02T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 245,
+    "dir": "output/2026-12-02-b2-short-talking-about-stress-and-relaxing"
+  },
+  {
+    "date": "2026-12-02",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "Neighbours and Community",
+    "title": "Do You Know These 3 English Words? Neighbours (A2) #shorts",
+    "searchTopic": "Neighbours",
+    "openingVariant": "old",
+    "titlePatternIndex": 4,
+    "durationSec": 32,
+    "sizeMb": 2.2,
+    "videoId": "pYFJ7A29jmY",
+    "url": "https://www.youtube.com/watch?v=pYFJ7A29jmY",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 58,
+    "dir": "output/2026-12-02-a2-short-neighbours-and-community"
+  },
+  {
     "date": "2026-12-01",
     "level": "b1",
     "skill": "reading",

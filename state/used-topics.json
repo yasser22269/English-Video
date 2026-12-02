@@ -18,7 +18,8 @@
       "In the Classroom",
       "Greetings and Introductions",
       "Countries and Nationalities",
-      "Technology at Home"
+      "Technology at Home",
+      "Saying Goodbye Politely"
     ],
     "a1:reading": [
       "My Family",
@@ -283,7 +284,8 @@
       "Talking About Dreams and Wishes",
       "Talking About Music Taste",
       "Social Media in Daily Life",
-      "Making Appointments"
+      "Making Appointments",
+      "Shopping Online and Returns"
     ],
     "b1:listening": [
       "Culture Shock Abroad",
@@ -310,7 +312,8 @@
       "Talking About Your Studies",
       "Making Suggestions and Offers",
       "Asking for Help at Work",
-      "Talking About Stress and Relaxing"
+      "Talking About Stress and Relaxing",
+      "Talking About Goals and Ambitions"
     ],
     "c1:vocabulary": [
       "Algorithmic Bias and Accountability",
@@ -424,7 +427,8 @@
       "Health Problems and Advice",
       "Making Invitations",
       "Describing Your Best Friend",
-      "Describing Your Room and Home"
+      "Describing Your Room and Home",
+      "Neighbours and Community"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -473,5 +477,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-01T19:11:13.709Z"
+  "updatedAt": "2026-12-02T16:20:23.819Z"
 }
