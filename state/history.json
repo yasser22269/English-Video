@@ -1,5 +1,126 @@
 [
   {
+    "date": "2026-12-03",
+    "level": "b1",
+    "skill": "speaking",
+    "topic": "Traditional Food and Identity",
+    "title": "Traditional Food and Identity — English Speaking Practice & Shadowing (B1)",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 334,
+    "sizeMb": 59.2,
+    "videoId": "UZEyXRAa34w",
+    "url": "https://www.youtube.com/watch?v=UZEyXRAa34w",
+    "publishAt": "2026-12-03T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 326,
+    "dir": "output/2026-12-03-b1-speaking-traditional-food-and-identity"
+  },
+  {
+    "date": "2026-12-03",
+    "level": "a2",
+    "skill": "listening",
+    "topic": "Talking About Last Weekend",
+    "title": "English Conversation Last Weekend for Beginners (A2) — Slow, with Subtitles",
+    "searchTopic": "Last Weekend",
+    "pairedShortId": "_iQiyQV-AWc",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 208,
+    "sizeMb": 31.5,
+    "videoId": "GcTVzoT0xdM",
+    "url": "https://www.youtube.com/watch?v=GcTVzoT0xdM",
+    "publishAt": "2026-12-03T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 337,
+    "dir": "output/2026-12-03-a2-listening-talking-about-last-weekend"
+  },
+  {
+    "date": "2026-12-03",
+    "level": "a1",
+    "skill": "reading",
+    "topic": "Birthdays and Celebrations",
+    "title": "Birthdays in English — Learn English Through Story Level 1 (A1)",
+    "searchTopic": "Birthdays in English",
+    "pairedShortId": "xww8knWsmjs",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 182,
+    "sizeMb": 10,
+    "videoId": "uI5ULNVqJMQ",
+    "url": "https://www.youtube.com/watch?v=uI5ULNVqJMQ",
+    "publishAt": "2026-12-03T15:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 359,
+    "dir": "output/2026-12-03-a1-reading-birthdays-and-celebrations"
+  },
+  {
+    "date": "2026-12-03",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "Talking About Films and Series",
+    "title": "Movies and TV: 3 Words Every Learner Needs (A2) #shorts",
+    "searchTopic": "Movies and TV",
+    "openingVariant": "new",
+    "titlePatternIndex": 1,
+    "durationSec": 32,
+    "sizeMb": 2,
+    "videoId": "KLwSy3v56a4",
+    "url": "https://www.youtube.com/watch?v=KLwSy3v56a4",
+    "publishAt": "2026-12-03T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 173,
+    "dir": "output/2026-12-03-a2-short-talking-about-films-and-series"
+  },
+  {
+    "date": "2026-12-03",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "My Family",
+    "title": "My Family in English — Spelling & Pronunciation (A1) #shorts",
+    "openingVariant": "new",
+    "titlePatternIndex": 0,
+    "durationSec": 22,
+    "sizeMb": 1.6,
+    "videoId": "-VTOECB4eY4",
+    "url": "https://www.youtube.com/watch?v=-VTOECB4eY4",
+    "publishAt": "2026-12-03T14:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 59,
+    "dir": "output/2026-12-03-a1-short-my-family"
+  },
+  {
     "date": "2026-12-02",
     "level": "b2",
     "skill": "speaking",

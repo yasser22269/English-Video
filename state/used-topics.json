@@ -38,7 +38,8 @@
       "Describing People",
       "Hobbies and Free Time",
       "My Daily Routine",
-      "My Bedroom and Furniture"
+      "My Bedroom and Furniture",
+      "Birthdays and Celebrations"
     ],
     "a2:listening": [
       "Future Plans and Intentions",
@@ -58,7 +59,8 @@
       "Talking on the Phone at Work",
       "Health Problems and Advice",
       "Describing a Photograph",
-      "Staying at a Hotel"
+      "Staying at a Hotel",
+      "Talking About Last Weekend"
     ],
     "b1:speaking": [
       "Job Interviews and Strengths",
@@ -71,7 +73,8 @@
       "Music and Memory",
       "Sustainable Fashion",
       "Friendship as an Adult",
-      "Time Management Techniques"
+      "Time Management Techniques",
+      "Traditional Food and Identity"
     ],
     "b2:vocabulary": [
       "The Attention Economy",
@@ -380,7 +383,8 @@
       "Jobs and Occupations",
       "Fruits and Vegetables",
       "Housework and Chores",
-      "My Daily Routine"
+      "My Daily Routine",
+      "My Family"
     ],
     "a2:short": [
       "Giving Simple Instructions",
@@ -428,7 +432,8 @@
       "Making Invitations",
       "Describing Your Best Friend",
       "Describing Your Room and Home",
-      "Neighbours and Community"
+      "Neighbours and Community",
+      "Talking About Films and Series"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -477,5 +482,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-02T16:20:23.819Z"
+  "updatedAt": "2026-12-03T10:41:19.723Z"
 }
