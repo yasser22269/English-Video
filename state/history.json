@@ -1,5 +1,126 @@
 [
   {
+    "date": "2026-12-04",
+    "level": "b2",
+    "skill": "reading",
+    "topic": "Giving Your Opinion in a Discussion",
+    "title": "Giving Your Opinion in a Discussion — Learn English Through Story Level 4 (B2)",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 420,
+    "sizeMb": 25.9,
+    "videoId": "ZCSeP8RUsHo",
+    "url": "https://www.youtube.com/watch?v=ZCSeP8RUsHo",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 529,
+    "dir": "output/2026-12-04-b2-reading-giving-your-opinion-in-a-discussion"
+  },
+  {
+    "date": "2026-12-04",
+    "level": "a2",
+    "skill": "speaking",
+    "topic": "Talking About Music Taste",
+    "title": "Favourite Music — English Speaking Practice & Shadowing (A2)",
+    "searchTopic": "Favourite Music",
+    "pairedShortId": "U4cqdC73Dqw",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 250,
+    "sizeMb": 30.3,
+    "videoId": "wBvOIfPGlLI",
+    "url": "https://www.youtube.com/watch?v=wBvOIfPGlLI",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 531,
+    "dir": "output/2026-12-04-a2-speaking-talking-about-music-taste"
+  },
+  {
+    "date": "2026-12-04",
+    "level": "a1",
+    "skill": "listening",
+    "topic": "At the Airport",
+    "title": "English Conversation at the Airport for Beginners (A1) — Slow, with Subtitles",
+    "searchTopic": "at the Airport",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 244,
+    "sizeMb": 44.4,
+    "videoId": "vPV-LyhcPeI",
+    "url": "https://www.youtube.com/watch?v=vPV-LyhcPeI",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 991,
+    "dir": "output/2026-12-04-a1-listening-at-the-airport"
+  },
+  {
+    "date": "2026-12-04",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "In the Classroom",
+    "title": "English Words You Must Know: in the Classroom (A1) #shorts",
+    "searchTopic": "in the Classroom",
+    "openingVariant": "old",
+    "titlePatternIndex": 2,
+    "durationSec": 24,
+    "sizeMb": 1.7,
+    "videoId": "FpXiVx8kECY",
+    "url": "https://www.youtube.com/watch?v=FpXiVx8kECY",
+    "publishAt": "2026-12-04T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 346,
+    "dir": "output/2026-12-04-a1-short-in-the-classroom"
+  },
+  {
+    "date": "2026-12-04",
+    "level": "b1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "Friendship as an Adult",
+    "title": "Friendship as an Adult: 3 Words Every Learner Needs (B1) #shorts",
+    "pairedVideoId": "7T1jKRih-aA",
+    "openingVariant": "old",
+    "titlePatternIndex": 1,
+    "durationSec": 32,
+    "sizeMb": 2.1,
+    "videoId": "X6eLm18u9xU",
+    "url": "https://www.youtube.com/watch?v=X6eLm18u9xU",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 653,
+    "dir": "output/2026-12-04-b1-short-friendship-as-an-adult"
+  },
+  {
     "date": "2026-12-03",
     "level": "b1",
     "skill": "speaking",
