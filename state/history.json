@@ -1,5 +1,126 @@
 [
   {
+    "date": "2026-12-05",
+    "level": "b1",
+    "skill": "reading",
+    "topic": "Exercise and Motivation",
+    "title": "Exercise Motivation — Learn English Through Story Level 3 (B1)",
+    "searchTopic": "Exercise Motivation",
+    "pairedShortId": "jWgcS9T1LBQ",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 358,
+    "sizeMb": 22.1,
+    "videoId": "ny2AGbT40ug",
+    "url": "https://www.youtube.com/watch?v=ny2AGbT40ug",
+    "publishAt": "2026-12-05T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 279,
+    "dir": "output/2026-12-05-b1-reading-exercise-and-motivation"
+  },
+  {
+    "date": "2026-12-05",
+    "level": "a2",
+    "skill": "vocabulary",
+    "topic": "Cooking a Simple Meal",
+    "title": "Cooking a Simple Meal: 10 English Words with Pictures (A2 Elementary)",
+    "pairedShortId": "zPQB3EsvJG8",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 290,
+    "sizeMb": 16.2,
+    "videoId": "IdkMp0Qo0No",
+    "url": "https://www.youtube.com/watch?v=IdkMp0Qo0No",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 295,
+    "dir": "output/2026-12-05-a2-vocabulary-cooking-a-simple-meal"
+  },
+  {
+    "date": "2026-12-05",
+    "level": "a1",
+    "skill": "speaking",
+    "topic": "Fruits and Vegetables",
+    "title": "Fruits and Vegetables — English Speaking Practice & Shadowing (A1)",
+    "pairedShortId": "xVwfnQG7FNA",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 217,
+    "sizeMb": 53.1,
+    "videoId": "UrxwvYDaCx4",
+    "url": "https://www.youtube.com/watch?v=UrxwvYDaCx4",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 314,
+    "dir": "output/2026-12-05-a1-speaking-fruits-and-vegetables"
+  },
+  {
+    "date": "2026-12-05",
+    "level": "b2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "Talking About Goals and Ambitions",
+    "title": "Three Advanced Words for Ambition | Talking About Goals and Ambitions in English (B2) #shorts",
+    "pairedVideoId": "DXcKf3AdcS0",
+    "openingVariant": "new",
+    "titlePatternIndex": 3,
+    "durationSec": 33,
+    "sizeMb": 2,
+    "videoId": "tMULqUQUB8o",
+    "url": "https://www.youtube.com/watch?v=tMULqUQUB8o",
+    "publishAt": "2026-12-05T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 128,
+    "dir": "output/2026-12-05-b2-short-talking-about-goals-and-ambitions"
+  },
+  {
+    "date": "2026-12-05",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "Cooking a Simple Meal",
+    "title": "English Words You Must Know: Cooking a Simple Meal (A2) #shorts",
+    "openingVariant": "new",
+    "titlePatternIndex": 2,
+    "durationSec": 26,
+    "sizeMb": 1.7,
+    "videoId": "zPQB3EsvJG8",
+    "url": "https://www.youtube.com/watch?v=zPQB3EsvJG8",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 247,
+    "dir": "output/2026-12-05-a2-short-cooking-a-simple-meal"
+  },
+  {
     "date": "2026-12-04",
     "level": "b2",
     "skill": "reading",

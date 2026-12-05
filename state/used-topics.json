@@ -197,7 +197,8 @@
       "Describing People",
       "Hobbies and Free Time",
       "Things in My Bag",
-      "At the Park"
+      "At the Park",
+      "Fruits and Vegetables"
     ],
     "a2:vocabulary": [
       "The Best and the Worst",
@@ -223,7 +224,8 @@
       "Holiday Memories",
       "Small Talk with Strangers",
       "Making Appointments",
-      "Staying at a Hotel"
+      "Staying at a Hotel",
+      "Cooking a Simple Meal"
     ],
     "b1:reading": [
       "Travelling on a Budget",
@@ -240,7 +242,8 @@
       "Healthy Eating Habits",
       "Job Interviews and Strengths",
       "Dealing with Difficult People",
-      "Friendship as an Adult"
+      "Friendship as an Adult",
+      "Exercise and Motivation"
     ],
     "b2:listening": [
       "Gentrification and Neighbourhoods",
@@ -437,7 +440,8 @@
       "Describing Your Best Friend",
       "Describing Your Room and Home",
       "Neighbours and Community",
-      "Talking About Films and Series"
+      "Talking About Films and Series",
+      "Cooking a Simple Meal"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -486,5 +490,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-04T17:56:34.289Z"
+  "updatedAt": "2026-12-05T17:38:12.489Z"
 }
