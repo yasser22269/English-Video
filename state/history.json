@@ -1,5 +1,127 @@
 [
   {
+    "date": "2026-12-06",
+    "level": "b2",
+    "skill": "speaking",
+    "topic": "Renting a Flat or an Apartment",
+    "title": "Renting a Flat or an Apartment — English Speaking Practice & Shadowing (B2)",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 357,
+    "sizeMb": 44.7,
+    "videoId": "_RGL7WyBz38",
+    "url": "https://www.youtube.com/watch?v=_RGL7WyBz38",
+    "publishAt": "2026-12-06T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 420,
+    "dir": "output/2026-12-06-b2-speaking-renting-a-flat-or-an-apartment"
+  },
+  {
+    "date": "2026-12-06",
+    "level": "a2",
+    "skill": "reading",
+    "topic": "Future Plans and Intentions",
+    "title": "Future Plans — Learn English Through Story Level 2 (A2)",
+    "searchTopic": "Future Plans",
+    "pairedShortId": "0qMZHdeXRkA",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 232,
+    "sizeMb": 13.1,
+    "videoId": "SxccjbSjDzs",
+    "url": "https://www.youtube.com/watch?v=SxccjbSjDzs",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 185,
+    "dir": "output/2026-12-06-a2-reading-future-plans-and-intentions"
+  },
+  {
+    "date": "2026-12-06",
+    "level": "a1",
+    "skill": "vocabulary",
+    "topic": "At the Supermarket",
+    "title": "at the Supermarket: 10 English Words with Pictures (A1 Beginner)",
+    "searchTopic": "at the Supermarket",
+    "pairedShortId": "rUm9tUiMqHU",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 277,
+    "sizeMb": 16.8,
+    "videoId": "FS9DOrM-oZI",
+    "url": "https://www.youtube.com/watch?v=FS9DOrM-oZI",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 445,
+    "dir": "output/2026-12-06-a1-vocabulary-at-the-supermarket"
+  },
+  {
+    "date": "2026-12-06",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Describing Your Hometown",
+    "title": "Do You Know These 3 English Words? Describing Your Hometown (A2) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 4,
+    "durationSec": 26,
+    "sizeMb": 2,
+    "videoId": "5crM6ln1pZw",
+    "url": "https://www.youtube.com/watch?v=5crM6ln1pZw",
+    "publishAt": "2026-12-06T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 190,
+    "dir": "output/2026-12-06-a2-short-describing-your-hometown"
+  },
+  {
+    "date": "2026-12-06",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "Saying Goodbye Politely",
+    "title": "Three Polite Ways to Say Goodbye | Saying Goodbye in English (A1) #shorts",
+    "searchTopic": "Saying Goodbye in English",
+    "pairedVideoId": "HfhisexLsz4",
+    "openingVariant": "old",
+    "titlePatternIndex": 3,
+    "durationSec": 32,
+    "sizeMb": 2.2,
+    "videoId": "fARoSreFSpA",
+    "url": "https://www.youtube.com/watch?v=fARoSreFSpA",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 220,
+    "dir": "output/2026-12-06-a1-short-saying-goodbye-politely"
+  },
+  {
     "date": "2026-12-05",
     "level": "b1",
     "skill": "reading",

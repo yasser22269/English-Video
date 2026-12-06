@@ -19,7 +19,8 @@
       "Greetings and Introductions",
       "Countries and Nationalities",
       "Technology at Home",
-      "Saying Goodbye Politely"
+      "Saying Goodbye Politely",
+      "At the Supermarket"
     ],
     "a1:reading": [
       "My Family",
@@ -294,7 +295,8 @@
       "Talking About Music Taste",
       "Social Media in Daily Life",
       "Making Appointments",
-      "Shopping Online and Returns"
+      "Shopping Online and Returns",
+      "Future Plans and Intentions"
     ],
     "b1:listening": [
       "Culture Shock Abroad",
@@ -322,7 +324,8 @@
       "Making Suggestions and Offers",
       "Asking for Help at Work",
       "Talking About Stress and Relaxing",
-      "Talking About Goals and Ambitions"
+      "Talking About Goals and Ambitions",
+      "Renting a Flat or an Apartment"
     ],
     "c1:vocabulary": [
       "Algorithmic Bias and Accountability",
@@ -394,54 +397,7 @@
       "In the Classroom"
     ],
     "a2:short": [
-      "Giving Simple Instructions",
-      "Weekend Markets and Bargaining",
-      "Talking on the Phone at Work",
-      "Describing a Photograph",
-      "Talking About Last Weekend",
-      "Holiday Memories",
-      "Talking About Music Taste",
-      "Technology and Gadgets",
-      "Shopping Online and Returns",
-      "Learning a New Skill",
-      "Talking About Your Studies",
-      "A Day at the Beach",
-      "Future Plans and Intentions",
-      "Staying at a Hotel",
-      "The Best and the Worst",
-      "Environment and Recycling",
-      "Talking About the Weather",
-      "Renting an Apartment",
-      "Describing Personality",
-      "Making Appointments",
-      "Talking About Your Job",
-      "Small Talk with Strangers",
-      "Public Transport Problems",
-      "Describing Your Hometown",
-      "Getting Lost in a New City",
-      "Travelling by Plane",
-      "A Problem at Work",
-      "Going to the Bank",
-      "Job Interviews Basics",
-      "Fast Food vs Home Cooking",
-      "Pets and Responsibility",
-      "Money, Saving and Spending",
-      "Ordering Food and Complaining Politely",
-      "Volunteering and Helping Others",
-      "Talking About Childhood",
-      "Comparing Cities",
-      "Social Media in Daily Life",
-      "Emergencies and Calling for Help",
-      "Talking About Dreams and Wishes",
-      "Ending a Conversation Politely",
-      "Sports and Fitness Routines",
-      "Health Problems and Advice",
-      "Making Invitations",
-      "Describing Your Best Friend",
-      "Describing Your Room and Home",
-      "Neighbours and Community",
-      "Talking About Films and Series",
-      "Cooking a Simple Meal"
+      "Describing Your Hometown"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -490,5 +446,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-05T17:38:12.489Z"
+  "updatedAt": "2026-12-06T17:39:08.546Z"
 }
