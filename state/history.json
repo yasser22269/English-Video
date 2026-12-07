@@ -1,5 +1,128 @@
 [
   {
+    "date": "2026-12-07",
+    "level": "b1",
+    "skill": "speaking",
+    "topic": "Starting a Small Business",
+    "title": "Starting a Small Business — English Speaking Practice & Shadowing (B1)",
+    "pairedShortId": "wpyWxUl_0o8",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 313,
+    "sizeMb": 36.3,
+    "videoId": "r0PXhiWR3YI",
+    "url": "https://www.youtube.com/watch?v=r0PXhiWR3YI",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 629,
+    "dir": "output/2026-12-07-b1-speaking-starting-a-small-business"
+  },
+  {
+    "date": "2026-12-07",
+    "level": "a2",
+    "skill": "listening",
+    "topic": "Ordering Food and Complaining Politely",
+    "title": "English Conversation at the Restaurant for Beginners (A2) — Slow, with Subtitles",
+    "searchTopic": "at the Restaurant",
+    "pairedShortId": "k-CoiplPxFU",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 266,
+    "sizeMb": 155.5,
+    "videoId": "bNb5rdODk_U",
+    "url": "https://www.youtube.com/watch?v=bNb5rdODk_U",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 513,
+    "dir": "output/2026-12-07-a2-listening-ordering-food-and-complaining-politely"
+  },
+  {
+    "date": "2026-12-07",
+    "level": "a1",
+    "skill": "reading",
+    "topic": "Telling the Time",
+    "title": "Telling the Time — Learn English Through Story Level 1 (A1)",
+    "pairedShortId": "_BvOadLVarw",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 188,
+    "sizeMb": 10.4,
+    "videoId": "mW9eN71HDoc",
+    "url": "https://www.youtube.com/watch?v=mW9eN71HDoc",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 584,
+    "dir": "output/2026-12-07-a1-reading-telling-the-time"
+  },
+  {
+    "date": "2026-12-07",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "At the Airport",
+    "title": "at the Airport in English — Spelling & Pronunciation (A1) #shorts",
+    "searchTopic": "at the Airport",
+    "pairedVideoId": "vPV-LyhcPeI",
+    "openingVariant": "new",
+    "titlePatternIndex": 0,
+    "durationSec": 30,
+    "sizeMb": 2,
+    "videoId": "NpIFwn9R0KM",
+    "url": "https://www.youtube.com/watch?v=NpIFwn9R0KM",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 310,
+    "dir": "output/2026-12-07-a1-short-at-the-airport"
+  },
+  {
+    "date": "2026-12-07",
+    "level": "b1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "Traditional Food and Identity",
+    "title": "Do You Know These 3 English Words? Traditional Food and Identity (B1) #shorts",
+    "pairedVideoId": "UZEyXRAa34w",
+    "openingVariant": "new",
+    "titlePatternIndex": 4,
+    "durationSec": 27,
+    "sizeMb": 2,
+    "videoId": "pZfmITzplSs",
+    "url": "https://www.youtube.com/watch?v=pZfmITzplSs",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 1013,
+    "dir": "output/2026-12-07-b1-short-traditional-food-and-identity"
+  },
+  {
     "date": "2026-12-06",
     "level": "b2",
     "skill": "speaking",
