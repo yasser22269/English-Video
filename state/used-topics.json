@@ -126,7 +126,8 @@
       "The Weather",
       "Housework and Chores",
       "My Bedroom and Furniture",
-      "At the Airport"
+      "At the Airport",
+      "My House and Rooms"
     ],
     "a2:speaking": [
       "Comparing Cities",
@@ -149,7 +150,8 @@
       "Describing Personality",
       "Job Interviews Basics",
       "Going to the Bank",
-      "Talking About Music Taste"
+      "Talking About Music Taste",
+      "Renting an Apartment"
     ],
     "b2:reading": [
       "Universal Basic Income",
@@ -163,7 +165,8 @@
       "Job Interview: Strengths and Weaknesses",
       "Talking About the Weather Naturally",
       "Describing Your Working Day",
-      "Giving Your Opinion in a Discussion"
+      "Giving Your Opinion in a Discussion",
+      "Talking About Your Studies"
     ],
     "c1:listening": [
       "The Economics of Scarcity and Choice",
@@ -400,7 +403,8 @@
       "In the Classroom"
     ],
     "a2:short": [
-      "Describing Your Hometown"
+      "Describing Your Hometown",
+      "Making Appointments"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -449,5 +453,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-07T22:50:26.206Z"
+  "updatedAt": "2026-12-08T21:07:26.782Z"
 }

@@ -1,5 +1,124 @@
 [
   {
+    "date": "2026-12-08",
+    "level": "b2",
+    "skill": "reading",
+    "topic": "Talking About Your Studies",
+    "title": "Talking About Your Studies — Learn English Through Story Level 4 (B2)",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 410,
+    "sizeMb": 24.9,
+    "videoId": "WIGhdVJz67w",
+    "url": "https://www.youtube.com/watch?v=WIGhdVJz67w",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 240,
+    "dir": "output/2026-12-08-b2-reading-talking-about-your-studies"
+  },
+  {
+    "date": "2026-12-08",
+    "level": "a2",
+    "skill": "speaking",
+    "topic": "Renting an Apartment",
+    "title": "Renting an Apartment — English Speaking Practice & Shadowing (A2)",
+    "pairedShortId": "dVaNoQNGcpA",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 213,
+    "sizeMb": 31.3,
+    "videoId": "p0I5HWz28tc",
+    "url": "https://www.youtube.com/watch?v=p0I5HWz28tc",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 293,
+    "dir": "output/2026-12-08-a2-speaking-renting-an-apartment"
+  },
+  {
+    "date": "2026-12-08",
+    "level": "a1",
+    "skill": "listening",
+    "topic": "My House and Rooms",
+    "title": "English Conversation Rooms in a House for Beginners (A1) — Slow, with Subtitles",
+    "searchTopic": "Rooms in a House",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 216,
+    "sizeMb": 41.3,
+    "videoId": "ouHJNumr0_0",
+    "url": "https://www.youtube.com/watch?v=ouHJNumr0_0",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 408,
+    "dir": "output/2026-12-08-a1-listening-my-house-and-rooms"
+  },
+  {
+    "date": "2026-12-08",
+    "level": "b2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Giving Your Opinion in a Discussion",
+    "title": "Giving Your Opinion in a Discussion: 3 Words Every Learner Needs (B2) #shorts",
+    "pairedVideoId": "ZCSeP8RUsHo",
+    "openingVariant": "old",
+    "titlePatternIndex": 1,
+    "durationSec": 29,
+    "sizeMb": 2.1,
+    "videoId": "v8zIE_zGE9g",
+    "url": "https://www.youtube.com/watch?v=v8zIE_zGE9g",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 615,
+    "dir": "output/2026-12-08-b2-short-giving-your-opinion-in-a-discussion"
+  },
+  {
+    "date": "2026-12-08",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "Making Appointments",
+    "title": "Making Appointments in English — Spelling & Pronunciation (A2) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 0,
+    "durationSec": 31,
+    "sizeMb": 2,
+    "videoId": "dSgKAw3KBy8",
+    "url": "https://www.youtube.com/watch?v=dSgKAw3KBy8",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 486,
+    "dir": "output/2026-12-08-a2-short-making-appointments"
+  },
+  {
     "date": "2026-12-07",
     "level": "b1",
     "skill": "speaking",
