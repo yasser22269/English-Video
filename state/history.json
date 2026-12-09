@@ -1,5 +1,126 @@
 [
   {
+    "date": "2026-12-09",
+    "level": "b1",
+    "skill": "reading",
+    "topic": "Traditional Food and Identity",
+    "title": "Traditional Food and Identity — Learn English Through Story Level 3 (B1)",
+    "pairedShortId": "pZfmITzplSs",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 336,
+    "sizeMb": 20.5,
+    "videoId": "NMmNf4aLvYc",
+    "url": "https://www.youtube.com/watch?v=NMmNf4aLvYc",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 246,
+    "dir": "output/2026-12-09-b1-reading-traditional-food-and-identity"
+  },
+  {
+    "date": "2026-12-09",
+    "level": "a2",
+    "skill": "vocabulary",
+    "topic": "Public Transport Problems",
+    "title": "Public Transport Problems: 10 English Words with Pictures (A2 Elementary)",
+    "pairedShortId": "YnwYzUhhdrY",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 300,
+    "sizeMb": 17.1,
+    "videoId": "8RVvp0AReuc",
+    "url": "https://www.youtube.com/watch?v=8RVvp0AReuc",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 235,
+    "dir": "output/2026-12-09-a2-vocabulary-public-transport-problems"
+  },
+  {
+    "date": "2026-12-09",
+    "level": "a1",
+    "skill": "speaking",
+    "topic": "My House and Rooms",
+    "title": "Rooms in a House — English Speaking Practice & Shadowing (A1)",
+    "searchTopic": "Rooms in a House",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 230,
+    "sizeMb": 20.4,
+    "videoId": "miy8RUCTGZc",
+    "url": "https://www.youtube.com/watch?v=miy8RUCTGZc",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 358,
+    "dir": "output/2026-12-09-a1-speaking-my-house-and-rooms"
+  },
+  {
+    "date": "2026-12-09",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "The Best and the Worst",
+    "title": "English Words You Must Know: Comparing Things (A2) #shorts",
+    "searchTopic": "Comparing Things",
+    "openingVariant": "new",
+    "titlePatternIndex": 2,
+    "durationSec": 32,
+    "sizeMb": 2.2,
+    "videoId": "D7axAGIoCEc",
+    "url": "https://www.youtube.com/watch?v=D7axAGIoCEc",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 71,
+    "dir": "output/2026-12-09-a2-short-the-best-and-the-worst"
+  },
+  {
+    "date": "2026-12-09",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "Things in My Bag",
+    "title": "School Bag Items: 3 Words Every Learner Needs (A1) #shorts",
+    "searchTopic": "School Bag Items",
+    "openingVariant": "new",
+    "titlePatternIndex": 1,
+    "durationSec": 24,
+    "sizeMb": 1.7,
+    "videoId": "ATp5iZD4a_M",
+    "url": "https://www.youtube.com/watch?v=ATp5iZD4a_M",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 79,
+    "dir": "output/2026-12-09-a1-short-things-in-my-bag"
+  },
+  {
     "date": "2026-12-08",
     "level": "b2",
     "skill": "reading",
