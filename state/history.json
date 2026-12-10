@@ -1,5 +1,126 @@
 [
   {
+    "date": "2026-12-10",
+    "level": "b2",
+    "skill": "speaking",
+    "topic": "English Idioms About Time",
+    "title": "English Idioms About Time — English Speaking Practice & Shadowing (B2)",
+    "pairedShortId": "kibych-gXv0",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 248,
+    "sizeMb": 37.5,
+    "videoId": "ewtprfFNzsE",
+    "url": "https://www.youtube.com/watch?v=ewtprfFNzsE",
+    "publishAt": "2026-12-10T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 269,
+    "dir": "output/2026-12-10-b2-speaking-english-idioms-about-time"
+  },
+  {
+    "date": "2026-12-10",
+    "level": "a2",
+    "skill": "reading",
+    "topic": "Sports and Fitness Routines",
+    "title": "Fitness Routines — Learn English Through Story Level 2 (A2)",
+    "searchTopic": "Fitness Routines",
+    "pairedShortId": "6ZcRnSDGKOo",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 199,
+    "sizeMb": 11,
+    "videoId": "_Z5OF8XvI7c",
+    "url": "https://www.youtube.com/watch?v=_Z5OF8XvI7c",
+    "publishAt": "2026-12-10T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 135,
+    "dir": "output/2026-12-10-a2-reading-sports-and-fitness-routines"
+  },
+  {
+    "date": "2026-12-10",
+    "level": "a1",
+    "skill": "vocabulary",
+    "topic": "Common Verbs of Movement",
+    "title": "Movement Verbs in English: 10 English Words with Pictures (A1 Beginner)",
+    "searchTopic": "Movement Verbs in English",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 272,
+    "sizeMb": 15.4,
+    "videoId": "UwOjufrhU6U",
+    "url": "https://www.youtube.com/watch?v=UwOjufrhU6U",
+    "publishAt": "2026-12-10T15:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 413,
+    "dir": "output/2026-12-10-a1-vocabulary-common-verbs-of-movement"
+  },
+  {
+    "date": "2026-12-10",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Common Verbs of Movement",
+    "title": "Stop saying walking everywhere | Movement Verbs in English (A1) #shorts",
+    "searchTopic": "Movement Verbs in English",
+    "openingVariant": "old",
+    "titlePatternIndex": 3,
+    "durationSec": 25,
+    "sizeMb": 1.8,
+    "videoId": "K-dO4XP_sAU",
+    "url": "https://www.youtube.com/watch?v=K-dO4XP_sAU",
+    "publishAt": "2026-12-10T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 196,
+    "dir": "output/2026-12-10-a1-short-common-verbs-of-movement"
+  },
+  {
+    "date": "2026-12-10",
+    "level": "b1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "The Gig Economy",
+    "title": "English Words You Must Know: The Gig Economy (B1) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 2,
+    "durationSec": 36,
+    "sizeMb": 2.3,
+    "videoId": "5F9UPEPBkeo",
+    "url": "https://www.youtube.com/watch?v=5F9UPEPBkeo",
+    "publishAt": "2026-12-10T14:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 49,
+    "dir": "output/2026-12-10-b1-short-the-gig-economy"
+  },
+  {
     "date": "2026-12-09",
     "level": "b1",
     "skill": "reading",

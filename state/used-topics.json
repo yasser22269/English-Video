@@ -20,7 +20,8 @@
       "Countries and Nationalities",
       "Technology at Home",
       "Saying Goodbye Politely",
-      "At the Supermarket"
+      "At the Supermarket",
+      "Common Verbs of Movement"
     ],
     "a1:reading": [
       "My Family",
@@ -305,7 +306,8 @@
       "Social Media in Daily Life",
       "Making Appointments",
       "Shopping Online and Returns",
-      "Future Plans and Intentions"
+      "Future Plans and Intentions",
+      "Sports and Fitness Routines"
     ],
     "b1:listening": [
       "Culture Shock Abroad",
@@ -334,7 +336,8 @@
       "Asking for Help at Work",
       "Talking About Stress and Relaxing",
       "Talking About Goals and Ambitions",
-      "Renting a Flat or an Apartment"
+      "Renting a Flat or an Apartment",
+      "English Idioms About Time"
     ],
     "c1:vocabulary": [
       "Algorithmic Bias and Accountability",
@@ -404,7 +407,8 @@
       "My Daily Routine",
       "My Family",
       "In the Classroom",
-      "Things in My Bag"
+      "Things in My Bag",
+      "Common Verbs of Movement"
     ],
     "a2:short": [
       "Describing Your Hometown",
@@ -434,7 +438,8 @@
       "Living in a Big City",
       "Social Media and Mental Health",
       "Getting a Driving Licence",
-      "Artificial Intelligence at Work"
+      "Artificial Intelligence at Work",
+      "The Gig Economy"
     ],
     "b2:short": [
       "Talking About Learning English",
@@ -458,5 +463,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-09T23:46:55.677Z"
+  "updatedAt": "2026-12-10T08:50:17.542Z"
 }
