@@ -42,7 +42,8 @@
       "My Daily Routine",
       "My Bedroom and Furniture",
       "Birthdays and Celebrations",
-      "Telling the Time"
+      "Telling the Time",
+      "The Weather"
     ],
     "a2:listening": [
       "Future Plans and Intentions",
@@ -64,7 +65,8 @@
       "Describing a Photograph",
       "Staying at a Hotel",
       "Talking About Last Weekend",
-      "Ordering Food and Complaining Politely"
+      "Ordering Food and Complaining Politely",
+      "Describing Your Room and Home"
     ],
     "b1:speaking": [
       "Job Interviews and Strengths",
@@ -79,7 +81,8 @@
       "Friendship as an Adult",
       "Time Management Techniques",
       "Traditional Food and Identity",
-      "Starting a Small Business"
+      "Starting a Small Business",
+      "Renting vs Buying a Home"
     ],
     "b2:vocabulary": [
       "The Attention Economy",
@@ -413,7 +416,8 @@
     "a2:short": [
       "Describing Your Hometown",
       "Making Appointments",
-      "The Best and the Worst"
+      "The Best and the Worst",
+      "Renting an Apartment"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -463,5 +467,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-10T08:50:17.542Z"
+  "updatedAt": "2026-12-11T10:05:07.259Z"
 }

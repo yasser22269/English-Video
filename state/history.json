@@ -1,5 +1,126 @@
 [
   {
+    "date": "2026-12-11",
+    "level": "b1",
+    "skill": "speaking",
+    "topic": "Renting vs Buying a Home",
+    "title": "Renting vs Buying a Home — English Speaking Practice & Shadowing (B1)",
+    "pairedShortId": "YHRBg-HaVhc",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 333,
+    "sizeMb": 38.3,
+    "videoId": "CVdcUImQlPs",
+    "url": "https://www.youtube.com/watch?v=CVdcUImQlPs",
+    "publishAt": "2026-12-11T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 302,
+    "dir": "output/2026-12-11-b1-speaking-renting-vs-buying-a-home"
+  },
+  {
+    "date": "2026-12-11",
+    "level": "a2",
+    "skill": "listening",
+    "topic": "Describing Your Room and Home",
+    "title": "English Conversation Describe Your Home for Beginners (A2) — Slow, with Subtitles",
+    "searchTopic": "Describe Your Home",
+    "pairedShortId": "XXjYpVI0Fds",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 231,
+    "sizeMb": 31.1,
+    "videoId": "0XvXrGe6SwI",
+    "url": "https://www.youtube.com/watch?v=0XvXrGe6SwI",
+    "publishAt": "2026-12-11T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 222,
+    "dir": "output/2026-12-11-a2-listening-describing-your-room-and-home"
+  },
+  {
+    "date": "2026-12-11",
+    "level": "a1",
+    "skill": "reading",
+    "topic": "The Weather",
+    "title": "The Weather — Learn English Through Story Level 1 (A1)",
+    "pairedShortId": "9XcyQfTv8fI",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 180,
+    "sizeMb": 9.8,
+    "videoId": "KigJPnl_ggU",
+    "url": "https://www.youtube.com/watch?v=KigJPnl_ggU",
+    "publishAt": "2026-12-11T15:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 166,
+    "dir": "output/2026-12-11-a1-reading-the-weather"
+  },
+  {
+    "date": "2026-12-11",
+    "level": "b2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "Talking About Your Studies",
+    "title": "Do You Know These 3 English Words? Talking About Your Studies (B2) #shorts",
+    "pairedVideoId": "WIGhdVJz67w",
+    "openingVariant": "new",
+    "titlePatternIndex": 4,
+    "durationSec": 34,
+    "sizeMb": 2.3,
+    "videoId": "HD3pa1frWx8",
+    "url": "https://www.youtube.com/watch?v=HD3pa1frWx8",
+    "publishAt": "2026-12-11T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 53,
+    "dir": "output/2026-12-11-b2-short-talking-about-your-studies"
+  },
+  {
+    "date": "2026-12-11",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "Renting an Apartment",
+    "title": "Renting Words You Need | Renting an Apartment in English (A2) #shorts",
+    "openingVariant": "new",
+    "titlePatternIndex": 3,
+    "durationSec": 24,
+    "sizeMb": 1.7,
+    "videoId": "o2BKOqLN1RQ",
+    "url": "https://www.youtube.com/watch?v=o2BKOqLN1RQ",
+    "publishAt": "2026-12-11T14:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 60,
+    "dir": "output/2026-12-11-a2-short-renting-an-apartment"
+  },
+  {
     "date": "2026-12-10",
     "level": "b2",
     "skill": "speaking",
