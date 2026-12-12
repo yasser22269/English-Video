@@ -131,7 +131,8 @@
       "Housework and Chores",
       "My Bedroom and Furniture",
       "At the Airport",
-      "My House and Rooms"
+      "My House and Rooms",
+      "Animals and Pets"
     ],
     "a2:speaking": [
       "Comparing Cities",
@@ -155,7 +156,8 @@
       "Job Interviews Basics",
       "Going to the Bank",
       "Talking About Music Taste",
-      "Renting an Apartment"
+      "Renting an Apartment",
+      "Emergencies and Calling for Help"
     ],
     "b2:reading": [
       "Universal Basic Income",
@@ -170,7 +172,8 @@
       "Talking About the Weather Naturally",
       "Describing Your Working Day",
       "Giving Your Opinion in a Discussion",
-      "Talking About Your Studies"
+      "Talking About Your Studies",
+      "Renting a Flat or an Apartment"
     ],
     "c1:listening": [
       "The Economics of Scarcity and Choice",
@@ -467,5 +470,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-11T10:05:07.259Z"
+  "updatedAt": "2026-12-12T08:07:12.851Z"
 }

@@ -1,5 +1,87 @@
 [
   {
+    "date": "2026-12-12",
+    "level": "b2",
+    "skill": "reading",
+    "topic": "Renting a Flat or an Apartment",
+    "title": "Renting a Flat or an Apartment — Learn English Through Story Level 4 (B2)",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 394,
+    "sizeMb": 24.3,
+    "videoId": "KBXwTodhweQ",
+    "url": "https://www.youtube.com/watch?v=KBXwTodhweQ",
+    "publishAt": "2026-12-12T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 175,
+    "dir": "output/2026-12-12-b2-reading-renting-a-flat-or-an-apartment"
+  },
+  {
+    "date": "2026-12-12",
+    "level": "a2",
+    "skill": "speaking",
+    "topic": "Emergencies and Calling for Help",
+    "title": "Calling for Help — English Speaking Practice & Shadowing (A2)",
+    "searchTopic": "Calling for Help",
+    "pairedShortId": "gci80KG3wO8",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 204,
+    "sizeMb": 41.2,
+    "videoId": "38sZdMjXe3Q",
+    "url": "https://www.youtube.com/watch?v=38sZdMjXe3Q",
+    "publishAt": "2026-12-12T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 184,
+    "dir": "output/2026-12-12-a2-speaking-emergencies-and-calling-for-help"
+  },
+  {
+    "date": "2026-12-12",
+    "level": "a1",
+    "skill": "listening",
+    "topic": "Animals and Pets",
+    "title": "English Conversation Pets in English for Beginners (A1) — Slow, with Subtitles",
+    "searchTopic": "Pets in English",
+    "pairedShortId": "-CAzIBTZSxc",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 231,
+    "sizeMb": 20.1,
+    "videoId": "BFYDQfp3SDo",
+    "url": "https://www.youtube.com/watch?v=BFYDQfp3SDo",
+    "publishAt": "2026-12-12T15:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 152,
+    "dir": "output/2026-12-12-a1-listening-animals-and-pets"
+  },
+  {
     "date": "2026-12-11",
     "level": "b1",
     "skill": "speaking",
