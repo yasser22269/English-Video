@@ -1,5 +1,128 @@
 [
   {
+    "date": "2026-12-13",
+    "level": "b1",
+    "skill": "reading",
+    "topic": "Kindness and Small Acts",
+    "title": "Acts of Kindness — Learn English Through Story Level 3 (B1)",
+    "searchTopic": "Acts of Kindness",
+    "pairedShortId": "L92PbM-4PPQ",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 326,
+    "sizeMb": 19.6,
+    "videoId": "IUl5nGUOo5o",
+    "url": "https://www.youtube.com/watch?v=IUl5nGUOo5o",
+    "publishAt": "2026-12-13T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 207,
+    "dir": "output/2026-12-13-b1-reading-kindness-and-small-acts"
+  },
+  {
+    "date": "2026-12-13",
+    "level": "a2",
+    "skill": "vocabulary",
+    "topic": "Travelling by Plane",
+    "title": "at the Airport: 10 English Words with Pictures (A2 Elementary)",
+    "searchTopic": "at the Airport",
+    "pairedShortId": "xUMFmJciHGI",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 304,
+    "sizeMb": 17.3,
+    "videoId": "T-a6DDIRJmw",
+    "url": "https://www.youtube.com/watch?v=T-a6DDIRJmw",
+    "publishAt": "2026-12-13T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 193,
+    "dir": "output/2026-12-13-a2-vocabulary-travelling-by-plane"
+  },
+  {
+    "date": "2026-12-13",
+    "level": "a1",
+    "skill": "speaking",
+    "topic": "Numbers, Age and Phone Numbers",
+    "title": "Numbers in English — English Speaking Practice & Shadowing (A1)",
+    "searchTopic": "Numbers in English",
+    "pairedShortId": "q-zbC1E1hXs",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 214,
+    "sizeMb": 25.3,
+    "videoId": "yzcZOWG2Wn0",
+    "url": "https://www.youtube.com/watch?v=yzcZOWG2Wn0",
+    "publishAt": "2026-12-13T15:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 225,
+    "dir": "output/2026-12-13-a1-speaking-numbers-age-and-phone-numbers"
+  },
+  {
+    "date": "2026-12-13",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "On the Phone",
+    "title": "on the Phone: 3 Words Every Learner Needs (A1) #shorts",
+    "searchTopic": "on the Phone",
+    "openingVariant": "new",
+    "titlePatternIndex": 1,
+    "durationSec": 29,
+    "sizeMb": 2,
+    "videoId": "ltabtpDcPe0",
+    "url": "https://www.youtube.com/watch?v=ltabtpDcPe0",
+    "publishAt": "2026-12-13T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 94,
+    "dir": "output/2026-12-13-a1-short-on-the-phone"
+  },
+  {
+    "date": "2026-12-13",
+    "level": "b1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "Digital Detox Weekend",
+    "title": "Digital Detox Weekend in English — Spelling & Pronunciation (B1) #shorts",
+    "openingVariant": "new",
+    "titlePatternIndex": 0,
+    "durationSec": 33,
+    "sizeMb": 2.2,
+    "videoId": "oG7K-8ABVjA",
+    "url": "https://www.youtube.com/watch?v=oG7K-8ABVjA",
+    "publishAt": "2026-12-13T14:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 52,
+    "dir": "output/2026-12-13-b1-short-digital-detox-weekend"
+  },
+  {
     "date": "2026-12-12",
     "level": "a2",
     "skill": "short",
