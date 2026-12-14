@@ -21,7 +21,8 @@
       "Technology at Home",
       "Saying Goodbye Politely",
       "At the Supermarket",
-      "Common Verbs of Movement"
+      "Common Verbs of Movement",
+      "My Friends"
     ],
     "a1:reading": [
       "My Family",
@@ -316,7 +317,8 @@
       "Making Appointments",
       "Shopping Online and Returns",
       "Future Plans and Intentions",
-      "Sports and Fitness Routines"
+      "Sports and Fitness Routines",
+      "Technology and Gadgets"
     ],
     "b1:listening": [
       "Culture Shock Abroad",
@@ -346,7 +348,8 @@
       "Talking About Stress and Relaxing",
       "Talking About Goals and Ambitions",
       "Renting a Flat or an Apartment",
-      "English Idioms About Time"
+      "English Idioms About Time",
+      "Describing Someone's Personality"
     ],
     "c1:vocabulary": [
       "Algorithmic Bias and Accountability",
@@ -425,7 +428,8 @@
       "Making Appointments",
       "The Best and the Worst",
       "Renting an Apartment",
-      "Small Talk with Strangers"
+      "Small Talk with Strangers",
+      "A Problem at Work"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -476,5 +480,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-13T08:20:31.075Z"
+  "updatedAt": "2026-12-14T09:11:34.379Z"
 }

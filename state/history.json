@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026-12-14",
+    "level": "b2",
+    "skill": "speaking",
+    "topic": "Describing Someone's Personality",
+    "title": "Describing Someone's Personality — English Speaking Practice & Shadowing (B2)",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 340,
+    "sizeMb": 45.9,
+    "videoId": "U7aFu36D8Qc",
+    "url": "https://www.youtube.com/watch?v=U7aFu36D8Qc",
+    "publishAt": "2026-12-14T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 492,
+    "dir": "output/2026-12-14-b2-speaking-describing-someone-s-personality"
+  },
+  {
+    "date": "2026-12-14",
+    "level": "a2",
+    "skill": "reading",
+    "topic": "Technology and Gadgets",
+    "title": "Technology in English — Learn English Through Story Level 2 (A2)",
+    "searchTopic": "Technology in English",
+    "pairedShortId": "XhjKafyvEvI",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 231,
+    "sizeMb": 13.1,
+    "videoId": "Inp6qzr6yf0",
+    "url": "https://www.youtube.com/watch?v=Inp6qzr6yf0",
+    "publishAt": "2026-12-14T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 402,
+    "dir": "output/2026-12-14-a2-reading-technology-and-gadgets"
+  },
+  {
+    "date": "2026-12-14",
+    "level": "a1",
+    "skill": "vocabulary",
+    "topic": "My Friends",
+    "title": "My Friends: 10 English Words with Pictures (A1 Beginner)",
+    "pairedShortId": "XH0cslB8tFM",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 268,
+    "sizeMb": 15.9,
+    "videoId": "VcTtKdVX014",
+    "url": "https://www.youtube.com/watch?v=VcTtKdVX014",
+    "publishAt": "2026-12-14T15:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 333,
+    "dir": "output/2026-12-14-a1-vocabulary-my-friends"
+  },
+  {
+    "date": "2026-12-14",
+    "level": "b2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Renting a Flat or an Apartment",
+    "title": "English Words You Must Know: Renting a Flat or an Apartment (B2) #shorts",
+    "pairedVideoId": "_RGL7WyBz38",
+    "openingVariant": "old",
+    "titlePatternIndex": 2,
+    "durationSec": 28,
+    "sizeMb": 2.1,
+    "videoId": "9IQ4oDYgaTk",
+    "url": "https://www.youtube.com/watch?v=9IQ4oDYgaTk",
+    "publishAt": "2026-12-14T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 146,
+    "dir": "output/2026-12-14-b2-short-renting-a-flat-or-an-apartment"
+  },
+  {
+    "date": "2026-12-14",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "A Problem at Work",
+    "title": "A Problem at Work: 3 Words Every Learner Needs (A2) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 1,
+    "durationSec": 28,
+    "sizeMb": 1.8,
+    "videoId": "TbkFJet117k",
+    "url": "https://www.youtube.com/watch?v=TbkFJet117k",
+    "publishAt": "2026-12-14T14:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 263,
+    "dir": "output/2026-12-14-a2-short-a-problem-at-work"
+  },
+  {
     "date": "2026-12-13",
     "level": "b1",
     "skill": "reading",
