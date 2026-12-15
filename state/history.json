@@ -1,5 +1,127 @@
 [
   {
+    "date": "2026-12-15",
+    "level": "b1",
+    "skill": "speaking",
+    "topic": "Online Learning vs Classroom",
+    "title": "Online Learning vs Classroom — English Speaking Practice & Shadowing (B1)",
+    "pairedShortId": "p7le_vsFB8g",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 307,
+    "sizeMb": 27.9,
+    "videoId": "cxPn0y2GJAU",
+    "url": "https://www.youtube.com/watch?v=cxPn0y2GJAU",
+    "publishAt": "2026-12-15T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 454,
+    "dir": "output/2026-12-15-b1-speaking-online-learning-vs-classroom"
+  },
+  {
+    "date": "2026-12-15",
+    "level": "a2",
+    "skill": "listening",
+    "topic": "Giving Simple Instructions",
+    "title": "English Conversation Giving Instructions for Beginners (A2) — Slow, with Subtitles",
+    "searchTopic": "Giving Instructions",
+    "pairedShortId": "Js2choaIWlA",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 281,
+    "sizeMb": 32.1,
+    "videoId": "Nk_SgGXt9-k",
+    "url": "https://www.youtube.com/watch?v=Nk_SgGXt9-k",
+    "publishAt": "2026-12-15T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 769,
+    "dir": "output/2026-12-15-a2-listening-giving-simple-instructions"
+  },
+  {
+    "date": "2026-12-15",
+    "level": "a1",
+    "skill": "reading",
+    "topic": "Healthy Habits",
+    "title": "Healthy Habits — Learn English Through Story Level 1 (A1)",
+    "pairedShortId": "J0B6zU7y884",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 196,
+    "sizeMb": 11,
+    "videoId": "B-ZzpwYK2tw",
+    "url": "https://www.youtube.com/watch?v=B-ZzpwYK2tw",
+    "publishAt": "2026-12-15T15:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 354,
+    "dir": "output/2026-12-15-a1-reading-healthy-habits"
+  },
+  {
+    "date": "2026-12-15",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "Talking About Films and Series",
+    "title": "Three Words to Describe Any Movie | Movies and TV in English (A2) #shorts",
+    "searchTopic": "Movies and TV",
+    "openingVariant": "new",
+    "titlePatternIndex": 3,
+    "durationSec": 31,
+    "sizeMb": 1.9,
+    "videoId": "uJjUHSL5i8k",
+    "url": "https://www.youtube.com/watch?v=uJjUHSL5i8k",
+    "publishAt": "2026-12-15T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 495,
+    "dir": "output/2026-12-15-a2-short-talking-about-films-and-series"
+  },
+  {
+    "date": "2026-12-15",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "My House and Rooms",
+    "title": "English Words You Must Know: Rooms in a House (A1) #shorts",
+    "searchTopic": "Rooms in a House",
+    "openingVariant": "new",
+    "titlePatternIndex": 2,
+    "durationSec": 24,
+    "sizeMb": 1.8,
+    "videoId": "Glzw-jw4oEs",
+    "url": "https://www.youtube.com/watch?v=Glzw-jw4oEs",
+    "publishAt": "2026-12-15T14:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 346,
+    "dir": "output/2026-12-15-a1-short-my-house-and-rooms"
+  },
+  {
     "date": "2026-12-14",
     "level": "b2",
     "skill": "speaking",
