@@ -136,7 +136,8 @@
       "My Bedroom and Furniture",
       "At the Airport",
       "My House and Rooms",
-      "Animals and Pets"
+      "Animals and Pets",
+      "My Favourite Music"
     ],
     "a2:speaking": [
       "Comparing Cities",
@@ -161,7 +162,8 @@
       "Going to the Bank",
       "Talking About Music Taste",
       "Renting an Apartment",
-      "Emergencies and Calling for Help"
+      "Emergencies and Calling for Help",
+      "Health Problems and Advice"
     ],
     "b2:reading": [
       "Universal Basic Income",
@@ -177,7 +179,8 @@
       "Describing Your Working Day",
       "Giving Your Opinion in a Discussion",
       "Talking About Your Studies",
-      "Renting a Flat or an Apartment"
+      "Renting a Flat or an Apartment",
+      "Booking and Changing Appointments"
     ],
     "c1:listening": [
       "The Economics of Scarcity and Choice",
@@ -425,7 +428,8 @@
       "Things in My Bag",
       "Common Verbs of Movement",
       "On the Phone",
-      "My House and Rooms"
+      "My House and Rooms",
+      "My Favourite Music"
     ],
     "a2:short": [
       "Describing Your Hometown",
@@ -461,7 +465,8 @@
       "Getting a Driving Licence",
       "Artificial Intelligence at Work",
       "The Gig Economy",
-      "Digital Detox Weekend"
+      "Digital Detox Weekend",
+      "Books That Changed My Mind"
     ],
     "b2:short": [
       "Talking About Learning English",
@@ -485,5 +490,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-15T09:38:39.628Z"
+  "updatedAt": "2026-12-16T09:22:49.927Z"
 }

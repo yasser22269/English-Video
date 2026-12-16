@@ -1,5 +1,124 @@
 [
   {
+    "date": "2026-12-16",
+    "level": "b2",
+    "skill": "reading",
+    "topic": "Booking and Changing Appointments",
+    "title": "Booking and Changing Appointments — Learn English Through Story Level 4 (B2)",
+    "pairedShortId": "OBalxy1-X80",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 355,
+    "sizeMb": 21.5,
+    "videoId": "1ikcKw_G898",
+    "url": "https://www.youtube.com/watch?v=1ikcKw_G898",
+    "publishAt": "2026-12-16T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 338,
+    "dir": "output/2026-12-16-b2-reading-booking-and-changing-appointments"
+  },
+  {
+    "date": "2026-12-16",
+    "level": "a2",
+    "skill": "speaking",
+    "topic": "Health Problems and Advice",
+    "title": "at the Doctor — English Speaking Practice & Shadowing (A2)",
+    "searchTopic": "at the Doctor",
+    "pairedShortId": "c48wCFbzm5I",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 229,
+    "sizeMb": 28.4,
+    "videoId": "xLP3UF8IgLs",
+    "url": "https://www.youtube.com/watch?v=xLP3UF8IgLs",
+    "publishAt": "2026-12-16T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 263,
+    "dir": "output/2026-12-16-a2-speaking-health-problems-and-advice"
+  },
+  {
+    "date": "2026-12-16",
+    "level": "a1",
+    "skill": "listening",
+    "topic": "My Favourite Music",
+    "title": "English Conversation My Favourite Music for Beginners (A1) — Slow, with Subtitles",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 216,
+    "sizeMb": 33.6,
+    "videoId": "nCDtX1v_xfU",
+    "url": "https://www.youtube.com/watch?v=nCDtX1v_xfU",
+    "publishAt": "2026-12-16T15:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 361,
+    "dir": "output/2026-12-16-a1-listening-my-favourite-music"
+  },
+  {
+    "date": "2026-12-16",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "My Favourite Music",
+    "title": "Do You Know These 3 English Words? My Favourite Music (A1) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 4,
+    "durationSec": 24,
+    "sizeMb": 1.9,
+    "videoId": "qEG-trW2drA",
+    "url": "https://www.youtube.com/watch?v=qEG-trW2drA",
+    "publishAt": "2026-12-16T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 132,
+    "dir": "output/2026-12-16-a1-short-my-favourite-music"
+  },
+  {
+    "date": "2026-12-16",
+    "level": "b1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "Books That Changed My Mind",
+    "title": "3 Words for Powerful Books | Books That Changed My Mind in English (B1) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 3,
+    "durationSec": 35,
+    "sizeMb": 2.3,
+    "videoId": "nApZbzX2B-I",
+    "url": "https://www.youtube.com/watch?v=nApZbzX2B-I",
+    "publishAt": "2026-12-16T14:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 334,
+    "dir": "output/2026-12-16-b1-short-books-that-changed-my-mind"
+  },
+  {
     "date": "2026-12-15",
     "level": "b1",
     "skill": "speaking",
@@ -11403,29 +11522,5 @@
     ],
     "buildSeconds": 426,
     "dir": "output/2026-08-25-a1-reading-my-family"
-  },
-  {
-    "date": "2026-08-24",
-    "level": "a1",
-    "skill": "vocabulary",
-    "topic": "Numbers, Age and Phone Numbers",
-    "title": "10 English Words About Numbers, Age and Phone Numbers | A1 · Beginner",
-    "durationSec": 206,
-    "sizeMb": 11,
-    "videoId": "9mT3TnPEWXA",
-    "url": "https://www.youtube.com/watch?v=9mT3TnPEWXA",
-    "publishAt": "2026-08-24T13:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 624,
-    "dir": "output/2026-08-24-a1-vocabulary-numbers-age-and-phone-numbers"
   }
 ]
