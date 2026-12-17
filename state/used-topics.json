@@ -221,7 +221,8 @@
       "At the Park",
       "Fruits and Vegetables",
       "My House and Rooms",
-      "Numbers, Age and Phone Numbers"
+      "Numbers, Age and Phone Numbers",
+      "My Daily Routine"
     ],
     "a2:vocabulary": [
       "The Best and the Worst",
@@ -250,7 +251,8 @@
       "Staying at a Hotel",
       "Cooking a Simple Meal",
       "Public Transport Problems",
-      "Travelling by Plane"
+      "Travelling by Plane",
+      "Describing Your Room and Home"
     ],
     "b1:reading": [
       "Travelling on a Budget",
@@ -270,7 +272,8 @@
       "Friendship as an Adult",
       "Exercise and Motivation",
       "Traditional Food and Identity",
-      "Kindness and Small Acts"
+      "Kindness and Small Acts",
+      "Handling Stress and Burnout"
     ],
     "b2:listening": [
       "Gentrification and Neighbourhoods",
@@ -438,7 +441,8 @@
       "Renting an Apartment",
       "Small Talk with Strangers",
       "A Problem at Work",
-      "Talking About Films and Series"
+      "Talking About Films and Series",
+      "Talking on the Phone at Work"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -490,5 +494,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-16T09:22:49.927Z"
+  "updatedAt": "2026-12-17T15:44:24.329Z"
 }
