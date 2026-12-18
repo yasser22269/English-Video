@@ -22,7 +22,8 @@
       "Saying Goodbye Politely",
       "At the Supermarket",
       "Common Verbs of Movement",
-      "My Friends"
+      "My Friends",
+      "Animals and Pets"
     ],
     "a1:reading": [
       "My Family",
@@ -327,7 +328,8 @@
       "Shopping Online and Returns",
       "Future Plans and Intentions",
       "Sports and Fitness Routines",
-      "Technology and Gadgets"
+      "Technology and Gadgets",
+      "Describing Your Best Friend"
     ],
     "b1:listening": [
       "Culture Shock Abroad",
@@ -432,7 +434,8 @@
       "Common Verbs of Movement",
       "On the Phone",
       "My House and Rooms",
-      "My Favourite Music"
+      "My Favourite Music",
+      "Sports I Play"
     ],
     "a2:short": [
       "Describing Your Hometown",
@@ -442,7 +445,8 @@
       "Small Talk with Strangers",
       "A Problem at Work",
       "Talking About Films and Series",
-      "Talking on the Phone at Work"
+      "Talking on the Phone at Work",
+      "Talking About Your Job"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -494,5 +498,5 @@
       "Booking and Changing Appointments"
     ]
   },
-  "updatedAt": "2026-12-17T15:44:24.329Z"
+  "updatedAt": "2026-12-18T15:47:46.156Z"
 }
