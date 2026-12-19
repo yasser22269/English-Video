@@ -1,5 +1,128 @@
 [
   {
+    "date": "2026-12-19",
+    "level": "b1",
+    "skill": "speaking",
+    "topic": "Sleep and Daily Performance",
+    "title": "Better Sleep — English Speaking Practice & Shadowing (B1)",
+    "searchTopic": "Better Sleep",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 346,
+    "sizeMb": 32.3,
+    "videoId": "I362TSNFHw8",
+    "url": "https://www.youtube.com/watch?v=I362TSNFHw8",
+    "publishAt": "2026-12-19T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 332,
+    "dir": "output/2026-12-19-b1-speaking-sleep-and-daily-performance"
+  },
+  {
+    "date": "2026-12-19",
+    "level": "a2",
+    "skill": "listening",
+    "topic": "Talking About the Weather",
+    "title": "English Conversation the Weather for Beginners (A2) — Slow, with Subtitles",
+    "searchTopic": "the Weather",
+    "pairedShortId": "SJyIUqzeH_4",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 244,
+    "sizeMb": 40.8,
+    "videoId": "YzoDssB4qzM",
+    "url": "https://www.youtube.com/watch?v=YzoDssB4qzM",
+    "publishAt": "2026-12-19T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 463,
+    "dir": "output/2026-12-19-a2-listening-talking-about-the-weather"
+  },
+  {
+    "date": "2026-12-19",
+    "level": "a1",
+    "skill": "reading",
+    "topic": "Money and Prices",
+    "title": "Prices in English — Learn English Through Story Level 1 (A1)",
+    "searchTopic": "Prices in English",
+    "pairedShortId": "CGiWfXWab28",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 189,
+    "sizeMb": 10.4,
+    "videoId": "Rcc_nSh5o20",
+    "url": "https://www.youtube.com/watch?v=Rcc_nSh5o20",
+    "publishAt": "2026-12-19T15:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 217,
+    "dir": "output/2026-12-19-a1-reading-money-and-prices"
+  },
+  {
+    "date": "2026-12-19",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "At the Airport",
+    "title": "English Words You Must Know: at the Airport (A1) #shorts",
+    "searchTopic": "at the Airport",
+    "openingVariant": "new",
+    "titlePatternIndex": 2,
+    "durationSec": 33,
+    "sizeMb": 2.4,
+    "videoId": "PSFdRs2YI3g",
+    "url": "https://www.youtube.com/watch?v=PSFdRs2YI3g",
+    "publishAt": "2026-12-19T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 212,
+    "dir": "output/2026-12-19-a1-short-at-the-airport"
+  },
+  {
+    "date": "2026-12-19",
+    "level": "b1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "Health Insurance and Doctors",
+    "title": "Health Insurance: 3 Words Every Learner Needs (B1) #shorts",
+    "searchTopic": "Health Insurance",
+    "openingVariant": "new",
+    "titlePatternIndex": 1,
+    "durationSec": 33,
+    "sizeMb": 2.2,
+    "videoId": "EzEcvGcWEn0",
+    "url": "https://www.youtube.com/watch?v=EzEcvGcWEn0",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 101,
+    "dir": "output/2026-12-19-b1-short-health-insurance-and-doctors"
+  },
+  {
     "date": "2026-12-18",
     "level": "b2",
     "skill": "speaking",
@@ -11406,125 +11529,5 @@
     ],
     "buildSeconds": 174,
     "dir": "output/2026-08-28-a2-reading-ordering-food-and-complaining-politely"
-  },
-  {
-    "date": "2026-08-28",
-    "level": "a1",
-    "skill": "vocabulary",
-    "topic": "Parts of the Body",
-    "title": "10 English Words About Parts of the Body | A1 · Beginner",
-    "durationSec": 188,
-    "sizeMb": 10.1,
-    "videoId": "yQbbES3rCWM",
-    "url": "https://www.youtube.com/watch?v=yQbbES3rCWM",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 234,
-    "dir": "output/2026-08-28-a1-vocabulary-parts-of-the-body"
-  },
-  {
-    "date": "2026-08-27",
-    "level": "c1",
-    "skill": "speaking",
-    "topic": "Translation and the Limits of Language",
-    "title": "Speak English Like a Native — Translation and the Limits of Language | C1 · Advanced",
-    "durationSec": 368,
-    "sizeMb": 67.2,
-    "videoId": "tF9KlwAIOzg",
-    "url": "https://www.youtube.com/watch?v=tF9KlwAIOzg",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 358,
-    "dir": "output/2026-08-27-c1-speaking-translation-and-the-limits-of-language"
-  },
-  {
-    "date": "2026-08-27",
-    "level": "b2",
-    "skill": "listening",
-    "topic": "Gentrification and Neighbourhoods",
-    "title": "English Listening Practice — Gentrification and Neighbourhoods | B2 · Upper-Intermediate",
-    "durationSec": 381,
-    "sizeMb": 43.1,
-    "videoId": "Mw4q2JFqD8A",
-    "url": "https://www.youtube.com/watch?v=Mw4q2JFqD8A",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 394,
-    "dir": "output/2026-08-27-b2-listening-gentrification-and-neighbourhoods"
-  },
-  {
-    "date": "2026-08-27",
-    "level": "b1",
-    "skill": "reading",
-    "topic": "Travelling on a Budget",
-    "title": "English Reading Practice — Travelling on a Budget | B1 · Intermediate",
-    "durationSec": 297,
-    "sizeMb": 16.3,
-    "videoId": "H4YwSGHEbEo",
-    "url": "https://www.youtube.com/watch?v=H4YwSGHEbEo",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 180,
-    "dir": "output/2026-08-27-b1-reading-travelling-on-a-budget"
-  },
-  {
-    "date": "2026-08-27",
-    "level": "a2",
-    "skill": "vocabulary",
-    "topic": "The Best and the Worst",
-    "title": "10 English Words About The Best and the Worst | A2 · Elementary",
-    "durationSec": 261,
-    "sizeMb": 13.5,
-    "videoId": "xdMxiGKxxww",
-    "url": "https://www.youtube.com/watch?v=xdMxiGKxxww",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 230,
-    "dir": "output/2026-08-27-a2-vocabulary-the-best-and-the-worst"
   }
 ]
