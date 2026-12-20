@@ -141,7 +141,8 @@
       "At the Airport",
       "My House and Rooms",
       "Animals and Pets",
-      "My Favourite Music"
+      "My Favourite Music",
+      "Money and Prices"
     ],
     "a2:speaking": [
       "Comparing Cities",
@@ -167,7 +168,8 @@
       "Talking About Music Taste",
       "Renting an Apartment",
       "Emergencies and Calling for Help",
-      "Health Problems and Advice"
+      "Health Problems and Advice",
+      "Talking About Dreams and Wishes"
     ],
     "b2:reading": [
       "Universal Basic Income",
@@ -184,7 +186,8 @@
       "Giving Your Opinion in a Discussion",
       "Talking About Your Studies",
       "Renting a Flat or an Apartment",
-      "Booking and Changing Appointments"
+      "Booking and Changing Appointments",
+      "Job Applications and Your CV"
     ],
     "c1:listening": [
       "The Economics of Scarcity and Choice",
@@ -451,7 +454,8 @@
       "A Problem at Work",
       "Talking About Films and Series",
       "Talking on the Phone at Work",
-      "Talking About Your Job"
+      "Talking About Your Job",
+      "Travelling by Plane"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -501,8 +505,9 @@
       "Job Applications and Your CV",
       "Prepositions People Get Wrong",
       "Phone Calls in English",
-      "Booking and Changing Appointments"
+      "Booking and Changing Appointments",
+      "Talking About Money and Budgeting"
     ]
   },
-  "updatedAt": "2026-12-19T14:40:06.673Z"
+  "updatedAt": "2026-12-20T15:15:21.846Z"
 }

@@ -1,5 +1,127 @@
 [
   {
+    "date": "2026-12-20",
+    "level": "b2",
+    "skill": "reading",
+    "topic": "Job Applications and Your CV",
+    "title": "Job Applications and Your CV — Learn English Through Story Level 4 (B2)",
+    "pairedShortId": "UZVzmbvfFw4",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 398,
+    "sizeMb": 24.7,
+    "videoId": "Cq9k94nuM2o",
+    "url": "https://www.youtube.com/watch?v=Cq9k94nuM2o",
+    "publishAt": "2026-12-20T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 421,
+    "dir": "output/2026-12-20-b2-reading-job-applications-and-your-cv"
+  },
+  {
+    "date": "2026-12-20",
+    "level": "a2",
+    "skill": "speaking",
+    "topic": "Talking About Dreams and Wishes",
+    "title": "Dreams and Wishes — English Speaking Practice & Shadowing (A2)",
+    "searchTopic": "Dreams and Wishes",
+    "pairedShortId": "CgirJZ5PANo",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 205,
+    "sizeMb": 20.7,
+    "videoId": "2Op1TRFfc3k",
+    "url": "https://www.youtube.com/watch?v=2Op1TRFfc3k",
+    "publishAt": "2026-12-20T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 468,
+    "dir": "output/2026-12-20-a2-speaking-talking-about-dreams-and-wishes"
+  },
+  {
+    "date": "2026-12-20",
+    "level": "a1",
+    "skill": "listening",
+    "topic": "Money and Prices",
+    "title": "English Conversation Prices in English for Beginners (A1) — Slow, with Subtitles",
+    "searchTopic": "Prices in English",
+    "pairedShortId": "CGiWfXWab28",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 242,
+    "sizeMb": 71.5,
+    "videoId": "zyD2E17F3j4",
+    "url": "https://www.youtube.com/watch?v=zyD2E17F3j4",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 807,
+    "dir": "output/2026-12-20-a1-listening-money-and-prices"
+  },
+  {
+    "date": "2026-12-20",
+    "level": "b2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Talking About Money and Budgeting",
+    "title": "Master Budget Quantifiers in English | Talking About Money and Budgeting in English (B2) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 3,
+    "durationSec": 29,
+    "sizeMb": 2,
+    "videoId": "8hBsTWnLAlY",
+    "url": "https://www.youtube.com/watch?v=8hBsTWnLAlY",
+    "publishAt": "2026-12-20T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 230,
+    "dir": "output/2026-12-20-b2-short-talking-about-money-and-budgeting"
+  },
+  {
+    "date": "2026-12-20",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "Travelling by Plane",
+    "title": "English Words You Must Know: at the Airport (A2) #shorts",
+    "searchTopic": "at the Airport",
+    "openingVariant": "old",
+    "titlePatternIndex": 2,
+    "durationSec": 31,
+    "sizeMb": 2.2,
+    "videoId": "UgLqxRozZpA",
+    "url": "https://www.youtube.com/watch?v=UgLqxRozZpA",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 282,
+    "dir": "output/2026-12-20-a2-short-travelling-by-plane"
+  },
+  {
     "date": "2026-12-19",
     "level": "b1",
     "skill": "speaking",
@@ -11409,125 +11531,5 @@
     ],
     "buildSeconds": 712,
     "dir": "output/2026-08-29-a2-listening-talking-about-films-and-series"
-  },
-  {
-    "date": "2026-08-29",
-    "level": "a1",
-    "skill": "reading",
-    "topic": "At the Doctor",
-    "title": "English Reading Practice — At the Doctor | A1 · Beginner",
-    "durationSec": 146,
-    "sizeMb": 8.2,
-    "videoId": "b8jkwQDMBpU",
-    "url": "https://www.youtube.com/watch?v=b8jkwQDMBpU",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 656,
-    "dir": "output/2026-08-29-a1-reading-at-the-doctor"
-  },
-  {
-    "date": "2026-08-28",
-    "level": "c1",
-    "skill": "vocabulary",
-    "topic": "Algorithmic Bias and Accountability",
-    "title": "8 English Words About Algorithmic Bias and Accountability | C1 · Advanced",
-    "durationSec": 323,
-    "sizeMb": 19.7,
-    "videoId": "lXmzQn_MpOs",
-    "url": "https://www.youtube.com/watch?v=lXmzQn_MpOs",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 318,
-    "dir": "output/2026-08-28-c1-vocabulary-algorithmic-bias-and-accountability"
-  },
-  {
-    "date": "2026-08-28",
-    "level": "b2",
-    "skill": "speaking",
-    "topic": "The Psychology of Habits",
-    "title": "Speak English Like a Native — The Psychology of Habits | B2 · Upper-Intermediate",
-    "durationSec": 283,
-    "sizeMb": 53.9,
-    "videoId": "WzfNl2vJtJU",
-    "url": "https://www.youtube.com/watch?v=WzfNl2vJtJU",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 334,
-    "dir": "output/2026-08-28-b2-speaking-the-psychology-of-habits"
-  },
-  {
-    "date": "2026-08-28",
-    "level": "b1",
-    "skill": "listening",
-    "topic": "Culture Shock Abroad",
-    "title": "English Listening Practice — Culture Shock Abroad | B1 · Intermediate",
-    "durationSec": 381,
-    "sizeMb": 69.1,
-    "videoId": "3McZViuD1r8",
-    "url": "https://www.youtube.com/watch?v=3McZViuD1r8",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 433,
-    "dir": "output/2026-08-28-b1-listening-culture-shock-abroad"
-  },
-  {
-    "date": "2026-08-28",
-    "level": "a2",
-    "skill": "reading",
-    "topic": "Ordering Food and Complaining Politely",
-    "title": "English Reading Practice — Ordering Food and Complaining Politely | A2 · Elementary",
-    "durationSec": 207,
-    "sizeMb": 10.8,
-    "videoId": "ozHq1UBtjsw",
-    "url": "https://www.youtube.com/watch?v=ozHq1UBtjsw",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 174,
-    "dir": "output/2026-08-28-a2-reading-ordering-food-and-complaining-politely"
   }
 ]
