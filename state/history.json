@@ -1,5 +1,129 @@
 [
   {
+    "date": "2026-12-22",
+    "level": "b2",
+    "skill": "speaking",
+    "topic": "Job Applications and Your CV",
+    "title": "Job Applications and Your CV — English Speaking Practice & Shadowing (B2)",
+    "pairedShortId": "UZVzmbvfFw4",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 318,
+    "sizeMb": 46.9,
+    "videoId": "s3GHt_AkRYY",
+    "url": "https://www.youtube.com/watch?v=s3GHt_AkRYY",
+    "publishAt": "2026-12-22T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 278,
+    "dir": "output/2026-12-22-b2-speaking-job-applications-and-your-cv"
+  },
+  {
+    "date": "2026-12-22",
+    "level": "a2",
+    "skill": "reading",
+    "topic": "Talking About the Weather",
+    "title": "the Weather — Learn English Through Story Level 2 (A2)",
+    "searchTopic": "the Weather",
+    "pairedShortId": "SJyIUqzeH_4",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 201,
+    "sizeMb": 11.1,
+    "videoId": "Q15RvZB46c0",
+    "url": "https://www.youtube.com/watch?v=Q15RvZB46c0",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 737,
+    "dir": "output/2026-12-22-a2-reading-talking-about-the-weather"
+  },
+  {
+    "date": "2026-12-22",
+    "level": "a1",
+    "skill": "vocabulary",
+    "topic": "At a Restaurant",
+    "title": "at the Restaurant: 10 English Words with Pictures (A1 Beginner)",
+    "searchTopic": "at the Restaurant",
+    "pairedShortId": "mARgCEMbfc4",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 251,
+    "sizeMb": 14.2,
+    "videoId": "F0PdplB7qdQ",
+    "url": "https://www.youtube.com/watch?v=F0PdplB7qdQ",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 1959,
+    "dir": "output/2026-12-22-a1-vocabulary-at-a-restaurant"
+  },
+  {
+    "date": "2026-12-22",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Saying Goodbye Politely",
+    "title": "Saying Goodbye in English — Spelling & Pronunciation (A1) #shorts",
+    "searchTopic": "Saying Goodbye in English",
+    "openingVariant": "old",
+    "titlePatternIndex": 0,
+    "durationSec": 30,
+    "sizeMb": 2.1,
+    "videoId": "ZM3Fz5IXbXk",
+    "url": "https://www.youtube.com/watch?v=ZM3Fz5IXbXk",
+    "publishAt": "2026-12-22T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 868,
+    "dir": "output/2026-12-22-a1-short-saying-goodbye-politely"
+  },
+  {
+    "date": "2026-12-22",
+    "level": "b1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "Sleep and Daily Performance",
+    "title": "Do You Know These 3 English Words? Better Sleep (B1) #shorts",
+    "searchTopic": "Better Sleep",
+    "pairedVideoId": "I362TSNFHw8",
+    "openingVariant": "old",
+    "titlePatternIndex": 4,
+    "durationSec": 33,
+    "sizeMb": 2.2,
+    "videoId": "vd79FZ-o9vk",
+    "url": "https://www.youtube.com/watch?v=vd79FZ-o9vk",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 702,
+    "dir": "output/2026-12-22-b1-short-sleep-and-daily-performance"
+  },
+  {
     "date": "2026-12-21",
     "level": "b1",
     "skill": "reading",
@@ -11410,125 +11534,5 @@
     ],
     "buildSeconds": 158,
     "dir": "output/2026-08-31-b1-reading-choosing-a-career-path"
-  },
-  {
-    "date": "2026-08-31",
-    "level": "a2",
-    "skill": "vocabulary",
-    "topic": "Describing Your Best Friend",
-    "title": "10 English Words About Describing Your Best Friend | A2 · Elementary",
-    "durationSec": 278,
-    "sizeMb": 15.3,
-    "videoId": "iADlXpKpz14",
-    "url": "https://www.youtube.com/watch?v=iADlXpKpz14",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 222,
-    "dir": "output/2026-08-31-a2-vocabulary-describing-your-best-friend"
-  },
-  {
-    "date": "2026-08-31",
-    "level": "a1",
-    "skill": "speaking",
-    "topic": "Sports I Play",
-    "title": "Speak English Like a Native — Sports I Play | A1 · Beginner",
-    "durationSec": 190,
-    "sizeMb": 36.6,
-    "videoId": "hDedFglAuGM",
-    "url": "https://www.youtube.com/watch?v=hDedFglAuGM",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 228,
-    "dir": "output/2026-08-31-a1-speaking-sports-i-play"
-  },
-  {
-    "date": "2026-08-30",
-    "level": "c1",
-    "skill": "listening",
-    "topic": "The Attention Merchants",
-    "title": "English Listening Practice — The Attention Merchants | C1 · Advanced",
-    "durationSec": 360,
-    "sizeMb": 38.1,
-    "videoId": "bgT9q_f5Fi8",
-    "url": "https://www.youtube.com/watch?v=bgT9q_f5Fi8",
-    "publishAt": "2026-08-30T19:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 337,
-    "dir": "output/2026-08-30-c1-listening-the-attention-merchants"
-  },
-  {
-    "date": "2026-08-30",
-    "level": "b2",
-    "skill": "reading",
-    "topic": "Space Exploration Priorities",
-    "title": "English Reading Practice — Space Exploration Priorities | B2 · Upper-Intermediate",
-    "durationSec": 392,
-    "sizeMb": 21.6,
-    "videoId": "UmZcPDUGF60",
-    "url": "https://www.youtube.com/watch?v=UmZcPDUGF60",
-    "publishAt": "2026-08-30T17:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 247,
-    "dir": "output/2026-08-30-b2-reading-space-exploration-priorities"
-  },
-  {
-    "date": "2026-08-30",
-    "level": "b1",
-    "skill": "vocabulary",
-    "topic": "Learning Languages Faster",
-    "title": "9 English Words About Learning Languages Faster | B1 · Intermediate",
-    "durationSec": 288,
-    "sizeMb": 15.8,
-    "videoId": "gWqM3IQjv6A",
-    "url": "https://www.youtube.com/watch?v=gWqM3IQjv6A",
-    "publishAt": "2026-08-30T16:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 249,
-    "dir": "output/2026-08-30-b1-vocabulary-learning-languages-faster"
   }
 ]
