@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026-12-23",
+    "level": "b1",
+    "skill": "speaking",
+    "topic": "Making Small Talk at Work",
+    "title": "Making Small Talk at Work — English Speaking Practice & Shadowing (B1)",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 300,
+    "sizeMb": 38.8,
+    "videoId": "3icwsCDCRso",
+    "url": "https://www.youtube.com/watch?v=3icwsCDCRso",
+    "publishAt": "2026-12-23T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 311,
+    "dir": "output/2026-12-23-b1-speaking-making-small-talk-at-work"
+  },
+  {
+    "date": "2026-12-23",
+    "level": "a2",
+    "skill": "listening",
+    "topic": "Making Appointments",
+    "title": "English Conversation Making Appointments for Beginners (A2) — Slow, with Subtitles",
+    "pairedShortId": "dSgKAw3KBy8",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 204,
+    "sizeMb": 29.2,
+    "videoId": "JydjUeCPfO0",
+    "url": "https://www.youtube.com/watch?v=JydjUeCPfO0",
+    "publishAt": "2026-12-23T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 710,
+    "dir": "output/2026-12-23-a2-listening-making-appointments"
+  },
+  {
+    "date": "2026-12-23",
+    "level": "a1",
+    "skill": "reading",
+    "topic": "Shopping for Clothes",
+    "title": "Shopping for Clothes — Learn English Through Story Level 1 (A1)",
+    "pairedShortId": "mwODukj2uv8",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 182,
+    "sizeMb": 10,
+    "videoId": "rDz2aUFm_Eo",
+    "url": "https://www.youtube.com/watch?v=rDz2aUFm_Eo",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 495,
+    "dir": "output/2026-12-23-a1-reading-shopping-for-clothes"
+  },
+  {
+    "date": "2026-12-23",
+    "level": "b2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "Talking About Your Hometown",
+    "title": "Talking About Your Hometown: 3 Words Every Learner Needs (B2) #shorts",
+    "pairedVideoId": "3hHtW-XocT8",
+    "openingVariant": "new",
+    "titlePatternIndex": 1,
+    "durationSec": 33,
+    "sizeMb": 2.3,
+    "videoId": "AxqiKS-AMXI",
+    "url": "https://www.youtube.com/watch?v=AxqiKS-AMXI",
+    "publishAt": "2026-12-23T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 66,
+    "dir": "output/2026-12-23-b2-short-talking-about-your-hometown"
+  },
+  {
+    "date": "2026-12-23",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "Money, Saving and Spending",
+    "title": "Saving Money in English — Spelling & Pronunciation (A2) #shorts",
+    "searchTopic": "Saving Money",
+    "openingVariant": "new",
+    "titlePatternIndex": 0,
+    "durationSec": 24,
+    "sizeMb": 1.5,
+    "videoId": "TRrWIN0zTqY",
+    "url": "https://www.youtube.com/watch?v=TRrWIN0zTqY",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 49,
+    "dir": "output/2026-12-23-a2-short-money-saving-and-spending"
+  },
+  {
     "date": "2026-12-22",
     "level": "b2",
     "skill": "speaking",
@@ -11414,125 +11534,5 @@
     ],
     "buildSeconds": 368,
     "dir": "output/2026-09-01-b1-listening-living-in-a-big-city"
-  },
-  {
-    "date": "2026-09-01",
-    "level": "a2",
-    "skill": "reading",
-    "topic": "A Day at the Beach",
-    "title": "English Reading Practice — A Day at the Beach | A2 · Elementary",
-    "durationSec": 211,
-    "sizeMb": 11.2,
-    "videoId": "dAU5mjmiZtE",
-    "url": "https://www.youtube.com/watch?v=dAU5mjmiZtE",
-    "publishAt": "2026-09-01T14:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 146,
-    "dir": "output/2026-09-01-a2-reading-a-day-at-the-beach"
-  },
-  {
-    "date": "2026-09-01",
-    "level": "a1",
-    "skill": "vocabulary",
-    "topic": "Healthy Habits",
-    "title": "10 English Words About Healthy Habits | A1 · Beginner",
-    "durationSec": 205,
-    "sizeMb": 11.3,
-    "videoId": "Jz_0YrpZmZk",
-    "url": "https://www.youtube.com/watch?v=Jz_0YrpZmZk",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 252,
-    "dir": "output/2026-09-01-a1-vocabulary-healthy-habits"
-  },
-  {
-    "date": "2026-08-31",
-    "level": "c1",
-    "skill": "speaking",
-    "topic": "Legal Reasoning and Precedent",
-    "title": "Speak English Like a Native — Legal Reasoning and Precedent | C1 · Advanced",
-    "durationSec": 342,
-    "sizeMb": 69.7,
-    "videoId": "8W8F1TJB43A",
-    "url": "https://www.youtube.com/watch?v=8W8F1TJB43A",
-    "publishAt": "2026-08-31T19:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 313,
-    "dir": "output/2026-08-31-c1-speaking-legal-reasoning-and-precedent"
-  },
-  {
-    "date": "2026-08-31",
-    "level": "b2",
-    "skill": "listening",
-    "topic": "Privacy in the Age of Surveillance",
-    "title": "English Listening Practice — Privacy in the Age of Surveillance | B2 · Upper-Intermediate",
-    "durationSec": 350,
-    "sizeMb": 57.5,
-    "videoId": "SYXkklJZ5wI",
-    "url": "https://www.youtube.com/watch?v=SYXkklJZ5wI",
-    "publishAt": "2026-08-31T17:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 306,
-    "dir": "output/2026-08-31-b2-listening-privacy-in-the-age-of-surveillance"
-  },
-  {
-    "date": "2026-08-31",
-    "level": "b1",
-    "skill": "reading",
-    "topic": "Choosing a Career Path",
-    "title": "English Reading Practice — Choosing a Career Path | B1 · Intermediate",
-    "durationSec": 278,
-    "sizeMb": 15.2,
-    "videoId": "7S8rvCEzcCo",
-    "url": "https://www.youtube.com/watch?v=7S8rvCEzcCo",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 158,
-    "dir": "output/2026-08-31-b1-reading-choosing-a-career-path"
   }
 ]

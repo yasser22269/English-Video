@@ -48,7 +48,8 @@
       "Telling the Time",
       "The Weather",
       "Healthy Habits",
-      "Money and Prices"
+      "Money and Prices",
+      "Shopping for Clothes"
     ],
     "a2:listening": [
       "Future Plans and Intentions",
@@ -73,7 +74,8 @@
       "Ordering Food and Complaining Politely",
       "Describing Your Room and Home",
       "Giving Simple Instructions",
-      "Talking About the Weather"
+      "Talking About the Weather",
+      "Making Appointments"
     ],
     "b1:speaking": [
       "Job Interviews and Strengths",
@@ -91,7 +93,8 @@
       "Starting a Small Business",
       "Renting vs Buying a Home",
       "Online Learning vs Classroom",
-      "Sleep and Daily Performance"
+      "Sleep and Daily Performance",
+      "Making Small Talk at Work"
     ],
     "b2:vocabulary": [
       "The Attention Economy",
@@ -464,7 +467,8 @@
       "Talking on the Phone at Work",
       "Talking About Your Job",
       "Travelling by Plane",
-      "Technology and Gadgets"
+      "Technology and Gadgets",
+      "Money, Saving and Spending"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -518,5 +522,5 @@
       "Talking About Money and Budgeting"
     ]
   },
-  "updatedAt": "2026-12-22T17:13:02.537Z"
+  "updatedAt": "2026-12-23T16:18:23.219Z"
 }
