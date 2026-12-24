@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026-12-24",
+    "level": "b2",
+    "skill": "reading",
+    "topic": "Making a Complaint Politely",
+    "title": "Making a Complaint Politely — Learn English Through Story Level 4 (B2)",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 368,
+    "sizeMb": 22.6,
+    "videoId": "1A7yuqCPgGA",
+    "url": "https://www.youtube.com/watch?v=1A7yuqCPgGA",
+    "publishAt": "2026-12-24T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 231,
+    "dir": "output/2026-12-24-b2-reading-making-a-complaint-politely"
+  },
+  {
+    "date": "2026-12-24",
+    "level": "a2",
+    "skill": "speaking",
+    "topic": "Describing Your Room and Home",
+    "title": "Describe Your Home — English Speaking Practice & Shadowing (A2)",
+    "searchTopic": "Describe Your Home",
+    "pairedShortId": "XXjYpVI0Fds",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 252,
+    "sizeMb": 26.7,
+    "videoId": "cwq5xRMELK0",
+    "url": "https://www.youtube.com/watch?v=cwq5xRMELK0",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 525,
+    "dir": "output/2026-12-24-a2-speaking-describing-your-room-and-home"
+  },
+  {
+    "date": "2026-12-24",
+    "level": "a1",
+    "skill": "listening",
+    "topic": "Shopping for Clothes",
+    "title": "English Conversation Shopping for Clothes for Beginners (A1) — Slow, with Subtitles",
+    "pairedShortId": "mwODukj2uv8",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 214,
+    "sizeMb": 36.9,
+    "videoId": "m0J2iNphadk",
+    "url": "https://www.youtube.com/watch?v=m0J2iNphadk",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 1358,
+    "dir": "output/2026-12-24-a1-listening-shopping-for-clothes"
+  },
+  {
+    "date": "2026-12-24",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Comparing Cities",
+    "title": "English Words You Must Know: Comparing Cities (A2) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 2,
+    "durationSec": 29,
+    "sizeMb": 2.2,
+    "videoId": "zhB8sxeH7p4",
+    "url": "https://www.youtube.com/watch?v=zhB8sxeH7p4",
+    "publishAt": "2026-12-24T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 343,
+    "dir": "output/2026-12-24-a2-short-comparing-cities"
+  },
+  {
+    "date": "2026-12-24",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "Breakfast, Lunch and Dinner",
+    "title": "Breakfast, Lunch, Dinner: 3 Words Every Learner Needs (A1) #shorts",
+    "searchTopic": "Breakfast, Lunch, Dinner",
+    "openingVariant": "old",
+    "titlePatternIndex": 1,
+    "durationSec": 27,
+    "sizeMb": 2,
+    "videoId": "oX7RDPz09-0",
+    "url": "https://www.youtube.com/watch?v=oX7RDPz09-0",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 295,
+    "dir": "output/2026-12-24-a1-short-breakfast-lunch-and-dinner"
+  },
+  {
     "date": "2026-12-23",
     "level": "b1",
     "skill": "speaking",
@@ -11414,125 +11534,5 @@
     ],
     "buildSeconds": 940,
     "dir": "output/2026-09-02-b1-speaking-technology-that-changed-life"
-  },
-  {
-    "date": "2026-09-02",
-    "level": "a2",
-    "skill": "listening",
-    "topic": "Emergencies and Calling for Help",
-    "title": "Emergencies and Calling for Help — English Listening Practice (A2)",
-    "durationSec": 243,
-    "sizeMb": 77,
-    "videoId": "1soGV5puBMw",
-    "url": "https://www.youtube.com/watch?v=1soGV5puBMw",
-    "publishAt": "2026-09-02T14:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 1189,
-    "dir": "output/2026-09-02-a2-listening-emergencies-and-calling-for-help"
-  },
-  {
-    "date": "2026-09-02",
-    "level": "a1",
-    "skill": "reading",
-    "topic": "My Favourite Music",
-    "title": "My Favourite Music — English Reading Practice (A1)",
-    "durationSec": 162,
-    "sizeMb": 9.4,
-    "videoId": "zWjMIREjYJI",
-    "url": "https://www.youtube.com/watch?v=zWjMIREjYJI",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 802,
-    "dir": "output/2026-09-02-a1-reading-my-favourite-music"
-  },
-  {
-    "date": "2026-09-01",
-    "level": "c1",
-    "skill": "vocabulary",
-    "topic": "Global Health Governance",
-    "title": "8 English Words About Global Health Governance | C1 · Advanced",
-    "durationSec": 318,
-    "sizeMb": 19.7,
-    "videoId": "5aC5ttjYwS0",
-    "url": "https://www.youtube.com/watch?v=5aC5ttjYwS0",
-    "publishAt": "2026-09-01T19:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 195,
-    "dir": "output/2026-09-01-c1-vocabulary-global-health-governance"
-  },
-  {
-    "date": "2026-09-01",
-    "level": "b2",
-    "skill": "speaking",
-    "topic": "Fast Fashion and Global Supply Chains",
-    "title": "Speak English Like a Native — Fast Fashion and Global Supply Chains | B2 · Upper-Intermediate",
-    "durationSec": 305,
-    "sizeMb": 16.5,
-    "videoId": "itrq7tSnSgo",
-    "url": "https://www.youtube.com/watch?v=itrq7tSnSgo",
-    "publishAt": "2026-09-01T17:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 254,
-    "dir": "output/2026-09-01-b2-speaking-fast-fashion-and-global-supply-chains"
-  },
-  {
-    "date": "2026-09-01",
-    "level": "b1",
-    "skill": "listening",
-    "topic": "Living in a Big City",
-    "title": "English Listening Practice — Living in a Big City | B1 · Intermediate",
-    "durationSec": 397,
-    "sizeMb": 79.5,
-    "videoId": "8orkFx3ci-E",
-    "url": "https://www.youtube.com/watch?v=8orkFx3ci-E",
-    "publishAt": "2026-09-01T16:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 368,
-    "dir": "output/2026-09-01-b1-listening-living-in-a-big-city"
   }
 ]
