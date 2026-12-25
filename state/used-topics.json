@@ -237,7 +237,8 @@
       "My House and Rooms",
       "Numbers, Age and Phone Numbers",
       "My Daily Routine",
-      "My Family"
+      "My Family",
+      "Simple Online Shopping"
     ],
     "a2:vocabulary": [
       "The Best and the Worst",
@@ -268,7 +269,8 @@
       "Public Transport Problems",
       "Travelling by Plane",
       "Describing Your Room and Home",
-      "Describing a Photograph"
+      "Describing a Photograph",
+      "Talking on the Phone at Work"
     ],
     "b1:reading": [
       "Travelling on a Budget",
@@ -290,7 +292,8 @@
       "Traditional Food and Identity",
       "Kindness and Small Acts",
       "Handling Stress and Burnout",
-      "Sustainable Fashion"
+      "Sustainable Fashion",
+      "Living in a Big City"
     ],
     "b2:listening": [
       "Gentrification and Neighbourhoods",
@@ -410,7 +413,8 @@
       "Describing a Turning Point"
     ],
     "a1:short": [
-      "Breakfast, Lunch and Dinner"
+      "Breakfast, Lunch and Dinner",
+      "Common Verbs of Movement"
     ],
     "a2:short": [
       "Describing Your Hometown",
@@ -479,5 +483,5 @@
       "Talking About Money and Budgeting"
     ]
   },
-  "updatedAt": "2026-12-24T16:31:14.825Z"
+  "updatedAt": "2026-12-25T16:30:03.097Z"
 }

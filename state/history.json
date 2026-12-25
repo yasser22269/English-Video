@@ -1,5 +1,128 @@
 [
   {
+    "date": "2026-12-25",
+    "level": "b1",
+    "skill": "reading",
+    "topic": "Living in a Big City",
+    "title": "Living in a Big City — Learn English Through Story Level 3 (B1)",
+    "pairedShortId": "CmYK2OZTilU",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 315,
+    "sizeMb": 19,
+    "videoId": "vPP2ceGKz-w",
+    "url": "https://www.youtube.com/watch?v=vPP2ceGKz-w",
+    "publishAt": "2026-12-25T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 236,
+    "dir": "output/2026-12-25-b1-reading-living-in-a-big-city"
+  },
+  {
+    "date": "2026-12-25",
+    "level": "a2",
+    "skill": "vocabulary",
+    "topic": "Talking on the Phone at Work",
+    "title": "Phone Calls at Work: 10 English Words with Pictures (A2 Elementary)",
+    "searchTopic": "Phone Calls at Work",
+    "pairedShortId": "ENWeKgSmH0M",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 270,
+    "sizeMb": 15.1,
+    "videoId": "qMN2IoUg1sY",
+    "url": "https://www.youtube.com/watch?v=qMN2IoUg1sY",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 349,
+    "dir": "output/2026-12-25-a2-vocabulary-talking-on-the-phone-at-work"
+  },
+  {
+    "date": "2026-12-25",
+    "level": "a1",
+    "skill": "speaking",
+    "topic": "Simple Online Shopping",
+    "title": "Online Shopping — English Speaking Practice & Shadowing (A1)",
+    "searchTopic": "Online Shopping",
+    "pairedShortId": "jr-Ix3ZOmQM",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 184,
+    "sizeMb": 26.5,
+    "videoId": "jpXTl_Cr3tI",
+    "url": "https://www.youtube.com/watch?v=jpXTl_Cr3tI",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 933,
+    "dir": "output/2026-12-25-a1-speaking-simple-online-shopping"
+  },
+  {
+    "date": "2026-12-25",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "Common Verbs of Movement",
+    "title": "Three Movement Words in English | Movement Verbs in English (A1) #shorts",
+    "searchTopic": "Movement Verbs in English",
+    "openingVariant": "new",
+    "titlePatternIndex": 3,
+    "durationSec": 28,
+    "sizeMb": 2,
+    "videoId": "h6ZqdwypTEc",
+    "url": "https://www.youtube.com/watch?v=h6ZqdwypTEc",
+    "publishAt": "2026-12-25T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 373,
+    "dir": "output/2026-12-25-a1-short-common-verbs-of-movement"
+  },
+  {
+    "date": "2026-12-25",
+    "level": "b1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "Sustainable Fashion",
+    "title": "English Words You Must Know: Sustainable Fashion (B1) #shorts",
+    "pairedVideoId": "4kosI_6FfUg",
+    "openingVariant": "new",
+    "titlePatternIndex": 2,
+    "durationSec": 31,
+    "sizeMb": 2.4,
+    "videoId": "BTrGq0rC4ug",
+    "url": "https://www.youtube.com/watch?v=BTrGq0rC4ug",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 581,
+    "dir": "output/2026-12-25-b1-short-sustainable-fashion"
+  },
+  {
     "date": "2026-12-24",
     "level": "b2",
     "skill": "reading",
@@ -11414,125 +11537,5 @@
     ],
     "buildSeconds": 289,
     "dir": "output/2026-09-03-b1-vocabulary-artificial-intelligence-at-work"
-  },
-  {
-    "date": "2026-09-03",
-    "level": "a2",
-    "skill": "speaking",
-    "topic": "Ending a Conversation Politely",
-    "title": "Ending a Conversation Politely — English Speaking Practice (A2)",
-    "durationSec": 214,
-    "sizeMb": 20,
-    "videoId": "PXnn-6OYvqQ",
-    "url": "https://www.youtube.com/watch?v=PXnn-6OYvqQ",
-    "publishAt": "2026-09-03T14:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 266,
-    "dir": "output/2026-09-03-a2-speaking-ending-a-conversation-politely"
-  },
-  {
-    "date": "2026-09-03",
-    "level": "a1",
-    "skill": "listening",
-    "topic": "Saying Goodbye Politely",
-    "title": "Saying Goodbye Politely — English Listening Practice (A1)",
-    "durationSec": 190,
-    "sizeMb": 17.1,
-    "videoId": "yXBu5-IPjY8",
-    "url": "https://www.youtube.com/watch?v=yXBu5-IPjY8",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 236,
-    "dir": "output/2026-09-03-a1-listening-saying-goodbye-politely"
-  },
-  {
-    "date": "2026-09-02",
-    "level": "c1",
-    "skill": "reading",
-    "topic": "Handling a Difficult Conversation at Work",
-    "title": "Handling a Difficult Conversation at Work — English Reading Practice (C1)",
-    "durationSec": 365,
-    "sizeMb": 24.4,
-    "videoId": "s7wcQA-1M7I",
-    "url": "https://www.youtube.com/watch?v=s7wcQA-1M7I",
-    "publishAt": "2026-09-02T19:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 551,
-    "dir": "output/2026-09-02-c1-reading-handling-a-difficult-conversation-at-work"
-  },
-  {
-    "date": "2026-09-02",
-    "level": "b2",
-    "skill": "vocabulary",
-    "topic": "Ordering in a Restaurant Like a Local",
-    "title": "Ordering in a Restaurant Like a Local: 9 English Words (B2)",
-    "durationSec": 240,
-    "sizeMb": 13.3,
-    "videoId": "wQdlK_VHheU",
-    "url": "https://www.youtube.com/watch?v=wQdlK_VHheU",
-    "publishAt": "2026-09-02T17:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 904,
-    "dir": "output/2026-09-02-b2-vocabulary-ordering-in-a-restaurant-like-a-local"
-  },
-  {
-    "date": "2026-09-02",
-    "level": "b1",
-    "skill": "speaking",
-    "topic": "Technology That Changed Life",
-    "title": "Technology That Changed Life — English Speaking Practice (B1)",
-    "durationSec": 301,
-    "sizeMb": 33.8,
-    "videoId": "ZFme5dHPq1Y",
-    "url": "https://www.youtube.com/watch?v=ZFme5dHPq1Y",
-    "publishAt": "2026-09-02T16:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 940,
-    "dir": "output/2026-09-02-b1-speaking-technology-that-changed-life"
   }
 ]
