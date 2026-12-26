@@ -24,7 +24,8 @@
       "Common Verbs of Movement",
       "My Friends",
       "Animals and Pets",
-      "At a Restaurant"
+      "At a Restaurant",
+      "At the Doctor"
     ],
     "a1:reading": [
       "My Family",
@@ -349,7 +350,8 @@
       "Sports and Fitness Routines",
       "Technology and Gadgets",
       "Describing Your Best Friend",
-      "Talking About the Weather"
+      "Talking About the Weather",
+      "Money, Saving and Spending"
     ],
     "b1:listening": [
       "Culture Shock Abroad",
@@ -382,7 +384,8 @@
       "English Idioms About Time",
       "Describing Someone's Personality",
       "Talking About Your Hometown",
-      "Job Applications and Your CV"
+      "Job Applications and Your CV",
+      "Travel Problems and How to Fix Them"
     ],
     "c1:vocabulary": [
       "Algorithmic Bias and Accountability",
@@ -429,7 +432,8 @@
       "Travelling by Plane",
       "Technology and Gadgets",
       "Money, Saving and Spending",
-      "Comparing Cities"
+      "Comparing Cities",
+      "Describing Personality"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -480,8 +484,9 @@
       "Prepositions People Get Wrong",
       "Phone Calls in English",
       "Booking and Changing Appointments",
-      "Talking About Money and Budgeting"
+      "Talking About Money and Budgeting",
+      "Talking About Your Studies"
     ]
   },
-  "updatedAt": "2026-12-25T16:30:03.097Z"
+  "updatedAt": "2026-12-26T16:06:46.067Z"
 }

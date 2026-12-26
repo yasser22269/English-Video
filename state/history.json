@@ -1,5 +1,126 @@
 [
   {
+    "date": "2026-12-26",
+    "level": "b2",
+    "skill": "speaking",
+    "topic": "Travel Problems and How to Fix Them",
+    "title": "Travel Problems and How to Fix Them — English Speaking Practice & Shadowing (B2)",
+    "pairedShortId": "31ePnPQG5ZM",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 301,
+    "sizeMb": 71.7,
+    "videoId": "T1h6uQ1sxL8",
+    "url": "https://www.youtube.com/watch?v=T1h6uQ1sxL8",
+    "publishAt": "2026-12-26T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 429,
+    "dir": "output/2026-12-26-b2-speaking-travel-problems-and-how-to-fix-them"
+  },
+  {
+    "date": "2026-12-26",
+    "level": "a2",
+    "skill": "reading",
+    "topic": "Money, Saving and Spending",
+    "title": "Saving Money — Learn English Through Story Level 2 (A2)",
+    "searchTopic": "Saving Money",
+    "pairedShortId": "TRrWIN0zTqY",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 225,
+    "sizeMb": 12.8,
+    "videoId": "ogdXXa70hmQ",
+    "url": "https://www.youtube.com/watch?v=ogdXXa70hmQ",
+    "publishAt": "2026-12-26T16:30:00.000Z",
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 670,
+    "dir": "output/2026-12-26-a2-reading-money-saving-and-spending"
+  },
+  {
+    "date": "2026-12-26",
+    "level": "a1",
+    "skill": "vocabulary",
+    "topic": "At the Doctor",
+    "title": "at the Doctor: 10 English Words with Pictures (A1 Beginner)",
+    "searchTopic": "at the Doctor",
+    "pairedShortId": "6rjW5XFZ_Ww",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 263,
+    "sizeMb": 14.7,
+    "videoId": "kx88zJSDWBI",
+    "url": "https://www.youtube.com/watch?v=kx88zJSDWBI",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 2201,
+    "dir": "output/2026-12-26-a1-vocabulary-at-the-doctor"
+  },
+  {
+    "date": "2026-12-26",
+    "level": "b2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Talking About Your Studies",
+    "title": "Do You Know These 3 English Words? Talking About Your Studies (B2) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 4,
+    "durationSec": 29,
+    "sizeMb": 1.9,
+    "videoId": "5-IgVuVf9UA",
+    "url": "https://www.youtube.com/watch?v=5-IgVuVf9UA",
+    "publishAt": "2026-12-26T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 524,
+    "dir": "output/2026-12-26-b2-short-talking-about-your-studies"
+  },
+  {
+    "date": "2026-12-26",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "Describing Personality",
+    "title": "Smart words for personality | Describing Personality in English (A2) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 3,
+    "durationSec": 29,
+    "sizeMb": 1.8,
+    "videoId": "JHzfNCpDcLE",
+    "url": "https://www.youtube.com/watch?v=JHzfNCpDcLE",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 303,
+    "dir": "output/2026-12-26-a2-short-describing-personality"
+  },
+  {
     "date": "2026-12-25",
     "level": "b1",
     "skill": "reading",
@@ -11417,125 +11538,5 @@
     ],
     "buildSeconds": 260,
     "dir": "output/2026-09-04-b1-reading-work-life-balance"
-  },
-  {
-    "date": "2026-09-04",
-    "level": "a2",
-    "skill": "vocabulary",
-    "topic": "Talking About Last Weekend",
-    "title": "Talking About Last Weekend: 10 English Words (A2)",
-    "durationSec": 247,
-    "sizeMb": 14.5,
-    "videoId": "JX5VFnKLtdM",
-    "url": "https://www.youtube.com/watch?v=JX5VFnKLtdM",
-    "publishAt": "2026-09-04T14:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 251,
-    "dir": "output/2026-09-04-a2-vocabulary-talking-about-last-weekend"
-  },
-  {
-    "date": "2026-09-04",
-    "level": "a1",
-    "skill": "speaking",
-    "topic": "Greetings and Introductions",
-    "title": "Greetings and Introductions — English Speaking Practice (A1)",
-    "durationSec": 165,
-    "sizeMb": 23.6,
-    "videoId": "zmdj19i-fLQ",
-    "url": "https://www.youtube.com/watch?v=zmdj19i-fLQ",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 308,
-    "dir": "output/2026-09-04-a1-speaking-greetings-and-introductions"
-  },
-  {
-    "date": "2026-09-03",
-    "level": "c1",
-    "skill": "listening",
-    "topic": "Describing Charts, Trends and Numbers",
-    "title": "Describing Charts, Trends and Numbers — English Listening Practice (C1)",
-    "durationSec": 393,
-    "sizeMb": 86.6,
-    "videoId": "pnW_ChU-CaY",
-    "url": "https://www.youtube.com/watch?v=pnW_ChU-CaY",
-    "publishAt": "2026-09-03T19:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 500,
-    "dir": "output/2026-09-03-c1-listening-describing-charts-trends-and-numbers"
-  },
-  {
-    "date": "2026-09-03",
-    "level": "b2",
-    "skill": "reading",
-    "topic": "Talking About Films and TV Shows",
-    "title": "Talking About Films and TV Shows — English Reading Practice (B2)",
-    "durationSec": 319,
-    "sizeMb": 19.4,
-    "videoId": "-foe7Oh3IZw",
-    "url": "https://www.youtube.com/watch?v=-foe7Oh3IZw",
-    "publishAt": "2026-09-03T17:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 308,
-    "dir": "output/2026-09-03-b2-reading-talking-about-films-and-tv-shows"
-  },
-  {
-    "date": "2026-09-03",
-    "level": "b1",
-    "skill": "vocabulary",
-    "topic": "Artificial Intelligence at Work",
-    "title": "Artificial Intelligence at Work: 9 English Words (B1)",
-    "durationSec": 306,
-    "sizeMb": 17.3,
-    "videoId": "tOIdJpEqCOc",
-    "url": "https://www.youtube.com/watch?v=tOIdJpEqCOc",
-    "publishAt": "2026-09-03T16:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 289,
-    "dir": "output/2026-09-03-b1-vocabulary-artificial-intelligence-at-work"
   }
 ]
