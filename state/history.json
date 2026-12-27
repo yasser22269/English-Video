@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026-12-27",
+    "level": "b1",
+    "skill": "speaking",
+    "topic": "Artificial Intelligence at Work",
+    "title": "Artificial Intelligence at Work — English Speaking Practice & Shadowing (B1)",
+    "pairedShortId": "6IeHgXMNGq8",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 335,
+    "sizeMb": 33.4,
+    "videoId": "OVZjBu5mc-Y",
+    "url": "https://www.youtube.com/watch?v=OVZjBu5mc-Y",
+    "publishAt": "2026-12-27T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 397,
+    "dir": "output/2026-12-27-b1-speaking-artificial-intelligence-at-work"
+  },
+  {
+    "date": "2026-12-27",
+    "level": "a2",
+    "skill": "listening",
+    "topic": "Social Media in Daily Life",
+    "title": "English Conversation Social Media in Daily Life for Beginners (A2) — Slow, with Subtitles",
+    "pairedShortId": "h4OecmnM1v0",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 239,
+    "sizeMb": 41.7,
+    "videoId": "7rzo4BIITDE",
+    "url": "https://www.youtube.com/watch?v=7rzo4BIITDE",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 668,
+    "dir": "output/2026-12-27-a2-listening-social-media-in-daily-life"
+  },
+  {
+    "date": "2026-12-27",
+    "level": "a1",
+    "skill": "reading",
+    "topic": "On the Phone",
+    "title": "on the Phone — Learn English Through Story Level 1 (A1)",
+    "searchTopic": "on the Phone",
+    "pairedShortId": "ltabtpDcPe0",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 176,
+    "sizeMb": 9.7,
+    "videoId": "7LnB8HI54a4",
+    "url": "https://www.youtube.com/watch?v=7LnB8HI54a4",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 1470,
+    "dir": "output/2026-12-27-a1-reading-on-the-phone"
+  },
+  {
+    "date": "2026-12-27",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "Public Transport Problems",
+    "title": "Public Transport Problems in English — Spelling & Pronunciation (A2) #shorts",
+    "openingVariant": "new",
+    "titlePatternIndex": 0,
+    "durationSec": 32,
+    "sizeMb": 2.1,
+    "videoId": "Jyl6NGfTSnc",
+    "url": "https://www.youtube.com/watch?v=Jyl6NGfTSnc",
+    "publishAt": "2026-12-27T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 850,
+    "dir": "output/2026-12-27-a2-short-public-transport-problems"
+  },
+  {
+    "date": "2026-12-27",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "Shopping for Clothes",
+    "title": "Do You Know These 3 English Words? Shopping for Clothes (A1) #shorts",
+    "openingVariant": "new",
+    "titlePatternIndex": 4,
+    "durationSec": 27,
+    "sizeMb": 2.1,
+    "videoId": "i2pmCHTmfuE",
+    "url": "https://www.youtube.com/watch?v=i2pmCHTmfuE",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 459,
+    "dir": "output/2026-12-27-a1-short-shopping-for-clothes"
+  },
+  {
     "date": "2026-12-26",
     "level": "b2",
     "skill": "speaking",
@@ -11418,125 +11538,5 @@
     ],
     "buildSeconds": 350,
     "dir": "output/2026-09-05-b1-listening-remote-work-and-productivity"
-  },
-  {
-    "date": "2026-09-05",
-    "level": "a2",
-    "skill": "reading",
-    "topic": "Holiday Memories",
-    "title": "Holiday Memories — English Reading Practice (A2)",
-    "durationSec": 203,
-    "sizeMb": 11.6,
-    "videoId": "8QjRBsGRMVI",
-    "url": "https://www.youtube.com/watch?v=8QjRBsGRMVI",
-    "publishAt": "2026-09-05T14:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 147,
-    "dir": "output/2026-09-05-a2-reading-holiday-memories"
-  },
-  {
-    "date": "2026-09-05",
-    "level": "a1",
-    "skill": "vocabulary",
-    "topic": "My Family",
-    "title": "My Family: 10 English Words (A1)",
-    "durationSec": 224,
-    "sizeMb": 12.9,
-    "videoId": "nQ6dts6EzV4",
-    "url": "https://www.youtube.com/watch?v=nQ6dts6EzV4",
-    "publishAt": "2026-09-05T13:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 186,
-    "dir": "output/2026-09-05-a1-vocabulary-my-family"
-  },
-  {
-    "date": "2026-09-04",
-    "level": "c1",
-    "skill": "speaking",
-    "topic": "Giving Feedback Without Causing Offence",
-    "title": "Giving Feedback Without Causing Offence — English Speaking Practice (C1)",
-    "durationSec": 314,
-    "sizeMb": 30.8,
-    "videoId": "HTw4x6cnsU0",
-    "url": "https://www.youtube.com/watch?v=HTw4x6cnsU0",
-    "publishAt": "2026-09-04T19:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 295,
-    "dir": "output/2026-09-04-c1-speaking-giving-feedback-without-causing-offence"
-  },
-  {
-    "date": "2026-09-04",
-    "level": "b2",
-    "skill": "listening",
-    "topic": "Making Plans With Friends",
-    "title": "Making Plans With Friends — English Listening Practice (B2)",
-    "durationSec": 372,
-    "sizeMb": 53.9,
-    "videoId": "hi-GhUHl4FA",
-    "url": "https://www.youtube.com/watch?v=hi-GhUHl4FA",
-    "publishAt": "2026-09-04T17:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 543,
-    "dir": "output/2026-09-04-b2-listening-making-plans-with-friends"
-  },
-  {
-    "date": "2026-09-04",
-    "level": "b1",
-    "skill": "reading",
-    "topic": "Work-Life Balance",
-    "title": "Work-Life Balance — English Reading Practice (B1)",
-    "durationSec": 295,
-    "sizeMb": 17.9,
-    "videoId": "7d7FsAyx7Hs",
-    "url": "https://www.youtube.com/watch?v=7d7FsAyx7Hs",
-    "publishAt": "2026-09-04T16:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 260,
-    "dir": "output/2026-09-04-b1-reading-work-life-balance"
   }
 ]
