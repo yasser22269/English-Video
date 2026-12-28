@@ -151,7 +151,8 @@
       "Animals and Pets",
       "My Favourite Music",
       "Money and Prices",
-      "Shopping for Clothes"
+      "Shopping for Clothes",
+      "Seasons of the Year"
     ],
     "a2:speaking": [
       "Comparing Cities",
@@ -179,7 +180,8 @@
       "Emergencies and Calling for Help",
       "Health Problems and Advice",
       "Talking About Dreams and Wishes",
-      "Describing Your Room and Home"
+      "Describing Your Room and Home",
+      "Describing Your Hometown"
     ],
     "b2:reading": [
       "Universal Basic Income",
@@ -198,7 +200,8 @@
       "Renting a Flat or an Apartment",
       "Booking and Changing Appointments",
       "Job Applications and Your CV",
-      "Making a Complaint Politely"
+      "Making a Complaint Politely",
+      "Small Talk With Colleagues"
     ],
     "c1:listening": [
       "The Economics of Scarcity and Choice",
@@ -421,7 +424,8 @@
     "a1:short": [
       "Breakfast, Lunch and Dinner",
       "Common Verbs of Movement",
-      "Shopping for Clothes"
+      "Shopping for Clothes",
+      "Fruits and Vegetables"
     ],
     "a2:short": [
       "Describing Your Hometown",
@@ -493,5 +497,5 @@
       "Talking About Your Studies"
     ]
   },
-  "updatedAt": "2026-12-27T16:29:41.238Z"
+  "updatedAt": "2026-12-28T19:52:45.486Z"
 }

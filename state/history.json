@@ -1,5 +1,125 @@
 [
   {
+    "date": "2026-12-28",
+    "level": "b2",
+    "skill": "reading",
+    "topic": "Small Talk With Colleagues",
+    "title": "Small Talk With Colleagues — Learn English Through Story Level 4 (B2)",
+    "pairedShortId": "uREdaoGsG_k",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 365,
+    "sizeMb": 22.4,
+    "videoId": "0uf-WFwMjHU",
+    "url": "https://www.youtube.com/watch?v=0uf-WFwMjHU",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 406,
+    "dir": "output/2026-12-28-b2-reading-small-talk-with-colleagues"
+  },
+  {
+    "date": "2026-12-28",
+    "level": "a2",
+    "skill": "speaking",
+    "topic": "Describing Your Hometown",
+    "title": "Describing Your Hometown — English Speaking Practice & Shadowing (A2)",
+    "pairedShortId": "5crM6ln1pZw",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 234,
+    "sizeMb": 89.2,
+    "videoId": "EMSkQw-d6nU",
+    "url": "https://www.youtube.com/watch?v=EMSkQw-d6nU",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 474,
+    "dir": "output/2026-12-28-a2-speaking-describing-your-hometown"
+  },
+  {
+    "date": "2026-12-28",
+    "level": "a1",
+    "skill": "listening",
+    "topic": "Seasons of the Year",
+    "title": "English Conversation Seasons of the Year for Beginners (A1) — Slow, with Subtitles",
+    "pairedShortId": "LuBOB-L2VRw",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 188,
+    "sizeMb": 68.1,
+    "videoId": "sCu8ZqxPmWI",
+    "url": "https://www.youtube.com/watch?v=sCu8ZqxPmWI",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 922,
+    "dir": "output/2026-12-28-a1-listening-seasons-of-the-year"
+  },
+  {
+    "date": "2026-12-28",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Fruits and Vegetables",
+    "title": "Fruits and Vegetables: 3 Words Every Learner Needs (A1) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 1,
+    "durationSec": 27,
+    "sizeMb": 2.1,
+    "videoId": "mOMzEBM8Gzo",
+    "url": "https://www.youtube.com/watch?v=mOMzEBM8Gzo",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 572,
+    "dir": "output/2026-12-28-a1-short-fruits-and-vegetables"
+  },
+  {
+    "date": "2026-12-28",
+    "level": "b1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "Making Small Talk at Work",
+    "title": "Making Small Talk at Work in English — Spelling & Pronunciation (B1) #shorts",
+    "pairedVideoId": "3icwsCDCRso",
+    "openingVariant": "old",
+    "titlePatternIndex": 0,
+    "durationSec": 30,
+    "sizeMb": 2,
+    "videoId": "Q5Hv6pDOxbQ",
+    "url": "https://www.youtube.com/watch?v=Q5Hv6pDOxbQ",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 51,
+    "dir": "output/2026-12-28-b1-short-making-small-talk-at-work"
+  },
+  {
     "date": "2026-12-27",
     "level": "b1",
     "skill": "speaking",
@@ -11418,125 +11538,5 @@
     ],
     "buildSeconds": 313,
     "dir": "output/2026-09-06-b1-speaking-solving-a-customer-problem"
-  },
-  {
-    "date": "2026-09-06",
-    "level": "a2",
-    "skill": "listening",
-    "topic": "Comparing Cities",
-    "title": "Comparing Cities — English Listening Practice (A2)",
-    "durationSec": 259,
-    "sizeMb": 33.4,
-    "videoId": "5nn6HNx9N20",
-    "url": "https://www.youtube.com/watch?v=5nn6HNx9N20",
-    "publishAt": "2026-09-06T14:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 246,
-    "dir": "output/2026-09-06-a2-listening-comparing-cities"
-  },
-  {
-    "date": "2026-09-06",
-    "level": "a1",
-    "skill": "reading",
-    "topic": "Colours and Clothes",
-    "title": "Colours and Clothes — English Reading Practice (A1)",
-    "durationSec": 155,
-    "sizeMb": 9,
-    "videoId": "IOQsBIjrQKA",
-    "url": "https://www.youtube.com/watch?v=IOQsBIjrQKA",
-    "publishAt": "2026-09-06T13:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 125,
-    "dir": "output/2026-09-06-a1-reading-colours-and-clothes"
-  },
-  {
-    "date": "2026-09-05",
-    "level": "c1",
-    "skill": "vocabulary",
-    "topic": "British Humour, Irony and Understatement",
-    "title": "British Humour, Irony and Understatement: 8 English Words (C1)",
-    "durationSec": 255,
-    "sizeMb": 15.5,
-    "videoId": "5BXeQjZJ_yA",
-    "url": "https://www.youtube.com/watch?v=5BXeQjZJ_yA",
-    "publishAt": "2026-09-05T19:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 197,
-    "dir": "output/2026-09-05-c1-vocabulary-british-humour-irony-and-understatement"
-  },
-  {
-    "date": "2026-09-05",
-    "level": "b2",
-    "skill": "speaking",
-    "topic": "At the Doctor: Describing Symptoms",
-    "title": "At the Doctor: Describing Symptoms — English Speaking Practice (B2)",
-    "durationSec": 290,
-    "sizeMb": 44.5,
-    "videoId": "kd4J8xt5UF0",
-    "url": "https://www.youtube.com/watch?v=kd4J8xt5UF0",
-    "publishAt": "2026-09-05T17:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 301,
-    "dir": "output/2026-09-05-b2-speaking-at-the-doctor-describing-symptoms"
-  },
-  {
-    "date": "2026-09-05",
-    "level": "b1",
-    "skill": "listening",
-    "topic": "Remote Work and Productivity",
-    "title": "Remote Work and Productivity — English Listening Practice (B1)",
-    "durationSec": 371,
-    "sizeMb": 52.1,
-    "videoId": "z-nF3KTyeVE",
-    "url": "https://www.youtube.com/watch?v=z-nF3KTyeVE",
-    "publishAt": "2026-09-05T16:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 350,
-    "dir": "output/2026-09-05-b1-listening-remote-work-and-productivity"
   }
 ]
