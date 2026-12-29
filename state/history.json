@@ -1,5 +1,126 @@
 [
   {
+    "date": "2026-12-29",
+    "level": "b1",
+    "skill": "reading",
+    "topic": "Privacy and Personal Data",
+    "title": "Privacy and Personal Data — Learn English Through Story Level 3 (B1)",
+    "pairedShortId": "ia_WPPVxvXs",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 323,
+    "sizeMb": 19.4,
+    "videoId": "XHZp3IV8ZXc",
+    "url": "https://www.youtube.com/watch?v=XHZp3IV8ZXc",
+    "publishAt": "2026-12-29T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b1",
+        "id": "PLSkG2Gz0CZos"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 191,
+    "dir": "output/2026-12-29-b1-reading-privacy-and-personal-data"
+  },
+  {
+    "date": "2026-12-29",
+    "level": "a2",
+    "skill": "vocabulary",
+    "topic": "Environment and Recycling",
+    "title": "Recycling: 10 English Words with Pictures (A2 Elementary)",
+    "searchTopic": "Recycling",
+    "pairedShortId": "Cky-H8ccXSo",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 259,
+    "sizeMb": 14.8,
+    "videoId": "AXGR0s5bgEw",
+    "url": "https://www.youtube.com/watch?v=AXGR0s5bgEw",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 531,
+    "dir": "output/2026-12-29-a2-vocabulary-environment-and-recycling"
+  },
+  {
+    "date": "2026-12-29",
+    "level": "a1",
+    "skill": "speaking",
+    "topic": "Parts of the Body",
+    "title": "Parts of the Body — English Speaking Practice & Shadowing (A1)",
+    "pairedShortId": "hxxRVb8l_5o",
+    "openingVariant": "new",
+    "titlePatternIndex": null,
+    "durationSec": 213,
+    "sizeMb": 31.9,
+    "videoId": "qkKhtkfFevg",
+    "url": "https://www.youtube.com/watch?v=qkKhtkfFevg",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 1475,
+    "dir": "output/2026-12-29-a1-speaking-parts-of-the-body"
+  },
+  {
+    "date": "2026-12-29",
+    "level": "b2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "quiz",
+    "topic": "Making a Complaint Politely",
+    "title": "English Words You Must Know: Making a Complaint Politely (B2) #shorts",
+    "pairedVideoId": "1A7yuqCPgGA",
+    "openingVariant": "new",
+    "titlePatternIndex": 2,
+    "durationSec": 33,
+    "sizeMb": 2.1,
+    "videoId": "zbGBmMUwvqI",
+    "url": "https://www.youtube.com/watch?v=zbGBmMUwvqI",
+    "publishAt": "2026-12-29T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 324,
+    "dir": "output/2026-12-29-b2-short-making-a-complaint-politely"
+  },
+  {
+    "date": "2026-12-29",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "classic",
+    "topic": "Talking About Childhood",
+    "title": "Talking About Childhood: 3 Words Every Learner Needs (A2) #shorts",
+    "openingVariant": "new",
+    "titlePatternIndex": 1,
+    "durationSec": 26,
+    "sizeMb": 1.8,
+    "videoId": "C_FnKGusZp8",
+    "url": "https://www.youtube.com/watch?v=C_FnKGusZp8",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 299,
+    "dir": "output/2026-12-29-a2-short-talking-about-childhood"
+  },
+  {
     "date": "2026-12-28",
     "level": "b2",
     "skill": "reading",
@@ -11418,125 +11539,5 @@
     ],
     "buildSeconds": 276,
     "dir": "output/2026-09-07-b1-vocabulary-solving-a-customer-problem"
-  },
-  {
-    "date": "2026-09-07",
-    "level": "a2",
-    "skill": "speaking",
-    "topic": "The Best and the Worst",
-    "title": "The Best and the Worst — English Speaking Practice (A2)",
-    "durationSec": 219,
-    "sizeMb": 41,
-    "videoId": "SvGf8nbe52o",
-    "url": "https://www.youtube.com/watch?v=SvGf8nbe52o",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 307,
-    "dir": "output/2026-09-07-a2-speaking-the-best-and-the-worst"
-  },
-  {
-    "date": "2026-09-07",
-    "level": "a1",
-    "skill": "listening",
-    "topic": "Food and Drinks",
-    "title": "Food and Drinks — English Listening Practice (A1)",
-    "durationSec": 183,
-    "sizeMb": 36.4,
-    "videoId": "aIs7EQ0DqMc",
-    "url": "https://www.youtube.com/watch?v=aIs7EQ0DqMc",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 257,
-    "dir": "output/2026-09-07-a1-listening-food-and-drinks"
-  },
-  {
-    "date": "2026-09-06",
-    "level": "c1",
-    "skill": "reading",
-    "topic": "Explaining Something Complicated Simply",
-    "title": "Explaining Something Complicated Simply — English Reading Practice (C1)",
-    "durationSec": 392,
-    "sizeMb": 27.1,
-    "videoId": "L8FlCTKOiRE",
-    "url": "https://www.youtube.com/watch?v=L8FlCTKOiRE",
-    "publishAt": "2026-09-06T19:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 251,
-    "dir": "output/2026-09-06-c1-reading-explaining-something-complicated-simply"
-  },
-  {
-    "date": "2026-09-06",
-    "level": "b2",
-    "skill": "vocabulary",
-    "topic": "Talking About Food and Cooking",
-    "title": "Talking About Food and Cooking: 9 English Words (B2)",
-    "durationSec": 267,
-    "sizeMb": 15.6,
-    "videoId": "7Lu1ntygsVw",
-    "url": "https://www.youtube.com/watch?v=7Lu1ntygsVw",
-    "publishAt": "2026-09-06T17:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 226,
-    "dir": "output/2026-09-06-b2-vocabulary-talking-about-food-and-cooking"
-  },
-  {
-    "date": "2026-09-06",
-    "level": "b1",
-    "skill": "speaking",
-    "topic": "Solving a Customer Problem",
-    "title": "Solving a Customer Problem — English Speaking Practice (B1)",
-    "durationSec": 312,
-    "sizeMb": 22.6,
-    "videoId": "P9O8Hi1vXIo",
-    "url": "https://www.youtube.com/watch?v=P9O8Hi1vXIo",
-    "publishAt": "2026-09-06T16:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 313,
-    "dir": "output/2026-09-06-b1-speaking-solving-a-customer-problem"
   }
 ]
