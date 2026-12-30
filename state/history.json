@@ -1,5 +1,127 @@
 [
   {
+    "date": "2026-12-30",
+    "level": "b2",
+    "skill": "speaking",
+    "topic": "Talking About Holidays and Trips",
+    "title": "Talking About Holidays and Trips — English Speaking Practice & Shadowing (B2)",
+    "pairedShortId": "szPBPMEqKas",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 373,
+    "sizeMb": 62.5,
+    "videoId": "VmdFpyjP3Ao",
+    "url": "https://www.youtube.com/watch?v=VmdFpyjP3Ao",
+    "publishAt": "2026-12-30T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 953,
+    "dir": "output/2026-12-30-b2-speaking-talking-about-holidays-and-trips"
+  },
+  {
+    "date": "2026-12-30",
+    "level": "a2",
+    "skill": "reading",
+    "topic": "Going to the Bank",
+    "title": "at the Bank — Learn English Through Story Level 2 (A2)",
+    "searchTopic": "at the Bank",
+    "pairedShortId": "NWRX_HCTIL8",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 213,
+    "sizeMb": 11.8,
+    "videoId": "rgahhFaKBlA",
+    "url": "https://www.youtube.com/watch?v=rgahhFaKBlA",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 351,
+    "dir": "output/2026-12-30-a2-reading-going-to-the-bank"
+  },
+  {
+    "date": "2026-12-30",
+    "level": "a1",
+    "skill": "vocabulary",
+    "topic": "My Daily Routine",
+    "title": "My Daily Routine: 10 English Words with Pictures (A1 Beginner)",
+    "pairedShortId": "9K9tEsAUXuU",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 248,
+    "sizeMb": 13.6,
+    "videoId": "OCx3nFq9FXw",
+    "url": "https://www.youtube.com/watch?v=OCx3nFq9FXw",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:vocabulary",
+        "id": "PLRKWAimfYWh4"
+      }
+    ],
+    "buildSeconds": 1898,
+    "dir": "output/2026-12-30-a1-vocabulary-my-daily-routine"
+  },
+  {
+    "date": "2026-12-30",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Staying at a Hotel",
+    "title": "Hotel English for Easy Requests | at the Hotel in English (A2) #shorts",
+    "searchTopic": "at the Hotel",
+    "openingVariant": "old",
+    "titlePatternIndex": 3,
+    "durationSec": 27,
+    "sizeMb": 1.7,
+    "videoId": "NL-_L0oKFf8",
+    "url": "https://www.youtube.com/watch?v=NL-_L0oKFf8",
+    "publishAt": "2026-12-30T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 366,
+    "dir": "output/2026-12-30-a2-short-staying-at-a-hotel"
+  },
+  {
+    "date": "2026-12-30",
+    "level": "a1",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "At the Supermarket",
+    "title": "English Words You Must Know: at the Supermarket (A1) #shorts",
+    "searchTopic": "at the Supermarket",
+    "openingVariant": "old",
+    "titlePatternIndex": 2,
+    "durationSec": 32,
+    "sizeMb": 2.3,
+    "videoId": "vAlqutwHofM",
+    "url": "https://www.youtube.com/watch?v=vAlqutwHofM",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 816,
+    "dir": "output/2026-12-30-a1-short-at-the-supermarket"
+  },
+  {
     "date": "2026-12-29",
     "level": "b1",
     "skill": "reading",
@@ -11419,125 +11541,5 @@
     ],
     "buildSeconds": 360,
     "dir": "output/2026-09-08-b1-reading-social-media-and-mental-health"
-  },
-  {
-    "date": "2026-09-08",
-    "level": "a2",
-    "skill": "vocabulary",
-    "topic": "Talking About Your Job",
-    "title": "Talking About Your Job: 10 English Words (A2)",
-    "durationSec": 283,
-    "sizeMb": 15.9,
-    "videoId": "aPyj7QTOuHo",
-    "url": "https://www.youtube.com/watch?v=aPyj7QTOuHo",
-    "publishAt": "2026-09-08T14:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 337,
-    "dir": "output/2026-09-08-a2-vocabulary-talking-about-your-job"
-  },
-  {
-    "date": "2026-09-08",
-    "level": "a1",
-    "skill": "speaking",
-    "topic": "Days, Months and Dates",
-    "title": "Days, Months and Dates — English Speaking Practice (A1)",
-    "durationSec": 204,
-    "sizeMb": 26.5,
-    "videoId": "PGhNhQ1GsxA",
-    "url": "https://www.youtube.com/watch?v=PGhNhQ1GsxA",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 297,
-    "dir": "output/2026-09-08-a1-speaking-days-months-and-dates"
-  },
-  {
-    "date": "2026-09-07",
-    "level": "c1",
-    "skill": "listening",
-    "topic": "Interrupting Politely in a Meeting",
-    "title": "Interrupting Politely in a Meeting — English Listening Practice (C1)",
-    "durationSec": 383,
-    "sizeMb": 43,
-    "videoId": "Pn0AjWxV6MA",
-    "url": "https://www.youtube.com/watch?v=Pn0AjWxV6MA",
-    "publishAt": "2026-09-07T19:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 393,
-    "dir": "output/2026-09-07-c1-listening-interrupting-politely-in-a-meeting"
-  },
-  {
-    "date": "2026-09-07",
-    "level": "b2",
-    "skill": "reading",
-    "topic": "Giving Directions in a City",
-    "title": "Giving Directions in a City — English Reading Practice (B2)",
-    "durationSec": 308,
-    "sizeMb": 18.4,
-    "videoId": "RFLg3gk7uTw",
-    "url": "https://www.youtube.com/watch?v=RFLg3gk7uTw",
-    "publishAt": "2026-09-07T17:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 238,
-    "dir": "output/2026-09-07-b2-reading-giving-directions-in-a-city"
-  },
-  {
-    "date": "2026-09-07",
-    "level": "b1",
-    "skill": "vocabulary",
-    "topic": "Solving a Customer Problem",
-    "title": "Solving a Customer Problem: 9 English Words (B1)",
-    "durationSec": 293,
-    "sizeMb": 16.6,
-    "videoId": "T2snmghWGxE",
-    "url": "https://www.youtube.com/watch?v=T2snmghWGxE",
-    "publishAt": "2026-09-07T16:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 276,
-    "dir": "output/2026-09-07-b1-vocabulary-solving-a-customer-problem"
   }
 ]

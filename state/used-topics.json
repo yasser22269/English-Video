@@ -25,7 +25,8 @@
       "My Friends",
       "Animals and Pets",
       "At a Restaurant",
-      "At the Doctor"
+      "At the Doctor",
+      "My Daily Routine"
     ],
     "a1:reading": [
       "My Family",
@@ -360,7 +361,8 @@
       "Technology and Gadgets",
       "Describing Your Best Friend",
       "Talking About the Weather",
-      "Money, Saving and Spending"
+      "Money, Saving and Spending",
+      "Going to the Bank"
     ],
     "b1:listening": [
       "Culture Shock Abroad",
@@ -394,7 +396,8 @@
       "Describing Someone's Personality",
       "Talking About Your Hometown",
       "Job Applications and Your CV",
-      "Travel Problems and How to Fix Them"
+      "Travel Problems and How to Fix Them",
+      "Talking About Holidays and Trips"
     ],
     "c1:vocabulary": [
       "Algorithmic Bias and Accountability",
@@ -428,7 +431,8 @@
       "Breakfast, Lunch and Dinner",
       "Common Verbs of Movement",
       "Shopping for Clothes",
-      "Fruits and Vegetables"
+      "Fruits and Vegetables",
+      "At the Supermarket"
     ],
     "a2:short": [
       "Describing Your Hometown",
@@ -446,7 +450,8 @@
       "Comparing Cities",
       "Describing Personality",
       "Public Transport Problems",
-      "Talking About Childhood"
+      "Talking About Childhood",
+      "Staying at a Hotel"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -501,5 +506,5 @@
       "Talking About Your Studies"
     ]
   },
-  "updatedAt": "2026-12-29T17:24:20.276Z"
+  "updatedAt": "2026-12-30T17:28:43.216Z"
 }
