@@ -52,7 +52,8 @@
       "Healthy Habits",
       "Money and Prices",
       "Shopping for Clothes",
-      "On the Phone"
+      "On the Phone",
+      "Countries and Nationalities"
     ],
     "a2:listening": [
       "Future Plans and Intentions",
@@ -79,7 +80,8 @@
       "Giving Simple Instructions",
       "Talking About the Weather",
       "Making Appointments",
-      "Social Media in Daily Life"
+      "Social Media in Daily Life",
+      "Describing Your Hometown"
     ],
     "b1:speaking": [
       "Job Interviews and Strengths",
@@ -99,7 +101,8 @@
       "Online Learning vs Classroom",
       "Sleep and Daily Performance",
       "Making Small Talk at Work",
-      "Artificial Intelligence at Work"
+      "Artificial Intelligence at Work",
+      "Privacy and Personal Data"
     ],
     "b2:vocabulary": [
       "The Attention Economy",
@@ -432,7 +435,8 @@
       "Common Verbs of Movement",
       "Shopping for Clothes",
       "Fruits and Vegetables",
-      "At the Supermarket"
+      "At the Supermarket",
+      "Telling the Time"
     ],
     "a2:short": [
       "Describing Your Hometown",
@@ -480,7 +484,8 @@
       "The Gig Economy",
       "Digital Detox Weekend",
       "Books That Changed My Mind",
-      "Health Insurance and Doctors"
+      "Health Insurance and Doctors",
+      "Making Small Talk at Work"
     ],
     "b2:short": [
       "Talking About Learning English",
@@ -506,5 +511,5 @@
       "Talking About Your Studies"
     ]
   },
-  "updatedAt": "2026-12-30T17:28:43.216Z"
+  "updatedAt": "2026-12-31T16:55:10.090Z"
 }
