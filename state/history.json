@@ -1,5 +1,125 @@
 [
   {
+    "date": "2027-01-01",
+    "level": "b2",
+    "skill": "reading",
+    "topic": "At the Airport and on the Plane",
+    "title": "At the Airport and on the Plane — Learn English Through Story Level 4 (B2)",
+    "pairedShortId": "kppzy_IMw2A",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 378,
+    "sizeMb": 23.5,
+    "videoId": "HYZr4vBUnug",
+    "url": "https://www.youtube.com/watch?v=HYZr4vBUnug",
+    "publishAt": "2027-01-01T18:00:00.000Z",
+    "playlists": [
+      {
+        "key": "level:b2",
+        "id": "PLEyMEjEr22bU"
+      },
+      {
+        "key": "skill:reading",
+        "id": "PLYub11V_0AzA"
+      }
+    ],
+    "buildSeconds": 445,
+    "dir": "output/2027-01-01-b2-reading-at-the-airport-and-on-the-plane"
+  },
+  {
+    "date": "2027-01-01",
+    "level": "a2",
+    "skill": "speaking",
+    "topic": "Sports and Fitness Routines",
+    "title": "Fitness Routines — English Speaking Practice & Shadowing (A2)",
+    "searchTopic": "Fitness Routines",
+    "pairedShortId": "6ZcRnSDGKOo",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 233,
+    "sizeMb": 51.9,
+    "videoId": "2cv9giaAjzA",
+    "url": "https://www.youtube.com/watch?v=2cv9giaAjzA",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a2",
+        "id": "PLMUHkdE-F1_Q"
+      },
+      {
+        "key": "skill:speaking",
+        "id": "PLCadq2A6pEK8"
+      }
+    ],
+    "buildSeconds": 540,
+    "dir": "output/2027-01-01-a2-speaking-sports-and-fitness-routines"
+  },
+  {
+    "date": "2027-01-01",
+    "level": "a1",
+    "skill": "listening",
+    "topic": "My Friends",
+    "title": "English Conversation My Friends for Beginners (A1) — Slow, with Subtitles",
+    "pairedShortId": "XH0cslB8tFM",
+    "openingVariant": "old",
+    "titlePatternIndex": null,
+    "durationSec": 213,
+    "sizeMb": 16.4,
+    "videoId": "5lCQfzATHpI",
+    "url": "https://www.youtube.com/watch?v=5lCQfzATHpI",
+    "publishAt": null,
+    "playlists": [
+      {
+        "key": "level:a1",
+        "id": "PLIJ5pu8Ch1Pc"
+      },
+      {
+        "key": "skill:listening",
+        "id": "PLc1avYS6uKVo"
+      }
+    ],
+    "buildSeconds": 1170,
+    "dir": "output/2027-01-01-a1-listening-my-friends"
+  },
+  {
+    "date": "2027-01-01",
+    "level": "b2",
+    "skill": "short",
+    "shortIndex": 1,
+    "shortFormat": "classic",
+    "topic": "Giving Your Opinion in a Discussion",
+    "title": "Giving Your Opinion in a Discussion in English — Spelling & Pronunciation (B2) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 0,
+    "durationSec": 29,
+    "sizeMb": 2,
+    "videoId": "qxFxr_Zh9Kk",
+    "url": "https://www.youtube.com/watch?v=qxFxr_Zh9Kk",
+    "publishAt": "2027-01-01T19:00:00.000Z",
+    "playlists": [],
+    "buildSeconds": 40,
+    "dir": "output/2027-01-01-b2-short-giving-your-opinion-in-a-discussion"
+  },
+  {
+    "date": "2027-01-01",
+    "level": "a2",
+    "skill": "short",
+    "shortIndex": 0,
+    "shortFormat": "quiz",
+    "topic": "Learning a New Skill",
+    "title": "Do You Know These 3 English Words? Learning a New Skill (A2) #shorts",
+    "openingVariant": "old",
+    "titlePatternIndex": 4,
+    "durationSec": 29,
+    "sizeMb": 1.8,
+    "videoId": "5f8nQKj5kFU",
+    "url": "https://www.youtube.com/watch?v=5f8nQKj5kFU",
+    "publishAt": null,
+    "playlists": [],
+    "buildSeconds": 240,
+    "dir": "output/2027-01-01-a2-short-learning-a-new-skill"
+  },
+  {
     "date": "2026-12-31",
     "level": "b1",
     "skill": "speaking",
@@ -11420,125 +11540,5 @@
     ],
     "buildSeconds": 297,
     "dir": "output/2026-09-10-b1-speaking-healthy-eating-habits"
-  },
-  {
-    "date": "2026-09-10",
-    "level": "a2",
-    "skill": "listening",
-    "topic": "Environment and Recycling",
-    "title": "Environment and Recycling — English Listening Practice (A2)",
-    "durationSec": 238,
-    "sizeMb": 101.7,
-    "videoId": "PfeP1UE2U1E",
-    "url": "https://www.youtube.com/watch?v=PfeP1UE2U1E",
-    "publishAt": "2026-09-10T14:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:a2",
-        "id": "PLMUHkdE-F1_Q"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 372,
-    "dir": "output/2026-09-10-a2-listening-environment-and-recycling"
-  },
-  {
-    "date": "2026-09-10",
-    "level": "a1",
-    "skill": "reading",
-    "topic": "Technology at Home",
-    "title": "Technology at Home — English Reading Practice (A1)",
-    "durationSec": 148,
-    "sizeMb": 8.4,
-    "videoId": "2nYARmTNO6E",
-    "url": "https://www.youtube.com/watch?v=2nYARmTNO6E",
-    "publishAt": null,
-    "playlists": [
-      {
-        "key": "level:a1",
-        "id": "PLIJ5pu8Ch1Pc"
-      },
-      {
-        "key": "skill:reading",
-        "id": "PLYub11V_0AzA"
-      }
-    ],
-    "buildSeconds": 155,
-    "dir": "output/2026-09-10-a1-reading-technology-at-home"
-  },
-  {
-    "date": "2026-09-09",
-    "level": "c1",
-    "skill": "vocabulary",
-    "topic": "Weighing Advantages and Disadvantages",
-    "title": "Weighing Advantages and Disadvantages: 8 English Words (C1)",
-    "durationSec": 247,
-    "sizeMb": 15.8,
-    "videoId": "6Xzq-1Y1Hqk",
-    "url": "https://www.youtube.com/watch?v=6Xzq-1Y1Hqk",
-    "publishAt": "2026-09-09T19:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:c1",
-        "id": "PLPYmpq9AOiZM"
-      },
-      {
-        "key": "skill:vocabulary",
-        "id": "PLRKWAimfYWh4"
-      }
-    ],
-    "buildSeconds": 295,
-    "dir": "output/2026-09-09-c1-vocabulary-weighing-advantages-and-disadvantages"
-  },
-  {
-    "date": "2026-09-09",
-    "level": "b2",
-    "skill": "speaking",
-    "topic": "Describing Your Working Day",
-    "title": "Describing Your Working Day — English Speaking Practice (B2)",
-    "durationSec": 293,
-    "sizeMb": 32.7,
-    "videoId": "_qR0r6TBSVw",
-    "url": "https://www.youtube.com/watch?v=_qR0r6TBSVw",
-    "publishAt": "2026-09-09T17:30:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b2",
-        "id": "PLEyMEjEr22bU"
-      },
-      {
-        "key": "skill:speaking",
-        "id": "PLCadq2A6pEK8"
-      }
-    ],
-    "buildSeconds": 298,
-    "dir": "output/2026-09-09-b2-speaking-describing-your-working-day"
-  },
-  {
-    "date": "2026-09-09",
-    "level": "b1",
-    "skill": "listening",
-    "topic": "Learning Languages Faster",
-    "title": "Learning Languages Faster — English Listening Practice (B1)",
-    "durationSec": 348,
-    "sizeMb": 40.9,
-    "videoId": "0Prj0ng5Vyk",
-    "url": "https://www.youtube.com/watch?v=0Prj0ng5Vyk",
-    "publishAt": "2026-09-09T16:00:00.000Z",
-    "playlists": [
-      {
-        "key": "level:b1",
-        "id": "PLSkG2Gz0CZos"
-      },
-      {
-        "key": "skill:listening",
-        "id": "PLc1avYS6uKVo"
-      }
-    ],
-    "buildSeconds": 344,
-    "dir": "output/2026-09-09-b1-listening-learning-languages-faster"
   }
 ]

@@ -156,7 +156,8 @@
       "My Favourite Music",
       "Money and Prices",
       "Shopping for Clothes",
-      "Seasons of the Year"
+      "Seasons of the Year",
+      "My Friends"
     ],
     "a2:speaking": [
       "Comparing Cities",
@@ -185,7 +186,8 @@
       "Health Problems and Advice",
       "Talking About Dreams and Wishes",
       "Describing Your Room and Home",
-      "Describing Your Hometown"
+      "Describing Your Hometown",
+      "Sports and Fitness Routines"
     ],
     "b2:reading": [
       "Universal Basic Income",
@@ -205,7 +207,8 @@
       "Booking and Changing Appointments",
       "Job Applications and Your CV",
       "Making a Complaint Politely",
-      "Small Talk With Colleagues"
+      "Small Talk With Colleagues",
+      "At the Airport and on the Plane"
     ],
     "c1:listening": [
       "The Economics of Scarcity and Choice",
@@ -455,7 +458,8 @@
       "Describing Personality",
       "Public Transport Problems",
       "Talking About Childhood",
-      "Staying at a Hotel"
+      "Staying at a Hotel",
+      "Learning a New Skill"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -508,8 +512,9 @@
       "Phone Calls in English",
       "Booking and Changing Appointments",
       "Talking About Money and Budgeting",
-      "Talking About Your Studies"
+      "Talking About Your Studies",
+      "Giving Your Opinion in a Discussion"
     ]
   },
-  "updatedAt": "2026-12-31T16:55:10.090Z"
+  "updatedAt": "2027-01-01T17:28:41.730Z"
 }
