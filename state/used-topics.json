@@ -253,7 +253,8 @@
       "My Daily Routine",
       "My Family",
       "Simple Online Shopping",
-      "Parts of the Body"
+      "Parts of the Body",
+      "Countries and Nationalities"
     ],
     "a2:vocabulary": [
       "The Best and the Worst",
@@ -286,7 +287,8 @@
       "Describing Your Room and Home",
       "Describing a Photograph",
       "Talking on the Phone at Work",
-      "Environment and Recycling"
+      "Environment and Recycling",
+      "Volunteering and Helping Others"
     ],
     "b1:reading": [
       "Travelling on a Budget",
@@ -310,7 +312,8 @@
       "Handling Stress and Burnout",
       "Sustainable Fashion",
       "Living in a Big City",
-      "Privacy and Personal Data"
+      "Privacy and Personal Data",
+      "Sports Fans and Rivalry"
     ],
     "b2:listening": [
       "Gentrification and Neighbourhoods",
@@ -439,7 +442,8 @@
       "Shopping for Clothes",
       "Fruits and Vegetables",
       "At the Supermarket",
-      "Telling the Time"
+      "Telling the Time",
+      "Birthdays and Celebrations"
     ],
     "a2:short": [
       "Describing Your Hometown",
@@ -459,7 +463,8 @@
       "Public Transport Problems",
       "Talking About Childhood",
       "Staying at a Hotel",
-      "Learning a New Skill"
+      "Learning a New Skill",
+      "Talking About Last Weekend"
     ],
     "b1:short": [
       "Fake News and Media Literacy",
@@ -516,5 +521,5 @@
       "Giving Your Opinion in a Discussion"
     ]
   },
-  "updatedAt": "2027-01-01T17:28:41.730Z"
+  "updatedAt": "2027-01-02T16:16:33.364Z"
 }
